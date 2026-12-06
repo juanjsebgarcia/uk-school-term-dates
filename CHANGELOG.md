@@ -18,10 +18,11 @@ First release. Data as of 6 December 2026.
   for their maintained schools without publishing them, so their dates are
   corroborated from those schools. The City of London and the Isles of Scilly each
   have a single state school, whose calendar is the area's (`DatesSetBy.SOLE_SCHOOL`).
-- Academic years 2026-27 to **2028-29** for every council (`last_academic_year`,
-  set in `data/policy.json` and moved each September). Years some councils publish
-  further ahead are held back until then. Years whose source had an unresolved error
-  were left out rather than guessed; see `docs/coverage.md`.
+- Every authority has **2026-27**; the published window runs to **2028-29**
+  (`last_academic_year`, set in `data/policy.json` and moved each September). Not
+  every authority has published that far yet (nine still lack 2027-28), and years
+  whose source had an unresolved error were left out rather than guessed; see
+  `docs/coverage.md`. Years some councils publish beyond the window are held back.
 - **Every day schools are shut in term is explicit data** (a closure with a kind:
   `bank_holiday`, `in_service`, `local_holiday`, `other`). Bank holidays are not
   assumed to be days off: in England, Wales and Northern Ireland every bank holiday
