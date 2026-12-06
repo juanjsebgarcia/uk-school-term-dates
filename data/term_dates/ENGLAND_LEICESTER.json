@@ -1,0 +1,153 @@
+{
+  "authority": "ENGLAND_LEICESTER",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-24",
+          "end": "2026-10-16"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-26",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-19"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-05",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-09"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-19",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2027-03-22",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.leicester.gov.uk/schools-and-education/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "9cb40ae68d12e993e5a7ded480ff11ffe06256b9a4222656375e48180f49d1be"
+      },
+      "notes": "Summer holiday is published only as \"begins Monday 12 July 2027\". Agrees with the 2026-27 PDF, whose calendar also marks Thursday 20 and Friday 21 August 2026 as INSET days (before Term 1)."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-31",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-25",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-14"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half-term holiday",
+          "kind": "half_term",
+          "start": "2027-10-18",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Christmas & New Year Holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half-term holiday",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer half-term holiday",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.leicester.gov.uk/sites/default/files/2026-09/Leicester%20city%20council%20school%20term%20and%20holiday%20dates%202027-28_print.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "4505eaf497a1d18e9aa96f2bd18a476d1baebeff864a77a5f6569579fc3b8e2d"
+      },
+      "notes": "Only in the PDF (agreed after consultation). Summer holiday is published only as \"begins Monday 17 July 2028\". The calendar marks Thursday 26 and Friday 27 August 2027 as INSET days (before Term 1)."
+    }
+  ]
+}

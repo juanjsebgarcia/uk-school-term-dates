@@ -1,0 +1,175 @@
+{
+  "authority": "SCOTLAND_STIRLING",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The council's spring term (5 Jan - 2 Apr 2027) is split at the February break: staff development days 8-9 Feb and local holidays 10-12 Feb 2027 (labels from the printable PDF; the page lists the days without labels). Staff development days 10-11 Aug 2026 fall before term. Good Friday (26 Mar) and the May local holiday on Mon 3 May 2027 (May Day bank holiday) also close schools; 31 May 2027 is also the Spring bank holiday. The printable PDF dates the May local holiday 'Monday 1 May 2027' (1 May 2027 is a Saturday); the page's Monday 3 May 2027 is used. Page last updated 24 Nov 2026.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2026-08-12",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Winter term",
+          "start": "2026-10-26",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Spring term (part 1)",
+          "start": "2027-01-05",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Spring term (part 2)",
+          "start": "2027-02-15",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer term",
+          "start": "2027-04-19",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Festive holidays",
+          "start": "2026-12-23",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Local holidays",
+          "start": "2027-02-10",
+          "end": "2027-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-04-30",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-06-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.stirling.gov.uk/schools-and-learning/schools/school-term-dates-and-holidays/",
+        "retrieved": "2026-12-05",
+        "sha256": "d682895970ae38d0dab6b6431d7331edc0cf091b890ade7a3daeae5863895d27"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The spring term is split at the February break: staff development days 14-15 Feb and local holidays 16-18 Feb 2028. Staff development days 9-10 Aug 2027 fall before term. The local holiday on Mon 1 May 2028 is the May Day bank holiday.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2027-08-11",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Winter term",
+          "start": "2027-10-25",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Spring term (part 1)",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring term (part 2)",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer term",
+          "start": "2028-04-18",
+          "end": "2028-06-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Festive holidays",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Local holidays",
+          "start": "2028-02-16",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2028-04-28",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.stirling.gov.uk/schools-and-learning/schools/school-term-dates-and-holidays/",
+        "retrieved": "2026-12-05",
+        "sha256": "d682895970ae38d0dab6b6431d7331edc0cf091b890ade7a3daeae5863895d27"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "authority": "SCOTLAND_WEST_LOTHIAN",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The page gives 'all break' (last day) and resume dates; holiday spans are the weekdays between them, confirmed by the colour-coded calendar PDF. Each school also has one local holiday in term 3 that differs by area, not included: Spring Holiday Mon 24 May 2027 (most schools); Bathgate Local Holiday Mon 7 Jun 2027 (Bathgate Academy cluster plus St Mary's Bathgate, St Columba's Blackburn and Murrayfield); Linlithgow Marches Tue 15 Jun 2027 (Linlithgow Academy cluster plus St Joseph's Linlithgow). In-service days 10-11 Aug 2026, 26 Oct 2026 and 15 Feb 2027 fall between pupil terms. May Holiday 3 May 2027 is a bank holiday. Early learning and childcare 50-week establishments have different dates.",
+      "terms": [
+        {
+          "name": "Term 1 (part 1)",
+          "start": "2026-08-12",
+          "end": "2026-10-16"
+        },
+        {
+          "name": "Term 1 (part 2)",
+          "start": "2026-10-27",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 2 (part 1)",
+          "start": "2027-01-05",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Term 2 (part 2)",
+          "start": "2027-02-16",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-04-12",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Holiday",
+          "start": "2026-10-19",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February Holiday",
+          "start": "2027-02-08",
+          "end": "2027-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-21",
+          "name": "September Holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.westlothian.gov.uk/article/85997/School-Terms-and-Holidays-2026-2027",
+        "retrieved": "2026-12-05",
+        "sha256": "9b0e341ecee2e4c1de444d698cea80e7b3954605a00ec5f45b3cf69b8010bd66"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The page gives 'all break' (last day) and resume dates; holiday spans are the weekdays between them. Each school also has one local holiday in term 3 that differs by area, not included: Spring Holiday Mon 22 May 2028 (most schools); Bathgate Local Holiday Mon 5 Jun 2028; Linlithgow Marches Tue 13 Jun 2028. In-service days 16-17 Aug 2027, 25 Oct 2027 and 21 Feb 2028 fall between pupil terms. May Holiday 1 May 2028 is a bank holiday. Early learning and childcare 50-week establishments have different dates.",
+      "terms": [
+        {
+          "name": "Term 1 (part 1)",
+          "start": "2027-08-18",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Term 1 (part 2)",
+          "start": "2027-10-26",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Term 2 (part 1)",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 2 (part 2)",
+          "start": "2028-02-22",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Holiday",
+          "start": "2027-10-18",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February Holiday",
+          "start": "2028-02-14",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-17",
+          "name": "September Holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-20",
+          "name": "September Holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.westlothian.gov.uk/article/89271/School-Terms-and-Holidays-2027-2028",
+        "retrieved": "2026-12-05",
+        "sha256": "768d0db18eacf784efb62c7a8d9c8fcd413eee07ef4a1c6cb43ea8120b8b855c"
+      }
+    }
+  ]
+}

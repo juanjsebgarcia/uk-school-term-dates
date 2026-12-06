@@ -1,0 +1,167 @@
+{
+  "authority": "WALES_RHONDDA_CYNON_TAF",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Agrees with gov.wales. Tuesday 1 September 2026 is a designated INSET day for all LA maintained schools; the remaining INSET days are at each school's discretion.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-15",
+          "end": "2027-03-19"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-05",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas Holidays",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-02-08",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Easter Holidays",
+          "kind": "easter",
+          "start": "2027-03-22",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day (designated INSET day)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.rctcbc.gov.uk/EN/Resident/SchoolsandLearning/Schooltermdatesinsetdaysandemergencies/Schooltermdates.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "7419bebb407245c65ecefed41be6e70685e19c16854c80451b5668360f593b0b"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Agrees with gov.wales. Wednesday 1 September 2027 is a designated INSET day for all LA maintained schools; the remaining four are at each school's discretion.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas Holidays",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter Holidays",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-01",
+          "name": "In-service day (designated INSET day)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.rctcbc.gov.uk/EN/Resident/SchoolsandLearning/Schooltermdatesinsetdaysandemergencies/Schooltermdates.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "7419bebb407245c65ecefed41be6e70685e19c16854c80451b5668360f593b0b"
+      }
+    }
+  ]
+}

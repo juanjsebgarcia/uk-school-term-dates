@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_KINGSTON_UPON_HULL",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-07",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-15",
+          "end": "2027-03-19"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-05",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-26"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.hull.gov.uk/schools-2/school-holidays-term-dates/2",
+        "retrieved": "2026-12-05",
+        "sha256": "d3d1eeb9d5e730b8246c709d5be972fc1cebda1ab60a8ba743b9d7e032825393"
+      },
+      "notes": "Source gives \"school closes\"/\"school opens\" pairs under each holiday heading, without holiday date ranges, so holidays are not listed (they are the gaps between terms). Academies can set their own dates; schools take 5 non-contact days at their discretion (not listed). Dates match East Riding's published pattern. The 2027-28 primary admissions guide (secondary source) could not be text-extracted here (no PDF renderer), so it was not cross-checked."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-05",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-26"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.hull.gov.uk/schools-2/school-holidays-term-dates/3",
+        "retrieved": "2026-12-05",
+        "sha256": "d89642498ae73f0a93ca9cce67b101e24e8b85f098c9867c96c96bedff64dde6"
+      },
+      "notes": "Source gives \"school closes\"/\"school opens\" pairs under each holiday heading, without holiday date ranges, so holidays are not listed (they are the gaps between terms). Academies can set their own dates; schools take 5 non-contact days at their discretion (not listed). Dates match East Riding's published pattern. The 2027-28 primary admissions guide (secondary source) could not be text-extracted here (no PDF renderer), so it was not cross-checked."
+    }
+  ]
+}

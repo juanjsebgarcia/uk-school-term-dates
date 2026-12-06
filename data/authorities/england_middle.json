@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "ENGLAND_BEDFORD",
+    "country": "england",
+    "name": "Bedford Borough Council",
+    "place_name": "Bedford",
+    "authority_type": "unitary",
+    "region": "East of England",
+    "gss_code": "E06000055",
+    "dfe_la_code": 822,
+    "dates_set_by": "authority",
+    "scope": "Dates set by Bedford Borough Council; schools and academies may change dates and Personal Development days.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bedford.gov.uk/schools-education-and-childcare/schools-and-colleges/school-term-and-holiday-dates",
+        "publisher": "Bedford Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term start, half term and end per term as text; one section per year."
+      },
+      {
+        "url": "https://www.bedford.gov.uk/files/term-dates-2026-27.pdf/download",
+        "publisher": "Bedford Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded month-grid calendar; dates are shading, not text."
+      },
+      {
+        "url": "https://www.bedford.gov.uk/files/bbc-term-dates-2027-28.pdf/download",
+        "publisher": "Bedford Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded month-grid calendar; dates are shading, not text."
+      }
+    ],
+    "notes": "Shares the Eastern Region pattern. Bedford, Cambridgeshire, Essex, Hertfordshire, Luton, Peterborough, Southend-on-Sea, Suffolk and Thurrock publish the same 2026-27 pattern (1 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-21 Jul 2027); Hertfordshire's printable PDF is titled 'Eastern Regional Group School Term and Holiday Dates 2026/2027'."
+  },
+  {
+    "id": "ENGLAND_BIRMINGHAM",
+    "country": "england",
+    "name": "Birmingham City Council",
+    "place_name": "Birmingham",
+    "authority_type": "metropolitan_borough",
+    "region": "West Midlands",
+    "gss_code": "E08000025",
+    "dfe_la_code": 330,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools; academies, foundation, free and voluntary aided schools are encouraged but not required to follow them.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.birmingham.gov.uk/info/20014/schools_and_learning/685/school_term_dates",
+        "publisher": "Birmingham City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term start, half term and end per term. Short URL https://www.birmingham.gov.uk/termdates serves the same page."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). No PDF or.ics found."
+  },
+  {
+    "id": "ENGLAND_CAMBRIDGESHIRE",
+    "country": "england",
+    "name": "Cambridgeshire County Council",
+    "place_name": "Cambridgeshire",
+    "authority_type": "county",
+    "region": "East of England",
+    "gss_code": "E10000003",
+    "dfe_la_code": 873,
+    "dates_set_by": "authority",
+    "scope": "Local authority maintained schools; foundation, trust, voluntary aided schools and academies set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.cambridgeshire.gov.uk/residents/children-and-families/schools-learning/school-term-dates-closures",
+        "publisher": "Cambridgeshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term blocks with day counts per half term; schools choose 5 training days from the 195."
+      }
+    ],
+    "notes": "Wording and dates are identical to Peterborough's page (Eastern Region pattern). No PDF or.ics found. Reorganisation not confirmed: no LGR decision has been taken for Cambridgeshire and Peterborough; it is in the government's review (https://www.gov.uk/government/publications/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders; https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders). Any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_CENTRAL_BEDFORDSHIRE",
+    "country": "england",
+    "name": "Central Bedfordshire Council",
+    "place_name": "Central Bedfordshire",
+    "authority_type": "unitary",
+    "region": "East of England",
+    "gss_code": "E06000056",
+    "dfe_la_code": 823,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; VA, foundation and academy dates may vary.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.centralbedfordshire.gov.uk/termdates",
+        "publisher": "Central Bedfordshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Bulleted term dates per year; bank holidays and some fixed teacher training days are listed."
+      }
+    ],
+    "notes": "Does NOT follow the Eastern Region pattern for 2026-27 (starts Thu 3 Sep 2026, Easter break 30 Mar-9 Apr, 7 Jun 2027 training day). PDFs per year are linked but hosted on SharePoint share links (centralbedfordshirecouncil.sharepoint.com) that need a browser; not verified, so not listed."
+  },
+  {
+    "id": "ENGLAND_COVENTRY",
+    "country": "england",
+    "name": "Coventry City Council",
+    "place_name": "Coventry",
+    "authority_type": "metropolitan_borough",
+    "region": "West Midlands",
+    "gss_code": "E08000026",
+    "dfe_la_code": 331,
+    "dates_set_by": "authority",
+    "scope": "Local authority schools; Catholic, Church of England, trust and academy governors are invited to adopt the same calendar.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.coventry.gov.uk/schools-schooling/school-term-dates/2",
+        "publisher": "Coventry City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Multi-page guide: /2 is 2026-27, /3 is 2027-28; /print shows all pages. All dates inclusive."
+      },
+      {
+        "url": "https://www.coventry.gov.uk/schools-schooling/school-term-dates/3",
+        "publisher": "Coventry City Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Same layout as the 2026-27 page."
+      },
+      {
+        "url": "https://www.coventry.gov.uk/downloads/file/43895/school-term-dates-2026-2027",
+        "publisher": "Coventry City Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "All-day VEVENTs for term blocks ('Autumn Term', 'Autumn Term (continued)'..) and holidays."
+      },
+      {
+        "url": "https://www.coventry.gov.uk/downloads/file/46569/school-term-dates-2027-to-2028",
+        "publisher": "Coventry City Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Same structure as the 2026-27 feed."
+      },
+      {
+        "url": "https://www.coventry.gov.uk/downloads/file/43894/school-term-dates-2026-2027-printable-",
+        "publisher": "Coventry City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Printable calendar; 2027-28 equivalent is /downloads/file/46568/."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). Coventry starts 2026-27 on Wed 2 Sep 2026 (1 Sep left to schools). Landing page https://www.coventry.gov.uk/schools-schooling/school-term-dates is an index only."
+  },
+  {
+    "id": "ENGLAND_DERBY",
+    "country": "england",
+    "name": "Derby City Council",
+    "place_name": "Derby",
+    "authority_type": "unitary",
+    "region": "East Midlands",
+    "gss_code": "E06000015",
+    "dfe_la_code": 831,
+    "dates_set_by": "authority",
+    "scope": "Derby community schools; academies, foundation and voluntary-aided schools can have different dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.derby.gov.uk/education-and-learning/schools-and-colleges/term-holiday-dates/",
+        "publisher": "Derby City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Teaching blocks with day counts and bank holidays per year. 2027-28 to 2029-30 are marked 'subject to final agreement by Council Cabinet'."
+      },
+      {
+        "url": "https://www.derby.gov.uk/media/derbycitycouncil/content/documents/education/derby-city-school-term-dates-2026-27.pdf",
+        "publisher": "Derby City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-grid calendar."
+      },
+      {
+        "url": "https://www.derby.gov.uk/media/derbycitycouncil/content/documents/education/derby-city-school-term-dates2027-28.pdf",
+        "publisher": "Derby City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-grid calendar; note no hyphen before the year in this and later filenames."
+      }
+    ],
+    "notes": "Mirrors Derbyshire County Council's dates (identical teaching blocks for 2026-27 and 2027-28; Derby's 2027-2030 consultation at letstalk.derby.gov.uk recommended continuing to mirror Derbyshire). Dates are teaching blocks; holidays are the gaps. Reorganisation not confirmed: the July 2026 LGR decision for Derbyshire and Derby (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_DERBYSHIRE",
+    "country": "england",
+    "name": "Derbyshire County Council",
+    "place_name": "Derbyshire",
+    "authority_type": "county",
+    "region": "East Midlands",
+    "gss_code": "E10000007",
+    "dfe_la_code": 830,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools; schools may vary term dates within statutory rules, so the council advises checking with the school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://derbyshire.gov.uk/education/schools/term_dates_school_holidays",
+        "publisher": "Derbyshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to /education/schools/term-dates-school-holidays/school-term-dates-and-holidays.aspx. Teaching blocks with day counts; holidays are the gaps."
+      },
+      {
+        "url": "https://www.derbyshire.gov.uk/site-elements/documents/pdf/education/schools/term-dates-school-holidays/school-term-dates-2026-to-2027.pdf",
+        "publisher": "Derbyshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "'Derbyshire County Council School Calendar 2026/27' week-numbered month grid."
+      },
+      {
+        "url": "https://www.derbyshire.gov.uk/site-elements/documents/pdf/education/schools/term-dates-school-holidays/school-term-dates-2027-to-2028.pdf",
+        "publisher": "Derbyshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month grid; 2028-29 and 2029-30 PDFs follow the same filename pattern."
+      }
+    ],
+    "notes": "Derby City mirrors these dates. Reorganisation not confirmed: the July 2026 LGR decision for Derbyshire and Derby (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_DUDLEY",
+    "country": "england",
+    "name": "Dudley Metropolitan Borough Council",
+    "place_name": "Dudley",
+    "authority_type": "metropolitan_borough",
+    "region": "West Midlands",
+    "gss_code": "E08000027",
+    "dfe_la_code": 332,
+    "dates_set_by": "authority",
+    "scope": "Standard dates for schools in Dudley borough; academies need not follow them and schools set their own INSET days.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.dudley.gov.uk/residents/learning-and-school/school-information/school-term-dates",
+        "publisher": "Dudley Metropolitan Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2024-25",
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per term: start, half term, end, bank holidays and total working days. Lists Christmas Eve 2026 among 'bank holidays'."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). No PDF or.ics found."
+  },
+  {
+    "id": "ENGLAND_ESSEX",
+    "country": "england",
+    "name": "Essex County Council",
+    "place_name": "Essex",
+    "authority_type": "county",
+    "region": "East of England",
+    "gss_code": "E10000012",
+    "dfe_la_code": 881,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free, foundation and voluntary aided schools may set different dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.essex.gov.uk/schools-and-learning/schools/essex-school-terms-and-holidays/academic-year-2026-2027",
+        "publisher": "Essex County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per year. Landing page https://www.essex.gov.uk/school-terms-and-holidays (redirects to../essex-school-terms-and-holidays) links to 2025-26, 2026-27 and 2027-28 pages but shows no dates itself."
+      },
+      {
+        "url": "https://www.essex.gov.uk/schools-and-learning/schools/essex-school-terms-and-holidays/academic-year-2027-2028",
+        "publisher": "Essex County Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Same layout as the 2026-27 page."
+      },
+      {
+        "url": "https://secureschools.essex.gov.uk/displaydocument.aspx?docid=2476",
+        "publisher": "Essex County Council (Essex Schools Infolink)",
+        "origin": "other_official",
+        "format": "docx",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Editable Word month-grid calendar for schools; linked from schools.essex.gov.uk 2026-27 page."
+      }
+    ],
+    "notes": "Shares the Eastern Region pattern. Per-year URLs follow academic-year-YYYY-YYYY. Reorganisation not confirmed: the March 2026 decision to replace councils in Essex, Southend-on-Sea and Thurrock with new unitaries was withdrawn on 7 September 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders). The area is in the government's LGR review with all options open; the review letter of 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders) says any new councils would be elected in May 2028 and vest on 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_HEREFORDSHIRE",
+    "country": "england",
+    "name": "Herefordshire Council",
+    "place_name": "Herefordshire",
+    "authority_type": "unitary",
+    "region": "West Midlands",
+    "gss_code": "E06000019",
+    "dfe_la_code": 884,
+    "dates_set_by": "authority",
+    "scope": "Local authority maintained schools; academies and voluntary aided schools can set their own dates, and INSET days vary by school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.herefordshire.gov.uk/termdates",
+        "publisher": "Herefordshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per year: term starts, half term, term ends, plus bank holidays."
+      },
+      {
+        "url": "https://calendar.google.com/calendar/ical/a246ce47hicvaadvk198ds3198@group.calendar.google.com/public/basic.ics",
+        "publisher": "Herefordshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Public Google Calendar feed linked from the council page ('download our school term calendar'); holiday events only, with inconsistent SUMMARY text ('Half term', 'Half-term', 'Autumn Half Term'). Also holds past years."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities)."
+  },
+  {
+    "id": "ENGLAND_HERTFORDSHIRE",
+    "country": "england",
+    "name": "Hertfordshire County Council",
+    "place_name": "Hertfordshire",
+    "authority_type": "county",
+    "region": "East of England",
+    "gss_code": "E10000015",
+    "dfe_la_code": 919,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary-controlled schools must use these dates; academies, voluntary-aided, foundation and free schools need not.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.hertfordshire.gov.uk/schooltermdates",
+        "publisher": "Hertfordshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to /services/Schools-and-education/At-school/School-term-dates/School-term-dates.aspx. Lists start of term and holiday ranges, not term end dates."
+      },
+      {
+        "url": "https://www.hertfordshire.gov.uk/media-library/documents/schools-and-education/term-dates/termdates2627.pdf",
+        "publisher": "Hertfordshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Titled 'Eastern Regional Group School Term and Holiday Dates 2026/2027'; month-grid calendar."
+      },
+      {
+        "url": "https://www.hertfordshire.gov.uk/doc/sch/term/school-term-and-holiday-dates-2027-28.pdf",
+        "publisher": "Hertfordshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-grid calendar."
+      }
+    ],
+    "notes": "Community and VC schools add 5 INSET days and 1 occasional day of their own. Shares the Eastern Region pattern. Reorganisation not confirmed: the July 2026 LGR decision for Hertfordshire (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029. School discretion: Each school chooses 1 occasional day within the 196-day window, in addition to its 5 INSET days.",
+    "school_discretion_days": 1
+  },
+  {
+    "id": "ENGLAND_LEICESTER",
+    "country": "england",
+    "name": "Leicester City Council",
+    "place_name": "Leicester",
+    "authority_type": "unitary",
+    "region": "East Midlands",
+    "gss_code": "E06000016",
+    "dfe_la_code": 856,
+    "dates_set_by": "authority",
+    "scope": "All maintained and voluntary controlled schools in the city; academies and free schools can set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.leicester.gov.uk/schools-and-education/term-dates",
+        "publisher": "Leicester City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table of open/close dates for 2026-27; later years only as linked PDFs. The non-www host and old path (leicester.gov.uk/schools-and-learning/..) return a Cloudflare 403 to plain fetches."
+      },
+      {
+        "url": "https://www.leicester.gov.uk/sites/default/files/2026-03/Leicester%20City%20Council%20school%20term%20and%20holiday%20dates%202026-27_print.pdf",
+        "publisher": "Leicester City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar plus term table."
+      },
+      {
+        "url": "https://www.leicester.gov.uk/sites/default/files/2026-09/Leicester%20city%20council%20school%20term%20and%20holiday%20dates%202027-28_print.pdf",
+        "publisher": "Leicester City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar plus term table; PDFs for 2028-29 to 2031-32 are also linked (dates agreed after consultation)."
+      }
+    ],
+    "notes": "Six-term pattern starting late August (24 Aug 2026) with summer holiday from 12 Jul 2027. Close to but not identical to Leicestershire (2026-27 autumn matches; summer end differs; 2027-28 start 31 Aug vs 25 Aug). Reorganisation not confirmed: the July 2026 LGR decision for Leicestershire, Leicester and Rutland (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_LEICESTERSHIRE",
+    "country": "england",
+    "name": "Leicestershire County Council",
+    "place_name": "Leicestershire",
+    "authority_type": "county",
+    "region": "East Midlands",
+    "gss_code": "E10000018",
+    "dfe_la_code": 855,
+    "dates_set_by": "authority",
+    "scope": "Local authority schools; some schools follow a different pattern and set their own INSET days.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.leicestershire.gov.uk/education-and-children/schools-colleges-and-academies/school-term-dates",
+        "publisher": "Leicestershire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30",
+          "2030-31",
+          "2031-32"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "Akamai 'Access Denied' to automated requests; readable in a browser. Open/close and half-term dates per term for six years."
+      }
+    ],
+    "notes": "Early-start pattern (24 Aug 2026; summer close 6 Jul 2027). The linked 'School term dates 2022/2027' PDF is behind the same bot block and was not verified. Reorganisation not confirmed: the July 2026 LGR decision for Leicestershire, Leicester and Rutland (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_LINCOLNSHIRE",
+    "country": "england",
+    "name": "Lincolnshire County Council",
+    "place_name": "Lincolnshire",
+    "authority_type": "county",
+    "region": "East Midlands",
+    "gss_code": "E10000019",
+    "dfe_la_code": 925,
+    "dates_set_by": "authority",
+    "scope": "All community and voluntary-controlled schools; may not apply to voluntary-aided, foundation, free schools or academies.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.lincolnshire.gov.uk/school-attendance/school-term-times",
+        "publisher": "Lincolnshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table per school year: six terms, half terms and holidays (holidays run Saturday to Sunday/Monday)."
+      }
+    ],
+    "notes": "Summer 2027 holiday end shown as 'tbc'. A 'school term dates' open dataset is listed on data.gov.uk (dataset f9c3e77d-..), but its resource was not reachable, so not listed. Reorganisation not confirmed: the July 2026 LGR decision for Lincolnshire, North Lincolnshire and North East Lincolnshire (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_LUTON",
+    "country": "england",
+    "name": "Luton Borough Council",
+    "place_name": "Luton",
+    "authority_type": "unitary",
+    "region": "East of England",
+    "gss_code": "E06000032",
+    "dfe_la_code": 821,
+    "dates_set_by": "authority",
+    "scope": "Community schools; voluntary aided, foundation, free schools and academies set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.luton.gov.uk/schools-education/schools-colleges/school-terms-holidays",
+        "publisher": "Luton Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Guide split by calendar year: this page covers spring 2026 to autumn 2026; the 2027 terms are on the next guide page."
+      },
+      {
+        "url": "https://www.luton.gov.uk/schools-education/schools-colleges/school-terms-holidays/spring-2027-school-term-dates",
+        "publisher": "Luton Borough Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Spring and summer 2027 terms."
+      },
+      {
+        "url": "https://www.luton.gov.uk/sites/default/files/2026-08/school-term-holiday-and-other-closure-dates-2026-to-2027.pdf",
+        "publisher": "Luton Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "'Academic Calendar for Community Schools 2026/27' colour grid."
+      },
+      {
+        "url": "https://www.luton.gov.uk/sites/default/files/2026-08/school-term-holiday-and-other-closure-dates-2027-to-2028.pdf",
+        "publisher": "Luton Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour grid calendar; 2027-28 dates are not yet on the HTML pages."
+      }
+    ],
+    "notes": "Shares the Eastern Region pattern."
+  },
+  {
+    "id": "ENGLAND_NORFOLK",
+    "country": "england",
+    "name": "Norfolk County Council",
+    "place_name": "Norfolk",
+    "authority_type": "county",
+    "region": "East of England",
+    "gss_code": "E10000020",
+    "dfe_la_code": 926,
+    "dates_set_by": "authority",
+    "scope": "Community schools, community special schools, VC schools and nursery schools (Norfolk Model Calendar); foundation, VA, free schools and academies may set their own but most adopt it.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.norfolk.gov.uk/article/38151",
+        "publisher": "Norfolk County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "Cloudflare challenge refuses automated requests; read in a browser. Term-time blocks exclude the suggested staff training days."
+      }
+    ],
+    "notes": "Norfolk Model Calendar differs from the Eastern Region pattern in presentation: 'term time' starts Thu 3 Sep 2026 after suggested training days 1-2 Sep. Calendar PDFs (norfolk.gov.uk/media/40107/.. 2026-2027 and /media/46581/.. 2027-2028) are linked from the page but are behind the same bot protection; the 2026-27 one was read and is the 'Norfolk Model Calendar'. schools.norfolk.gov.uk per-year articles have been removed (404). Reorganisation not confirmed: the March 2026 decision to replace councils in Norfolk with new unitaries was withdrawn on 7 September 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders). The area is in the government's LGR review with all options open; the review letter of 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders) says any new councils would be elected in May 2028 and vest on 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_NORTH_NORTHAMPTONSHIRE",
+    "country": "england",
+    "name": "North Northamptonshire Council",
+    "place_name": "North Northamptonshire",
+    "authority_type": "unitary",
+    "region": "East Midlands",
+    "gss_code": "E06000061",
+    "dfe_la_code": 940,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free, foundation and voluntary aided schools may choose their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.northnorthants.gov.uk/schools-and-education/school-term-dates",
+        "publisher": "North Northamptonshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term ranges, half terms, holidays and bank holidays per year; 2028-29 is out to consultation until 31 Dec 2026."
+      }
+    ],
+    "notes": "2025-26 to 2026-27 dates match West Northamptonshire's; 2027-28 differs (NNC starts Wed 1 Sep 2027, WNC Thu 2 Sep 2027). Consultations run on northnorthants.citizenspace.com."
+  },
+  {
+    "id": "ENGLAND_NOTTINGHAM",
+    "country": "england",
+    "name": "Nottingham City Council",
+    "place_name": "Nottingham",
+    "authority_type": "unitary",
+    "region": "East Midlands",
+    "gss_code": "E06000018",
+    "dfe_la_code": 892,
+    "dates_set_by": "authority",
+    "scope": "All local authority maintained schools in Nottingham City; foundation, trust, VA schools, academies and free schools set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://nottinghamcity.gov.uk/terms",
+        "publisher": "Nottingham City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Text dates for 2026-27 and 2027-28; 2028-29 and 2029-30 only as linked PDF calendars. Recommended INSET days are highlighted in the calendars."
+      },
+      {
+        "url": "https://nottinghamcity.gov.uk/media/kzxozzks/2026-27-nottingham-city-terms-and-holidays-calendar.docx",
+        "publisher": "Nottingham City Council",
+        "origin": "other_official",
+        "format": "docx",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Word month-grid calendar."
+      },
+      {
+        "url": "https://nottinghamcity.gov.uk/media/wn0jjirj/2027-28-nottingham-city-terms-and-holidays-calendar-1.pdf",
+        "publisher": "Nottingham City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-grid calendar."
+      }
+    ],
+    "notes": "Same 2026-27 pattern as Nottinghamshire (two-week October half term 19-30 Oct 2026; summer term ends 28 Jul 2027). Reorganisation not confirmed: the July 2026 LGR decision for Nottinghamshire and Nottingham (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_NOTTINGHAMSHIRE",
+    "country": "england",
+    "name": "Nottinghamshire County Council",
+    "place_name": "Nottinghamshire",
+    "authority_type": "county",
+    "region": "East Midlands",
+    "gss_code": "E10000024",
+    "dfe_la_code": 891,
+    "dates_set_by": "authority",
+    "scope": "Nottinghamshire schools maintained by the county council; foundation, trust, voluntary aided schools and academies set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.nottinghamshire.gov.uk/education/school-holidays-and-closures/school-holiday-and-term-dates",
+        "publisher": "Nottinghamshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term-time blocks for 2026-27 plus a rendered month calendar; later years only as linked PDFs."
+      },
+      {
+        "url": "https://www.nottinghamshire.gov.uk/media/emsns0ar/icsschoolholidaycalender20262027.ics",
+        "publisher": "Nottinghamshire County Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "17 all-day VEVENTs: 'School holiday', 'Public holiday', 'School Administration Day (INSET day)'. Holidays rather than term blocks."
+      },
+      {
+        "url": "https://www.nottinghamshire.gov.uk/media/5082842/schoolholidayscalender20262027.pdf",
+        "publisher": "Nottinghamshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Printable holiday calendar."
+      }
+    ],
+    "notes": "Same 2026-27 pattern as Nottingham City. The 2027-28 to 2029-30 PDFs (/media/ou3jjjs1/.., /media/ikkls2nr/.., /media/qmrfnkla/..) appear image-based with no extractable text, so not listed. Reorganisation not confirmed: the July 2026 LGR decision for Nottinghamshire and Nottingham (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_PETERBOROUGH",
+    "country": "england",
+    "name": "Peterborough City Council",
+    "place_name": "Peterborough",
+    "authority_type": "unitary",
+    "region": "East of England",
+    "gss_code": "E06000031",
+    "dfe_la_code": 874,
+    "dates_set_by": "authority",
+    "scope": "Local authority maintained schools; foundation, trust, voluntary aided schools and academies set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.peterborough.gov.uk/schools-and-education/term-dates",
+        "publisher": "Peterborough City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term blocks with day counts; same text as Cambridgeshire's page."
+      }
+    ],
+    "notes": "Identical dates and wording to Cambridgeshire (shared service history; Eastern Region pattern). Reorganisation not confirmed: no LGR decision has been taken for Cambridgeshire and Peterborough; it is in the government's review (https://www.gov.uk/government/publications/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders; https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders). Any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_RUTLAND",
+    "country": "england",
+    "name": "Rutland County Council",
+    "place_name": "Rutland",
+    "authority_type": "unitary",
+    "region": "East Midlands",
+    "gss_code": "E06000017",
+    "dfe_la_code": 857,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools only; academies may set different dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.rutland.gov.uk/education-learning/term-dates",
+        "publisher": "Rutland County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Accordion per year listing open/close dates of six terms."
+      }
+    ],
+    "notes": "Two-week October half term (close 16 Oct, reopen 2 Nov 2026). No PDF or.ics found. Reorganisation not confirmed: the July 2026 LGR decision for Leicestershire, Leicester and Rutland (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_SANDWELL",
+    "country": "england",
+    "name": "Sandwell Metropolitan Borough Council",
+    "place_name": "Sandwell",
+    "authority_type": "metropolitan_borough",
+    "region": "West Midlands",
+    "gss_code": "E08000028",
+    "dfe_la_code": 333,
+    "dates_set_by": "authority",
+    "scope": "Sandwell's primary, secondary and special schools; some academies and voluntary aided church schools may not follow it.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.sandwell.gov.uk/schools-education/school-term-dates-holidays-202627-1",
+        "publisher": "Sandwell Metropolitan Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One page per year; https://www.sandwell.gov.uk/termdates still lands on the 2025/26 page."
+      },
+      {
+        "url": "https://www.sandwell.gov.uk/schools-education/school-term-dates-holidays-202728",
+        "publisher": "Sandwell Metropolitan Borough Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Same layout; note the inconsistent slug (202627-1 vs 202728)."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities)."
+  },
+  {
+    "id": "ENGLAND_SHROPSHIRE",
+    "country": "england",
+    "name": "Shropshire Council",
+    "place_name": "Shropshire",
+    "authority_type": "unitary",
+    "region": "West Midlands",
+    "gss_code": "E06000051",
+    "dfe_la_code": 893,
+    "dates_set_by": "authority",
+    "scope": "Shropshire-maintained schools; academies and free schools can set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://shropshire.gov.uk/schools-and-education/schools-and-term-dates/term-time-and-holiday-dates/",
+        "publisher": "Shropshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to the beta site https://next.shropshire.gov.uk/schools-and-education/term-time-and-holiday-dates/. Lists PD days and bank holidays."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). The linked '2027/28 Shropshire term dates calendar' PDF (shropshire.gov.uk/media/04ho1kus/..) returned 404 when checked; site is mid-migration."
+  },
+  {
+    "id": "ENGLAND_SOLIHULL",
+    "country": "england",
+    "name": "Solihull Metropolitan Borough Council",
+    "place_name": "Solihull",
+    "authority_type": "metropolitan_borough",
+    "region": "West Midlands",
+    "gss_code": "E08000029",
+    "dfe_la_code": 334,
+    "dates_set_by": "authority",
+    "scope": "Schools maintained by the council; voluntary aided schools, academies and free schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.solihull.gov.uk/schools-and-learning/school-term-dates",
+        "publisher": "Solihull Metropolitan Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Accordion per school year."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). No PDF or.ics found; the council offers email alerts instead."
+  },
+  {
+    "id": "ENGLAND_SOUTHEND_ON_SEA",
+    "country": "england",
+    "name": "Southend-on-Sea City Council",
+    "place_name": "Southend-on-Sea",
+    "authority_type": "unitary",
+    "region": "East of England",
+    "gss_code": "E06000033",
+    "dfe_la_code": 882,
+    "dates_set_by": "authority",
+    "scope": "Community schools in Southend-on-Sea (five named on the page); foundation, voluntary-aided schools and academies may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.southend.gov.uk/schools-colleges-university-essex/term-dates",
+        "publisher": "Southend-on-Sea City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term ranges and half terms per year as text."
+      }
+    ],
+    "notes": "Only five community schools are bound (named on the page); most others follow. Shares the Eastern Region pattern. Reorganisation not confirmed: the March 2026 decision to replace councils in Essex, Southend-on-Sea and Thurrock with new unitaries was withdrawn on 7 September 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders). The area is in the government's LGR review with all options open; the review letter of 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders) says any new councils would be elected in May 2028 and vest on 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_STAFFORDSHIRE",
+    "country": "england",
+    "name": "Staffordshire County Council",
+    "place_name": "Staffordshire",
+    "authority_type": "county",
+    "region": "West Midlands",
+    "gss_code": "E10000028",
+    "dfe_la_code": 860,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; foundation, voluntary-aided schools and academies may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.staffordshire.gov.uk/schoolterms",
+        "publisher": "Staffordshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to /schools-and-learning/school-term-dates. Lists the council's one fixed INSET day per year (e.g. 1 Sep 2026) separately from term start."
+      }
+    ],
+    "notes": "West Midlands pattern but pupils start a day later (2 Sep 2026) because of the fixed INSET day; Easter holiday 29 Mar-9 Apr 2027. The old printable PDF URL (/Education/Term-Dates-2026-2027-Printable-Calendar.pdf) now 404s. Reorganisation not confirmed: the July 2026 LGR decision for Staffordshire and Stoke-on-Trent (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_STOKE_ON_TRENT",
+    "country": "england",
+    "name": "Stoke-on-Trent City Council",
+    "place_name": "Stoke-on-Trent",
+    "authority_type": "unitary",
+    "region": "West Midlands",
+    "gss_code": "E06000021",
+    "dfe_la_code": 861,
+    "dates_set_by": "authority",
+    "scope": "Schools run by the city council; academies may choose their own but are encouraged to accept these dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.stoke.gov.uk/info/20007/schools_and_education/22/term_dates",
+        "publisher": "Stoke-on-Trent City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One page per term: this page is Autumn 2026; /2 to /9 are Spring 2027 to Summer 2029. https://www.stoke.gov.uk/termdates serves the first page."
+      },
+      {
+        "url": "https://www.stoke.gov.uk/info/20007/schools_and_education/22/term_dates/4",
+        "publisher": "Stoke-on-Trent City Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Autumn 2027 page; /5 and /6 hold spring and summer 2028."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). A reader must walk the numbered sub-pages; page numbers will shift as terms pass. Reorganisation not confirmed: the July 2026 LGR decision for Staffordshire and Stoke-on-Trent (https://www.gov.uk/government/publications/local-government-reorganisation-decision-letters-to-council-leaders) was withdrawn on 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders, 'withdrawn letter to 9 areas'). All options remain under review; any new councils would be elected May 2028 and vest 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_SUFFOLK",
+    "country": "england",
+    "name": "Suffolk County Council",
+    "place_name": "Suffolk",
+    "authority_type": "county",
+    "region": "East of England",
+    "gss_code": "E10000029",
+    "dfe_la_code": 935,
+    "dates_set_by": "authority",
+    "scope": "Local authority maintained (community and voluntary controlled) schools; academies, voluntary aided and free schools can set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.suffolk.gov.uk/children-families-and-learning/schools/school-term-and-holiday-dates/",
+        "publisher": "Suffolk County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Accordion per year; also lists recommended PD days."
+      },
+      {
+        "url": "https://www.suffolk.gov.uk/asset-library/school-term-dates-2026-2027-download-and-booklet-text.pdf",
+        "publisher": "Suffolk County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Text table of term and half-term dates."
+      },
+      {
+        "url": "https://www.suffolk.gov.uk/asset-library/school-term-dates-2027-20281.pdf",
+        "publisher": "Suffolk County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Text table; an older copy also exists at /asset-library/school-term-dates-2027-2028.pdf."
+      }
+    ],
+    "notes": "Shares the Eastern Region pattern. Reorganisation not confirmed: the March 2026 decision to replace councils in Suffolk with new unitaries was withdrawn on 7 September 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders). The area is in the government's LGR review with all options open; the review letter of 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders) says any new councils would be elected in May 2028 and vest on 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_TELFORD_AND_WREKIN",
+    "country": "england",
+    "name": "Telford and Wrekin Council",
+    "place_name": "Telford and Wrekin",
+    "authority_type": "unitary",
+    "region": "West Midlands",
+    "gss_code": "E06000020",
+    "dfe_la_code": 894,
+    "dates_set_by": "authority",
+    "scope": "Standard term dates for maintained schools; academies and free schools may differ, and each school sets five PD days.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.telford.gov.uk/schools-and-learning/school-term-dates",
+        "publisher": "Telford and Wrekin Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30",
+          "2030-31"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Tabbed per year (all in the HTML); start/end of term and half term plus public holidays."
+      },
+      {
+        "url": "https://www.telford.gov.uk/media/xmbhtjn5/copy-of-agreed-t-w-term-dates-2026-27.pdf",
+        "publisher": "Telford and Wrekin Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid."
+      },
+      {
+        "url": "https://www.telford.gov.uk/media/omsf3wib/copy-of-agreed-t-w-term-dates-2027-28_.pdf",
+        "publisher": "Telford and Wrekin Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities)."
+  },
+  {
+    "id": "ENGLAND_THURROCK",
+    "country": "england",
+    "name": "Thurrock Council",
+    "place_name": "Thurrock",
+    "authority_type": "unitary",
+    "region": "East of England",
+    "gss_code": "E06000034",
+    "dfe_la_code": 883,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, foundation and voluntary-aided schools may vary.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.thurrock.gov.uk/school-calendars/school-calendar-202627",
+        "publisher": "Thurrock Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table of school-time and holiday periods without years in the cells; has spelling typos ('Feburary')."
+      },
+      {
+        "url": "https://www.thurrock.gov.uk/school-calendars",
+        "publisher": "Thurrock Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to the newest year page (currently /school-calendars/school-calendar-202728). Its Christmas row prints 'Tuesday 4 January 2027' where 2028 is meant."
+      },
+      {
+        "url": "https://www.thurrock.gov.uk/sites/default/files/assets/documents/thurrock_school_term_dates_holiday_dates_2026-2027.pdf",
+        "publisher": "Thurrock Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-grid calendar."
+      },
+      {
+        "url": "https://www.thurrock.gov.uk/sites/default/files/2026-07/Thurrock%20LA%20School%20Term%20Dates%202027-2028.pdf",
+        "publisher": "Thurrock Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-grid calendar for community and VC schools."
+      }
+    ],
+    "notes": "Shares the Eastern Region pattern. Reorganisation not confirmed: the March 2026 decision to replace councils in Essex, Southend-on-Sea and Thurrock with new unitaries was withdrawn on 7 September 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders). The area is in the government's LGR review with all options open; the review letter of 29 October 2026 (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders) says any new councils would be elected in May 2028 and vest on 1 April 2029."
+  },
+  {
+    "id": "ENGLAND_WALSALL",
+    "country": "england",
+    "name": "Walsall Council",
+    "place_name": "Walsall",
+    "authority_type": "metropolitan_borough",
+    "region": "West Midlands",
+    "gss_code": "E08000030",
+    "dfe_la_code": 335,
+    "dates_set_by": "authority",
+    "scope": "Walsall maintained schools; some academies, foundation, free or voluntary aided schools may not follow this schedule.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://go.walsall.gov.uk/schools-and-learning/school-term-dates",
+        "publisher": "Walsall Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per academic year: starts, half term, ends."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). No PDF or.ics found."
+  },
+  {
+    "id": "ENGLAND_WARWICKSHIRE",
+    "country": "england",
+    "name": "Warwickshire County Council",
+    "place_name": "Warwickshire",
+    "authority_type": "county",
+    "region": "West Midlands",
+    "gss_code": "E10000031",
+    "dfe_la_code": 937,
+    "dates_set_by": "authority",
+    "scope": "All community and voluntary controlled schools; academies, foundation and aided schools set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.warwickshire.gov.uk/schoolholidaydates",
+        "publisher": "Warwickshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per term with the two council-set training days marked."
+      },
+      {
+        "url": "https://api.warwickshire.gov.uk/documents/WCCC-555761535-884",
+        "publisher": "Warwickshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar PDF served from the council document API."
+      },
+      {
+        "url": "https://api.warwickshire.gov.uk/documents/WCCC-555761535-864",
+        "publisher": "Warwickshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar PDF."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). Council sets two of the five training days (1 Sep 2026, 4 Jan 2027); Easter holiday 29 Mar-9 Apr 2027. Reorganisation not confirmed: on 29 October 2026 ministers said they were 'minded to' replace the county and districts of Warwickshire with two unitaries (North Warwickshire and South Warwickshire), elections May 2028 and vesting April 2029 (https://www.gov.uk/government/publications/local-government-reorganisation-minded-to-decision-letters-to-council-leaders); representations close 14 December 2026 and any final decision needs Parliamentary approval."
+  },
+  {
+    "id": "ENGLAND_WEST_NORTHAMPTONSHIRE",
+    "country": "england",
+    "name": "West Northamptonshire Council",
+    "place_name": "West Northamptonshire",
+    "authority_type": "unitary",
+    "region": "East Midlands",
+    "gss_code": "E06000062",
+    "dfe_la_code": 941,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free, foundation and voluntary aided schools may choose their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.westnorthants.gov.uk/early-years-schools-and-education/term-dates",
+        "publisher": "West Northamptonshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term ranges, half terms, holidays and bank holidays per year."
+      }
+    ],
+    "notes": "Matches North Northamptonshire for 2025-26 and 2026-27 (common former-Northamptonshire pattern) but not 2027-28. No PDF or.ics found."
+  },
+  {
+    "id": "ENGLAND_WOLVERHAMPTON",
+    "country": "england",
+    "name": "City of Wolverhampton Council",
+    "place_name": "Wolverhampton",
+    "authority_type": "metropolitan_borough",
+    "region": "West Midlands",
+    "gss_code": "E08000031",
+    "dfe_la_code": 336,
+    "dates_set_by": "authority",
+    "scope": "Dates published by the council following consultation; schools may change them and set INSET days, and academies may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.wolverhampton.gov.uk/education-and-schools/school-term-dates",
+        "publisher": "City of Wolverhampton Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term-time blocks and half terms per year."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). No PDF or.ics found."
+  },
+  {
+    "id": "ENGLAND_WORCESTERSHIRE",
+    "country": "england",
+    "name": "Worcestershire County Council",
+    "place_name": "Worcestershire",
+    "authority_type": "county",
+    "region": "West Midlands",
+    "gss_code": "E10000034",
+    "dfe_la_code": 885,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, foundation, free and voluntary aided schools set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.worcestershire.gov.uk/council-services/schools-education-and-learning/apply-school-place/school-term-dates",
+        "publisher": "Worcestershire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table of 'school closes on / re-opens on' per holiday; old URL /cms/school-information.aspx redirects here."
+      }
+    ],
+    "notes": "Shares the common West Midlands pattern: 2026-27 terms 4 Jan-25 Mar and 12 Apr-21 Jul 2027 with autumn ending 18 Dec 2026, and in 2027-28 an Easter holiday of 10-21 Apr 2028 (Coventry's cabinet report for 2026-27 states its dates match those of other West Midlands authorities). Holidays are given as close and reopen days rather than term blocks. Reorganisation not confirmed: on 29 October 2026 ministers said they were 'minded to' replace the county and districts of Worcestershire with two unitaries (North Worcestershire and South Worcestershire), elections May 2028 and vesting April 2029 (https://www.gov.uk/government/publications/local-government-reorganisation-minded-to-decision-letters-to-council-leaders); representations close 14 December 2026 and any final decision needs Parliamentary approval."
+  }
+]

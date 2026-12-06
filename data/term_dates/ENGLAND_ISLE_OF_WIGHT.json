@@ -1,0 +1,127 @@
+{
+  "authority": "ENGLAND_ISLE_OF_WIGHT",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Published without weekday names, as a start date, half-term range and end date per term; only the half terms are named as holidays. Set for community and voluntary controlled schools; academies set their own. Each school takes up to five development days (listed per school on the page), which can move its term start or end. Two-week October half term (19 to 30 October 2026); summer term ends Wednesday 28 July 2027.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-16"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-28"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-19",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.iow.gov.uk/article/2429/School-term-dates-and-development-day-closures",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Published without weekday names, as a start date, half-term range and end date per term; only the half terms are named as holidays. Set for community and voluntary controlled schools; academies set their own. Each school takes up to five development days (listed per school on the page), which can move its term start or end. Two-week October half term (18 to 29 October 2027); summer term ends Friday 28 July 2028.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-28"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-18",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.iow.gov.uk/article/2429/School-term-dates-and-development-day-closures",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

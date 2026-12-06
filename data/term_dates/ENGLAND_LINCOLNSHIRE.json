@@ -1,0 +1,153 @@
+{
+  "authority": "ENGLAND_LINCOLNSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-14",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-24",
+          "end": "2026-11-01"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-19",
+          "end": "2027-01-04"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-13",
+          "end": "2027-02-21"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-13"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-29",
+          "end": "2027-06-06"
+        }
+      ],
+      "source": {
+        "url": "https://www.lincolnshire.gov.uk/school-attendance/school-term-times",
+        "retrieved": "2026-12-05",
+        "sha256": "e835eef023815595dae0103e846440fb315bccf8b7df887ef48a7bc2dc1f7096"
+      },
+      "notes": "Summer holiday starts Thursday 22 July 2027; its end is published as \"tbc\", so it is not listed."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-19",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-23",
+          "end": "2027-10-31"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-18",
+          "end": "2028-01-04"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-12",
+          "end": "2028-02-20"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-01",
+          "end": "2028-04-18"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-27",
+          "end": "2028-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.lincolnshire.gov.uk/school-attendance/school-term-times",
+        "retrieved": "2026-12-05",
+        "sha256": "e835eef023815595dae0103e846440fb315bccf8b7df887ef48a7bc2dc1f7096"
+      },
+      "notes": "Summer holiday starts Saturday 22 July 2028; its end is published as \"tbc\", so it is not listed."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "authority": "SCOTLAND_EAST_AYRSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The council lists holidays, in-service days and pupil return dates but not last days; each term ends on the last weekday before the next listed holiday or in-service day. In-service days 17-18 Aug 2026, 19 Oct 2026 (after the October holidays) and 16 Feb 2027 (after the February local holidays) fall between pupil terms. Local holiday (May Day) 3 May 2027 is a bank holiday. The printable PDF matches the page.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-19",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-20",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-05",
+          "end": "2027-02-11"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-17",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-12",
+          "end": "2027-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holidays",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and New Year",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Local holidays",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holidays",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holidays",
+          "start": "2027-06-30",
+          "end": "2027-08-13",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-18",
+          "name": "Local holiday (Ayr Gold Cup weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Local holiday (Ayr Gold Cup weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "May Day local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.east-ayrshire.gov.uk/EducationAndLearning/SchoolHolidays.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "a5e2b29e3bd424d5723a074ae16ff6a875bec1dbb7438b7e2717288f8274acb7"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The council lists holidays, in-service days and pupil return dates but not last days; each term ends on the last weekday before the next listed holiday or in-service day. The September local holidays are 'subject to change in alignment with Ayr Gold Cup weekend'. In-service days 16-17 Aug 2027, 25 Oct 2027, 22 Feb 2028 and 18 Apr 2028 fall between pupil terms. Local holiday (May Day) 1 May 2028 is a bank holiday. The printable PDF matches the page.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-26",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-05",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-23",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-19",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holidays",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and New Year",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Local holiday",
+          "start": "2028-02-21",
+          "end": "2028-02-21",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holidays",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holidays",
+          "start": "2028-07-03",
+          "end": "2028-08-11",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-17",
+          "name": "Local holiday (Ayr Gold Cup weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-20",
+          "name": "Local holiday (Ayr Gold Cup weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "May Day local holiday",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.east-ayrshire.gov.uk/EducationAndLearning/SchoolHolidays.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "a5e2b29e3bd424d5723a074ae16ff6a875bec1dbb7438b7e2717288f8274acb7"
+      }
+    }
+  ]
+}

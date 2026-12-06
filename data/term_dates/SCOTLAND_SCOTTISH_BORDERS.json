@@ -1,0 +1,170 @@
+{
+  "authority": "SCOTLAND_SCOTTISH_BORDERS",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Each school cluster also has one casual holiday, not included: Berwickshire Mon 24 May 2027; Cheviot (Kelso and Jedburgh), Earlston, Eyemouth, Galashiels and Peebles Tue 1 Dec 2026; Hawick Common Riding Fri 11 Jun 2027; Selkirk Common Riding Fri 18 Jun 2027. In-service days 17-18 Aug 2026, 19 Oct 2026 and 15 Feb 2027 fall between pupil terms. Schools also close on St Andrew's Day (30 Nov 2026), Good Friday (26 Mar 2027) and May Day (3 May 2027), all bank holidays. No summer holiday range is published.",
+      "terms": [
+        {
+          "name": "Autumn term (part 1)",
+          "start": "2026-08-19",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Autumn term (part 2)",
+          "start": "2026-10-20",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Winter/Spring term (part 1)",
+          "start": "2027-01-06",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Winter/Spring term (part 2)",
+          "start": "2027-02-16",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer term",
+          "start": "2027-04-19",
+          "end": "2027-07-01"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2026-12-23",
+          "end": "2027-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term holiday",
+          "start": "2027-02-08",
+          "end": "2027-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holidays",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-11-30",
+          "name": "St Andrew's Day holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-04",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.scotborders.gov.uk/schools-learning/term-holiday-closure-dates/2",
+        "retrieved": "2026-12-05",
+        "sha256": "c4f0f3363ed2a1c34ba6d5b58da536f0c9ad0a1e5b5da06d868918e212f7bf58"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The council closes schools for St Andrew's Day on Mon 29 Nov 2027 (the bank holiday is Tue 30 Nov). Each school cluster also has one casual holiday, not included: Berwickshire Mon 29 May 2028; Cheviot (Kelso and Jedburgh), Earlston, Eyemouth, Galashiels and Peebles Tue 30 Nov 2027; Hawick Common Riding Fri 9 Jun 2028; Selkirk Common Riding Fri 16 Jun 2028. In-service days 16-17 Aug 2027, 18 Oct 2027 and 21 Feb 2028 fall between pupil terms. May Day (1 May 2028) is a bank holiday. No summer holiday range is published.",
+      "terms": [
+        {
+          "name": "Autumn term (part 1)",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Autumn term (part 2)",
+          "start": "2027-10-19",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Winter/Spring term (part 1)",
+          "start": "2028-01-06",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Winter/Spring term (part 2)",
+          "start": "2028-02-22",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer term",
+          "start": "2028-04-17",
+          "end": "2028-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2027-12-22",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term holiday",
+          "start": "2028-02-14",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holidays",
+          "start": "2028-04-03",
+          "end": "2028-04-14",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-29",
+          "name": "St Andrew's Day holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.scotborders.gov.uk/schools-learning/term-holiday-closure-dates/3",
+        "retrieved": "2026-12-05",
+        "sha256": "b184fda153bae56f7d31b11a8739eef0e0f250e5849b53c324a3a10e6194172a"
+      }
+    }
+  ]
+}

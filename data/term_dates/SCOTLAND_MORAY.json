@@ -1,0 +1,255 @@
+{
+  "authority": "SCOTLAND_MORAY",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Each Associated School Group (ASG) also has one occasional day holiday, which differs by ASG and is not included. For 2026-27: Tue 16 Feb 2027 for the Buckie, Elgin Academy, Elgin High, Forres, Lossiemouth and Milne's ASGs; Mon 7 Jun 2027 for the Keith and Speyside ASGs. In-service days 17-18 Aug 2026 and 11 Feb 2027 (before the mid-term holiday) fall between pupil terms. The 31 May / 1 Jun 2027 in-service days are the two additional days granted to all Scottish schools (31 May is also the Spring bank holiday). May Day 3 May 2027 is a bank holiday. The PDF revised 1 Dec 2026 matches the page.",
+      "terms": [
+        {
+          "name": "Autumn Term",
+          "start": "2026-08-19",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Winter Term",
+          "start": "2026-10-26",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Spring Term 1",
+          "start": "2027-01-06",
+          "end": "2027-02-10"
+        },
+        {
+          "name": "Spring Term 2",
+          "start": "2027-02-16",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer Term",
+          "start": "2027-04-12",
+          "end": "2027-07-02"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-23",
+          "end": "2027-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid Term Holiday",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring Holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-11-09",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-11-10",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-06-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.moray.gov.uk/learning-and-education/schools/school-term-dates-and-holidays/",
+        "retrieved": "2026-12-05",
+        "sha256": "ecdc954da008a053e916eb0a79cccb559b2288cdcb066c6f65dd171ede6d7e0c"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Each Associated School Group (ASG) also has one occasional day holiday, which differs by ASG and is not included. The 2027-28 occasional days are not yet agreed. In-service days 16-17 Aug 2027 and 10 Feb 2028 fall between pupil terms. May Day 1 May 2028 is a bank holiday. The PDF matches the page.",
+      "terms": [
+        {
+          "name": "Autumn Term",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Winter Term",
+          "start": "2027-10-25",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Spring Term 1",
+          "start": "2028-01-05",
+          "end": "2028-02-09"
+        },
+        {
+          "name": "Spring Term 2",
+          "start": "2028-02-15",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer Term",
+          "start": "2028-04-17",
+          "end": "2028-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-Term Holiday",
+          "start": "2028-02-11",
+          "end": "2028-02-14",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring Holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-14",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-08",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-11-09",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.moray.gov.uk/learning-and-education/schools/school-term-dates-and-holidays/",
+        "retrieved": "2026-12-05",
+        "sha256": "ecdc954da008a053e916eb0a79cccb559b2288cdcb066c6f65dd171ede6d7e0c"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Each Associated School Group (ASG) also has one occasional day holiday, which differs by ASG and is not included. The 2028-29 occasional days are not yet agreed. Taken from the PDF updated 1 Dec 2026 because the web page gives the Christmas holiday end as 'Friday 5 January 2028' (5 Jan 2028 is a Wednesday); the PDF reads Friday 5 January 2029, consistent with the spring term starting Mon 8 Jan 2029. All other dates agree. In-service days 21-22 Aug 2028 and 15 Feb 2029 fall between pupil terms. May Day 7 May 2029 is a bank holiday.",
+      "terms": [
+        {
+          "name": "Autumn Term",
+          "start": "2028-08-23",
+          "end": "2028-10-13"
+        },
+        {
+          "name": "Winter Term",
+          "start": "2028-10-30",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring Term 1",
+          "start": "2029-01-08",
+          "end": "2029-02-14"
+        },
+        {
+          "name": "Spring Term 2",
+          "start": "2029-02-20",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer Term",
+          "start": "2029-04-16",
+          "end": "2029-07-06"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn holiday",
+          "start": "2028-10-16",
+          "end": "2028-10-27",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2028-12-25",
+          "end": "2029-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid Term Holiday",
+          "start": "2029-02-16",
+          "end": "2029-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring Holiday",
+          "start": "2029-03-30",
+          "end": "2029-04-13",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2028-11-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-11-07",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2029-05-07",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.moray.gov.uk/media/l53hey55/school-term-holiday-dates-2026-2029-updated-1-dec-26.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "e04e3d45878bbb8d240a78ef4547b1207163391390a2b9cf2ab1fc9227caeb2d"
+      }
+    }
+  ]
+}

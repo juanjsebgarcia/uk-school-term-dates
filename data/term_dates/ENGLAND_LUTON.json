@@ -1,0 +1,128 @@
+{
+  "authority": "ENGLAND_LUTON",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.luton.gov.uk/schools-education/schools-colleges/school-terms-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "c42733a09d110fe3831efaaeaabd58f0241ee9fec3ee5c66f721f8151a9e4f55"
+      },
+      "notes": "Autumn 2026 from this page; spring and summer 2027 from https://www.luton.gov.uk/schools-education/schools-colleges/school-terms-holidays/spring-2027-school-term-dates. Block ends either side of each half term are the weekdays next to the published half-term week. Agrees with the 2026-27 PDF calendar."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.luton.gov.uk/sites/default/files/2026-08/school-term-holiday-and-other-closure-dates-2027-to-2028.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "a87aba2fc4360f605b74e9f80fae12d39e547910142c87288c9bf8e409101661"
+      },
+      "notes": "Only source is the colour-grid PDF calendar (\"Approved by the Council's Executive on 20 July 2026\"); term blocks read from its shading. Holidays are not named, so none are listed."
+    }
+  ]
+}

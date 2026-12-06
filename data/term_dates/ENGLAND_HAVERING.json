@@ -1,0 +1,198 @@
+{
+  "authority": "ENGLAND_HAVERING",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "corroborated",
+      "notes": "The council PDF's summary line says 'Monday 4 January 2027 to Friday 25 March 2027'; 25 March 2027 is a Thursday. 3 community schools confirm spring term ends Thursday 25 March and the Easter holiday runs Friday 26 March to Friday 9 April 2027 (pupils return Monday 12 April). Other dates as the council PDF; holiday dates read from its calendar shading (names are not published).",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-23",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.havering.gov.uk/downloads/file/7028/term-dates-2026-2027",
+        "retrieved": "2026-12-05",
+        "sha256": "992257c7bdad3e4a0cafb70b8b00c60a4ca74b36c983557e1bbedd9adf1b4e27"
+      },
+      "corroboration": {
+        "basis": "Havering's 2026-27 PDF gives a spring term end day that does not match its date (Friday 25 March 2027, a Thursday); three community schools publish Thursday 25 March 2027 as the last day of spring term.",
+        "agreed": "spring term end and Easter holiday (Thursday 25 March; 26 March to 9 April 2027), February and May half terms; each school's INSET days excluded",
+        "schools": [
+          {
+            "name": "Harold Wood Primary School",
+            "urn": "102269",
+            "type": "Community school",
+            "url": "https://haroldwoodprimary.com/key-information/term-dates-",
+            "retrieved": "2026-12-06",
+            "sha256": "8761b71d7cdaa680baa5cf7c3d0487bf74898e6c325f243f25e538253d5083d1",
+            "seed_code": null
+          },
+          {
+            "name": "Squirrels Heath Primary School",
+            "urn": "102303",
+            "type": "Community school",
+            "url": "https://www.squirrelsheathprimary.org.uk/Term-Dates",
+            "retrieved": "2026-12-06",
+            "sha256": "79fb1e0f7fd29f9391cba54407bad637a5640e9494f94848a2ca54add6be4af0",
+            "seed_code": null
+          },
+          {
+            "name": "Gidea Park Primary School",
+            "urn": "102308",
+            "type": "Community school",
+            "url": "https://www.gideapkprimary.org.uk/Term-Dates",
+            "retrieved": "2026-12-06",
+            "sha256": "5ab97d12599891ce34ab2c040a306d7f2296d435b6f18c58b2579a85d61e9af0",
+            "seed_code": null
+          }
+        ]
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Holiday dates read from the calendar shading (names are not published).",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.havering.gov.uk/downloads/file/7346/term-dates-2027-2028",
+        "retrieved": "2026-12-05",
+        "sha256": "90f66d11c1ad85b581f18c21421487b2b114b4708c54d6f3e53d22323b1336e2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "authority": "SCOTLAND_PERTH_AND_KINROSS",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The council's spring term (7 Jan - 25 Mar 2027) is split at the February break, which the council lists as an in-service day (10 Feb) followed by two occasional holidays (11-12 Feb). In-service day 17 Aug 2026 falls before term. May Day 3 May 2027 is a bank holiday. Page last modified 18 Sep 2026; no additional 2026-27 in-service days were shown on 2026-12-05.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2026-08-18",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Winter term",
+          "start": "2026-10-26",
+          "end": "2026-12-23"
+        },
+        {
+          "name": "Spring term 1",
+          "start": "2027-01-07",
+          "end": "2027-02-09"
+        },
+        {
+          "name": "Spring term 2",
+          "start": "2027-02-15",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer term",
+          "start": "2027-04-12",
+          "end": "2027-07-01"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-24",
+          "end": "2027-01-06",
+          "kind": "christmas"
+        },
+        {
+          "name": "Occasional holidays",
+          "start": "2027-02-11",
+          "end": "2027-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-11-12",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-11-13",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.pkc.gov.uk/schoolholiday",
+        "retrieved": "2026-12-05",
+        "sha256": "c8a5df5c58c42492c89495f4317dfda3892ba88e7698a38266005c3fbf3aa189"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The spring term is split at the mid-term holiday; in-service day 14 Feb 2028 precedes it. In-service days 16-17 Aug 2027 fall before term.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Winter term",
+          "start": "2027-10-25",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Spring term 1",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring term 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer term",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term holiday",
+          "start": "2028-02-15",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-12",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-26",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.pkc.gov.uk/schoolholiday",
+        "retrieved": "2026-12-05",
+        "sha256": "c8a5df5c58c42492c89495f4317dfda3892ba88e7698a38266005c3fbf3aa189"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "The spring term is split at the mid-term holiday; in-service day 12 Feb 2029 precedes it. In-service days 14-15 Aug 2028 fall before term.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2028-08-16",
+          "end": "2028-10-06"
+        },
+        {
+          "name": "Winter term",
+          "start": "2028-10-23",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring term 1",
+          "start": "2029-01-08",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring term 2",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer term",
+          "start": "2029-04-16",
+          "end": "2029-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn holiday",
+          "start": "2028-10-09",
+          "end": "2028-10-20",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2028-12-25",
+          "end": "2029-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term holiday",
+          "start": "2029-02-13",
+          "end": "2029-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2029-03-30",
+          "end": "2029-04-13",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2028-11-17",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2029-05-25",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.pkc.gov.uk/schoolholiday",
+        "retrieved": "2026-12-05",
+        "sha256": "c8a5df5c58c42492c89495f4317dfda3892ba88e7698a38266005c3fbf3aa189"
+      }
+    }
+  ]
+}

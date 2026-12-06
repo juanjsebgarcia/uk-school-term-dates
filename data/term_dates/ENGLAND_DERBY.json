@@ -1,0 +1,134 @@
+{
+  "authority": "ENGLAND_DERBY",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-04",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-26"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.derby.gov.uk/education-and-learning/schools-and-colleges/term-holiday-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "363304cb29ae14fde61904e66fb35732237a615d7d0dd0671e25b995f9580fa1"
+      },
+      "notes": "Only teaching blocks are published; holidays are the gaps between them. Agrees with the 2026-27 PDF calendar."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "provisional",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-06",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-24"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.derby.gov.uk/education-and-learning/schools-and-colleges/term-holiday-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "363304cb29ae14fde61904e66fb35732237a615d7d0dd0671e25b995f9580fa1"
+      },
+      "notes": "Only teaching blocks are published; holidays are the gaps between them. Marked \"subject to final agreement by Council Cabinet\". The page prints Summer 1 as ending \"Monday 26 May 2028\"; 26 May 2028 is a Friday, and the council's 2027-28 PDF calendar (headed \"Option A\") shows Friday 26 May as the last day, so that date is used."
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "provisional",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-05",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-08",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-26",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-25"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.derby.gov.uk/education-and-learning/schools-and-colleges/term-holiday-dates/",
+        "retrieved": "2026-12-06",
+        "sha256": "363304cb29ae14fde61904e66fb35732237a615d7d0dd0671e25b995f9580fa1"
+      },
+      "notes": "Only teaching blocks are published; holidays are the gaps between them. Marked \"subject to final agreement by Council Cabinet\". The page prints Summer 1 as ending \"Friday 25 May 2028\" (and Autumn 2 as 24 days, though 30 Oct-22 Dec is 40); the council's 2028-29 PDF calendar (derby-city-school-term-dates2028-29.pdf, headed \"Option A\", sha256 432e9ca85d57636d1eb59fe188e4c43f83cc381ed3a9ce994e11c671d920dd5e) shows Friday 25 May 2029 as the last day before the half term, so that date is used. All other blocks agree with the PDF, and the stated term totals (74, 54, 67; 195) match the dates."
+    }
+  ]
+}

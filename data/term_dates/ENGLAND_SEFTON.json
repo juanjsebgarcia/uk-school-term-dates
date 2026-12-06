@@ -1,0 +1,191 @@
+{
+  "authority": "ENGLAND_SEFTON",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.sefton.gov.uk/schools-learning/school-term-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "5851ac48744c38b36f62eb85c4538bbacb7d6bd7d47ed4dfb13cf51d5503c69f"
+      },
+      "notes": "Recommended model; the 195 days include five INSET days set by schools (not listed). Source gives term start/end and half terms without weekday names; Christmas, Easter and summer breaks are the gaps between terms. Only one official source."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.sefton.gov.uk/schools-learning/school-term-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "5851ac48744c38b36f62eb85c4538bbacb7d6bd7d47ed4dfb13cf51d5503c69f"
+      },
+      "notes": "Recommended model; the 195 days include five INSET days set by schools (not listed). Source gives term start/end and half terms without weekday names; Christmas, Easter and summer breaks are the gaps between terms. Only one official source."
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-01",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-20"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-03",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.sefton.gov.uk/schools-learning/school-term-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "5851ac48744c38b36f62eb85c4538bbacb7d6bd7d47ed4dfb13cf51d5503c69f"
+      },
+      "notes": "Recommended model; the 195 days include five INSET days set by schools (not listed). Source gives term start/end and half terms without weekday names; Christmas, Easter and summer breaks are the gaps between terms. Only one official source."
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "authority": "ENGLAND_MEDWAY",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "195 days including five staff development days each school chooses. Easter break published as Tuesday 30 March to Friday 9 April 2027, after the Good Friday and Easter Monday bank holidays.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn break",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas break",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "February break",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter break",
+          "kind": "easter",
+          "start": "2027-03-30",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Late spring break",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.medway.gov.uk/info/200137/schools_and_learning/355/school_term_dates",
+        "retrieved": "2026-12-05",
+        "sha256": "1555203fabe51009c0a1bc830d5d1c90f692a6ae97d90c9d3e0f6317935c1d0c"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "195 days including five staff development days each school chooses. Term 1 starts Monday 6 September 2027. Easter break published as 3 to 14 April 2028; Easter Monday 17 April is a bank holiday and Term 5 starts Tuesday 18 April.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-26"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn break",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas break",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2027-12-31"
+        },
+        {
+          "name": "February break",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter break",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-14"
+        },
+        {
+          "name": "Late spring break",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.medway.gov.uk/info/200137/schools_and_learning/355/school_term_dates",
+        "retrieved": "2026-12-05",
+        "sha256": "1555203fabe51009c0a1bc830d5d1c90f692a6ae97d90c9d3e0f6317935c1d0c"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "195 days including five staff development days each school chooses. Term 1 starts Friday 1 September 2028; Term 6 ends Monday 23 July 2029.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2028-09-01",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Term 2",
+          "start": "2028-10-30",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Term 3",
+          "start": "2029-01-08",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Term 4",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Term 5",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Term 6",
+          "start": "2029-06-04",
+          "end": "2029-07-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn break",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Christmas break",
+          "kind": "christmas",
+          "start": "2028-12-25",
+          "end": "2029-01-05"
+        },
+        {
+          "name": "February break",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Easter break",
+          "kind": "easter",
+          "start": "2029-04-02",
+          "end": "2029-04-13"
+        },
+        {
+          "name": "Late spring break",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.medway.gov.uk/info/200137/schools_and_learning/355/school_term_dates",
+        "retrieved": "2026-12-05",
+        "sha256": "1555203fabe51009c0a1bc830d5d1c90f692a6ae97d90c9d3e0f6317935c1d0c"
+      }
+    }
+  ]
+}

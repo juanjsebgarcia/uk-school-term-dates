@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Check your own school's dates
+    url: https://github.com/juanjsebgarcia/uk-school-term-dates#what-it-covers-and-what-it-does-not
+    about: This project covers council-level dates. Academies and some schools set their own; always confirm with the school.

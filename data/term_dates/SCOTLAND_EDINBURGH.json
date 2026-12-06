@@ -1,0 +1,185 @@
+{
+  "authority": "SCOTLAND_EDINBURGH",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Holiday spans include the in-service days that follow them (19 Oct 2026, 5 Jan 2027), as the page publishes them; 19 Apr 2027 is the Edinburgh Spring Holiday. In-service days 10-11 Aug 2026 fall before term. Good Friday (26 Mar) and May Day (3 May 2027) are bank holidays. The printable PDF (five in-service days, 190 pupil days) matches the page; no additional 2026-27 in-service days had been published on 2026-12-05.",
+      "terms": [
+        {
+          "name": "Autumn Term 1",
+          "start": "2026-08-12",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Autumn Term 2",
+          "start": "2026-10-20",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring Term 1",
+          "start": "2027-01-06",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring Term 2",
+          "start": "2027-02-22",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer Term",
+          "start": "2027-04-20",
+          "end": "2027-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Mid term break",
+          "start": "2026-10-12",
+          "end": "2026-10-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Winter holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid term break",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holidays",
+          "start": "2027-04-05",
+          "end": "2027-04-19",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-14",
+          "name": "Autumn holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-04",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-24",
+          "name": "Victoria Day",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.edinburgh.gov.uk/schools/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "bcf9337722cd4f1ea436ea84e80bda5aceb4c410fc02383743491a20d072ffc0"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Holiday spans include the in-service days that follow them (25 Oct 2027, 5 Jan 2028), as the page publishes them. In-service days 16-17 Aug 2027 fall before term. May Day (1 May 2028) is a bank holiday. The printable PDF (190 pupil days) matches the page.",
+      "terms": [
+        {
+          "name": "Autumn Term 1",
+          "start": "2027-08-18",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Autumn Term 2",
+          "start": "2027-10-26",
+          "end": "2027-12-20"
+        },
+        {
+          "name": "Spring Term 1",
+          "start": "2028-01-06",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring Term 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer Term",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Mid term break",
+          "start": "2027-10-18",
+          "end": "2027-10-25",
+          "kind": "half_term"
+        },
+        {
+          "name": "Winter holidays",
+          "start": "2027-12-21",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid term break",
+          "start": "2028-02-14",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holidays",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-20",
+          "name": "Autumn holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-22",
+          "name": "Victoria Day",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.edinburgh.gov.uk/schools/term-dates/2",
+        "retrieved": "2026-12-05",
+        "sha256": "3a503d877f136167a5faae2a0acac5bd53e4a04228b542acc7ffe9aa5a8f378f"
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "authority": "ENGLAND_WANDSWORTH",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Based on dates agreed by the London Inter Authority Admissions Group (LIAAG). The page gives term start/end and half terms only. The page lists the May bank holiday as 'Monday 4 May 2027'; 4 May 2027 is a Tuesday (the bank holiday is Monday 3 May). This does not affect the term dates.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.wandsworth.gov.uk/schools-and-admissions/schools/school-term-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "5a724b50761fd9eeb3e7c71ef2f53699718cc2f9b162dedaa551f9210c05f6ec"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Based on dates agreed by the London Inter Authority Admissions Group (LIAAG). The page gives term start/end and half terms only.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.wandsworth.gov.uk/schools-and-admissions/schools/school-term-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "5a724b50761fd9eeb3e7c71ef2f53699718cc2f9b162dedaa551f9210c05f6ec"
+      }
+    }
+  ]
+}

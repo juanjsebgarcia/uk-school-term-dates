@@ -1,0 +1,91 @@
+{
+  "authority": "NORTHERN_IRELAND_EDUCATION_AUTHORITY",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Common non-operational dates agreed for all grant-aided schools in Northern Ireland, from the Department of Education's school holidays page (the Education Authority's non-operational dates page, the primary source, refuses automated fetches: HTTP 403 to automated requests). These are not any school's actual calendar: each school's Board of Governors sets its own first and last days and adds up to about 13 further closures (optional days, school development and staff training days), and \"schools can operate on these dates at their own discretion\". Terms here are the stretches between the common holidays: from \"schools resume\" (1 September 2026) to 30 June 2027, the day before \"summer holiday begins\" (1 July 2027). The summer holiday is recorded as July and August; DE gives only its start. St Patrick's Day (17 March 2027), May Day (3 May 2027) and Spring Bank Holiday (31 May 2027) are also listed by DE but are Northern Ireland bank holidays, so they are not repeated as closures. The three closures are the extra days granted by the Minister for 2026/27 only (one per term) for the TransformED NI programme.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-28"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-10"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-15",
+          "end": "2027-03-24"
+        },
+        {
+          "name": "Summer",
+          "start": "2027-04-05",
+          "end": "2027-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Halloween",
+          "kind": "half_term",
+          "start": "2026-10-29",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas and New Year",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Mid-term",
+          "kind": "half_term",
+          "start": "2027-02-11",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Easter",
+          "kind": "easter",
+          "start": "2027-03-25",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-01",
+          "end": "2027-08-31"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-25",
+          "name": "Ministerial closure day (TransformED NI)",
+          "kind": "other"
+        },
+        {
+          "date": "2027-01-25",
+          "name": "Ministerial closure day (TransformED NI)",
+          "kind": "other"
+        },
+        {
+          "date": "2027-05-04",
+          "name": "Ministerial closure day (TransformED NI)",
+          "kind": "other"
+        }
+      ],
+      "source": {
+        "url": "https://www.education-ni.gov.uk/articles/school-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "d3c20881cba196279a7fe98766f3e76eaad316660ecddc826d8736f9545a2807"
+      }
+    }
+  ]
+}

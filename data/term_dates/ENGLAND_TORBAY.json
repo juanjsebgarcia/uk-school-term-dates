@@ -1,0 +1,159 @@
+{
+  "authority": "ENGLAND_TORBAY",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The Christmas break is printed as ending 'Friday 1 January 2026'; read as 2027 (1 January 2027 is a Friday and the spring term starts 4 January 2027). The page says the summer break starts Monday 26 July 2027, after the term ends on Friday 23 July.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas break",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter break",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer break",
+          "kind": "summer",
+          "start": "2027-07-26",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.torbay.gov.uk/schools-and-learning/term-dates/term-dates-202627/",
+        "retrieved": "2026-12-05",
+        "sha256": "035887f477c53ac2c8cbe16794c2ace90f8b8a46f54b1c14b7e465b48c08f53b"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Spring term starts Wednesday 5 January 2028. Summer term ends Tuesday 25 July 2028; the page says the summer break 'starts on Wednesday 25 July 2028' (25 July 2028 is a Tuesday), so the summer break is left out.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas break",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-04"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter break",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.torbay.gov.uk/schools-and-learning/term-dates/term-dates-202728/",
+        "retrieved": "2026-12-05",
+        "sha256": "761544d8f892ed2f1aff8553a32183df664016f70745506d92f8b11c211e6b4a"
+      }
+    }
+  ]
+}

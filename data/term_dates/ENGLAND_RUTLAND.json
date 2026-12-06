@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_RUTLAND",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-01",
+          "end": "2026-10-16"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.rutland.gov.uk/education-learning/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "3170362c84f9af5baca7d6f75e79505008b193ae729450a6d864fa5f8f48e009"
+      },
+      "notes": "Only open/close dates are published; holidays are the gaps."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.rutland.gov.uk/education-learning/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "3170362c84f9af5baca7d6f75e79505008b193ae729450a6d864fa5f8f48e009"
+      },
+      "notes": "Only open/close dates are published; holidays are the gaps. The page says these dates are subject to change pending local government reorganisation from April 2028."
+    }
+  ]
+}

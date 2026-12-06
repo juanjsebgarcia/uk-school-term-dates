@@ -1,0 +1,159 @@
+{
+  "authority": "ENGLAND_KIRKLEES",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-09-03"
+        }
+      ],
+      "source": {
+        "url": "https://www.kirklees.gov.uk/beta/schools/school-term-dates.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "b9a10b52587d841716a101bd196418f5cec94e1236ac8213aad95d23dfae6f53"
+      },
+      "notes": "Community, voluntary controlled and special schools; each school also closes for 5 training days (not listed). Only one official source. The summer holiday runs to Friday 3 September 2027, as published."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.kirklees.gov.uk/beta/schools/school-term-dates.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "b9a10b52587d841716a101bd196418f5cec94e1236ac8213aad95d23dfae6f53"
+      },
+      "notes": "Community, voluntary controlled and special schools; each school also closes for 5 training days (not listed). Only one official source. Summer holiday starts Wednesday 26 July 2028; its end is \"to be confirmed\", so it is not listed."
+    }
+  ]
+}

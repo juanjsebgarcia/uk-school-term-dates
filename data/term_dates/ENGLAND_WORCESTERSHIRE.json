@@ -1,0 +1,153 @@
+{
+  "authority": "ENGLAND_WORCESTERSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The page gives the day each school closes and the day it re-opens for every break; holiday ranges here are the weekdays between those two days. Half terms are called \"mid-term\" by the council.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn mid-term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring mid-term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer mid-term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.worcestershire.gov.uk/council-services/schools-education-and-learning/apply-school-place/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "64704ce2b4c629d5e9a64c0a1c318d2493eb59bf96ec80bc1a0f92d516003fce"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The page gives the day each school closes and the day it re-opens for every break; holiday ranges here are the weekdays between those two days. Half terms are called \"mid-term\" by the council.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn mid-term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring mid-term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer mid-term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.worcestershire.gov.uk/council-services/schools-education-and-learning/apply-school-place/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "64704ce2b4c629d5e9a64c0a1c318d2493eb59bf96ec80bc1a0f92d516003fce"
+      }
+    }
+  ]
+}

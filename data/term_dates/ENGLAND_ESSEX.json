@@ -1,0 +1,165 @@
+{
+  "authority": "ENGLAND_ESSEX",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn, term 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn, term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring, term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring, term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer, term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer, term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Winter holiday (Christmas)",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2026-12-31"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Spring holiday (Easter)",
+          "kind": "easter",
+          "start": "2027-03-30",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.essex.gov.uk/schools-and-learning/schools/essex-school-terms-and-holidays/academic-year-2026-2027",
+        "retrieved": "2026-12-05",
+        "sha256": "14ce73bcae586d7a94daf60e6319e70f84885a87fc68299898eb9f5a5d37c8a3"
+      },
+      "notes": "Bank holiday rows in the table (Easter 26 and 29 March, 3 May) are not listed as holidays. Agrees with the Essex Schools Infolink Word calendar."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn, term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn, term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring, term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring, term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer, term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer, term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Winter holiday (Christmas)",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring holiday (Easter)",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-13"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-30",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.essex.gov.uk/schools-and-learning/schools/essex-school-terms-and-holidays/academic-year-2027-2028",
+        "retrieved": "2026-12-05",
+        "sha256": "8f190dba13550dd3b7c4694a34e21cbc96a8911f7137441a3774bf472b6e1015"
+      },
+      "notes": "Bank holiday rows (Easter 14 and 17 April, 1 May, 29 May) are not listed as holidays. The page adds: schools are expected to return from week beginning 4 September 2028."
+    }
+  ]
+}

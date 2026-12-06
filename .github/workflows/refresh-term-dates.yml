@@ -1,0 +1,208 @@
+name: Refresh term dates
+
+# Twice a year an agent re-reads every official source and updates the term dates
+# for any authority whose sources changed or which lacks next year's dates. Councils
+# usually publish the following year's dates in the spring, so March catches them and
+# September catches late changes. Everything arrives as one pull request for review.
+#
+# Needs the ANTHROPIC_API_KEY repository secret.
+#
+# Security: the agent reads untrusted text from council websites. It can only write
+# data/term_dates/** and its report, can only fetch the official domains in the
+# register, and can only run a read-only copy of the validator taken before it starts,
+# so text on a web page cannot get code run here. Its job has read-only repository
+# permissions; only the files of authorities that were due are uploaded, and changes
+# reach main only through a reviewed pull request. Third-party actions are pinned to
+# commit SHAs.
+#
+# Pull requests opened with GITHUB_TOKEN do not trigger the CI workflow; close and
+# reopen the PR (or push to its branch) to run CI before merging.
+on:
+  schedule:
+    - cron: "23 5 2 3,9 *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Limit to register files or ids, space separated (e.g. wales ENGLAND_SURREY). Empty = all."
+        required: false
+        default: ""
+      force:
+        description: "Re-extract even if nothing changed"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  GROUPS: england_north england_middle england_south scotland wales northern_ireland
+  # GitHub-hosted runners put RUNNER_TEMP here; the agent's allow-list needs the literal path.
+  TOOLS: /home/runner/work/_temp/tools
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [england_north, england_middle, england_south, scotland, wales, northern_ireland]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+      - run: sudo apt-get install -y poppler-utils
+      - name: Read-only copy of the validator for the agent
+        run: |
+          test "$RUNNER_TEMP/tools" = "$TOOLS"
+          mkdir -p "$TOOLS" && cp -R scripts "$TOOLS/" && chmod -R a-w "$TOOLS"
+      - name: Fetch sources and work out what is due
+        id: due
+        env:
+          ONLY: ${{ github.event.inputs.only }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: |
+          args="--group ${{ matrix.group }}"
+          [ -n "$ONLY" ] && args="$args --only $ONLY"
+          [ "$FORCE" = "true" ] && args="$args --force"
+          uv run --frozen python scripts/fetch_sources.py $args
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json
+          from urllib.parse import urlparse
+          m = json.load(open(".cache/manifest.json", encoding="utf-8"))["authorities"]
+          due = [a for a, v in m.items() if v["due"]]
+          hosts = sorted({urlparse(s["url"]).hostname for v in m.values() for s in v["sources"]} - {None})
+          print(f"count={len(due)}")
+          print(f"ids={' '.join(due)}")
+          print("webfetch=" + ",".join(f"WebFetch(domain:{h})" for h in hosts))
+          EOF
+      - name: Extract with Claude
+        id: agent
+        if: steps.due.outputs.count != '0'
+        uses: anthropics/claude-code-action@55f40d5a5f8e26ab89392273c9ba4aa91db07a19 # v1
+        env:
+          UKSTD_ROOT: ${{ github.workspace }}
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            Follow agents/refresh-term-dates.md exactly.
+            This run covers the register group `${{ matrix.group }}`; the manifest lists only its authorities.
+            In this run, validate with exactly this command (the copy in the checkout cannot be run):
+            python3 /home/runner/work/_temp/tools/scripts/build.py --validate-only
+          claude_args: >-
+            --model claude-opus-5-5
+            --max-turns 400
+            --allowedTools "Read,Glob,Grep,Edit(data/term_dates/**),Write(data/term_dates/**),Edit(.cache/report.md),Write(.cache/report.md),Bash(python3 /home/runner/work/_temp/tools/scripts/build.py --validate-only),${{ steps.due.outputs.webfetch }}"
+      - name: Collect results (only authorities that were due)
+        if: always()
+        env:
+          IDS: ${{ steps.due.outputs.ids }}
+          FETCH: ${{ steps.due.outcome }}
+          AGENT: ${{ steps.agent.outcome }}
+        run: |
+          mkdir -p out/term_dates
+          for id in $IDS; do
+            if [ -f "data/term_dates/$id.json" ]; then cp "data/term_dates/$id.json" out/term_dates/; fi
+          done
+          if [ -f .cache/report.md ]; then cp .cache/report.md out/report.md; fi
+          printf '%s fetch=%s agent=%s due=%s\n' "${{ matrix.group }}" "$FETCH" "${AGENT:-skipped}" \
+            "$(echo $IDS | wc -w)" > out/status.txt
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: term-dates-${{ matrix.group }}
+          path: out/
+
+  pull-request:
+    needs: extract
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: term-dates-*
+          path: results
+      - name: Merge results and record which groups finished
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          {
+            echo "## Run status"
+            echo
+            for g in $GROUPS; do
+              status="results/term-dates-$g/status.txt"
+              if [ -f "$status" ]; then echo "- $(cat "$status")"; else echo "- $g: **did not finish** (failed or timed out before uploading)"; fi
+            done
+            echo
+          } > report.md
+          grep -q "agent=failure\|fetch=failure\|did not finish" report.md \
+            && echo "**Some groups did not complete; their authorities are unchanged in this PR.**" >> report.md
+          for dir in results/term-dates-*/; do
+            for f in "$dir"term_dates/*.json; do cp "$f" data/term_dates/; done
+            if [ -f "$dir/report.md" ]; then cat "$dir/report.md" >> report.md; fi
+          done
+      # Pull requests opened with the built-in token do not trigger ci.yml, so this job
+      # runs the whole of CI itself and puts the outcome at the top of the PR. A failed
+      # check still opens the PR, titled [CHECKS FAILED], so a human always sees it.
+      - name: Run the full CI on the refreshed data
+        id: ci
+        run: |
+          set -uo pipefail
+          : > checks.md
+          failed=()
+          check() {
+            local name="$1"; shift
+            if "$@" > "ci-$name.log" 2>&1; then
+              echo "- ✅ $name" >> checks.md
+            else
+              echo "- ❌ **$name** (last lines below)" >> checks.md
+              { echo '  ```'; tail -n 15 "ci-$name.log" | sed 's/^/  /'; echo '  ```'; } >> checks.md
+              failed+=("$name")
+            fi
+          }
+          check "build" uv run --frozen python scripts/build.py
+          check "build --check" uv run --frozen python scripts/build.py --check
+          check "ruff check" uv run --frozen ruff check
+          check "ruff format --check" uv run --frozen ruff format --check
+          check "sense check" uv run --frozen python scripts/sense_check.py --report docs/sense-check.md
+          check "coverage report" uv run --frozen python scripts/coverage_report.py
+          check "pytest" uv run --frozen pytest -q
+          check "wheel has no runtime dependencies (tzdata on Windows aside)" bash -c '
+            rm -rf dist && uv build --out-dir dist >/dev/null &&
+            wheel=$(find dist -name "*.whl") &&
+            ! unzip -p "$wheel" "*.dist-info/METADATA" | grep "^Requires-Dist:" | grep -qv "^Requires-Dist: tzdata; sys_platform == .win32.$"'
+          {
+            echo "## Checks"
+            echo
+            if [ ${#failed[@]} -gt 0 ]; then
+              echo "**CHECKS FAILED: ${failed[*]}. Do not merge until fixed.**"
+              echo
+            fi
+            cat checks.md
+            echo
+            cat report.md
+            echo
+            [ -f docs/sense-check.md ] && cat docs/sense-check.md
+          } > pr-body.md
+          if [ ${#failed[@]} -gt 0 ]; then
+            echo "title=[CHECKS FAILED] feat(data): refresh term dates from official sources" >> "$GITHUB_OUTPUT"
+          else
+            echo "title=feat(data): refresh term dates from official sources" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7
+        with:
+          branch: data/term-dates-refresh
+          commit-message: "feat(data): refresh term dates from official sources"
+          title: ${{ steps.ci.outputs.title }}
+          body-path: pr-body.md
+          add-paths: |
+            data/term_dates/
+            docs/coverage.md
+            docs/sense-check.md
+            src/uk_school_term_dates/data/
+            public/uk-school-term-dates.json

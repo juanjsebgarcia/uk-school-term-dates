@@ -1,0 +1,25 @@
+name: Data question
+description: An official source is unclear or contradicts itself, and local knowledge could settle it.
+title: "Data question: <authority> <academic year>"
+labels: ["data question"]
+body:
+  - type: input
+    id: authority
+    attributes:
+      label: Authority and academic year
+      placeholder: e.g. Southend-on-Sea 2027-28
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What is unclear?
+      description: Quote the source's wording and say what does not add up.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the source
+    validations:
+      required: true

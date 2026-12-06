@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "WALES_BLAENAU_GWENT",
+    "country": "wales",
+    "name": "Blaenau Gwent County Borough Council",
+    "place_name": "Blaenau Gwent",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000019",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.blaenau-gwent.gov.uk/en/resident/schools-learning/term-dates/",
+        "publisher": "Blaenau Gwent County Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per year with dd/mm/yyyy dates (Start/Half Term Starts/Half Term Ends/Term Ends). A stale '2024/25' heading sits above the tables."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Blaenau Gwent'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Blaenau Gwent' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.blaenau-gwent.gov.uk/cy/preswylwyr/ysgolion-a-dysgu/dyddiadau-tymor/. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_BRIDGEND",
+    "country": "wales",
+    "name": "Bridgend County Borough Council",
+    "place_name": "Bridgend (Pen-y-bont ar Ogwr)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000013",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bridgend.gov.uk/residents/schools-and-education/term-dates/",
+        "publisher": "Bridgend County Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Start/Half-term/End lines per term, headed 'YYYY/YY Term Dates'."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Bridgend'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Bridgend' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.penybontarogwr.gov.uk/preswylwyr/ysgolion-ac-addysg/dyddiadau-tymor/. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_CAERPHILLY",
+    "country": "wales",
+    "name": "Caerphilly County Borough Council",
+    "place_name": "Caerphilly (Caerffili)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000018",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.caerphilly.gov.uk/schools-term-dates-and-closures",
+        "publisher": "Caerphilly County Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "Plain HTTP fetch gets 403; verified in a browser. 'School term dates' section lists start/half term/end per term; page also lists INSET days and closures. Shows 2026-27 only."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Caerphilly'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Caerphilly' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "The URL gov.wales links to (/services/schools-and-learning/schools,-term-dates-and-closures.aspx) now shows a 'We've made some changes' not-found page. Welsh version via the site's language chooser. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_CARDIFF",
+    "country": "wales",
+    "name": "Cardiff Council",
+    "place_name": "Cardiff (Caerdydd)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000015",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; the page notes different term dates may apply to voluntary aided schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.cardiff.gov.uk/schooltermdates",
+        "publisher": "Cardiff Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "Plain HTTP fetch gets 403; verified in a browser. Accordion per term (collapsed but present in the DOM) with Starts/Half term/Ends."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Cardiff'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Cardiff' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh version on the site's Cymraeg switch. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_CARMARTHENSHIRE",
+    "country": "wales",
+    "name": "Carmarthenshire County Council",
+    "place_name": "Carmarthenshire (Sir Gaerfyrddin)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000010",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.carmarthenshire.gov.wales/council-services/education-schools/school-term-dates/",
+        "publisher": "Carmarthenshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table covering both years (Term/Term begins/Half Term/Term Ends), followed by designated INSET days. Autumn 2026 'Term begins' is Wednesday 2 September (pupils) whereas gov.wales gives term start Tuesday 1 September (a designated INSET day)."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Carmarthenshire'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Carmarthenshire' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.sirgar.llyw.cymru/gwasanaethaur-cyngor/addysg-ac-ysgolion/dyddiadaur-tymhorau-ysgolion/. Page mentions the Welsh Government plan to make a sixth INSET day permanent, subject to post-election ministerial decision. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_CEREDIGION",
+    "country": "wales",
+    "name": "Ceredigion County Council",
+    "place_name": "Ceredigion",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000008",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.ceredigion.gov.uk/resident/schools-education/school-information/school-term-dates/",
+        "publisher": "Ceredigion County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table for 2026/27 only; later year via PDF download. The HTML shows Autumn begin Thursday 3 September 2026 and Summer end Friday 16 July 2027, which differ from the council's own PDF and gov.wales (Tuesday 1 September 2026, Tuesday 20 July 2027); likely pupil days net of non-pupil days, but treat the PDF as authoritative."
+      },
+      {
+        "url": "https://www.ceredigion.gov.uk/media/syin0xb1/school-terms-and-holidays-2026-27.pdf",
+        "publisher": "Ceredigion County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded month calendar plus a Begin/Half-term/End table with school-day counts. Media path is a CMS id and will change per year."
+      },
+      {
+        "url": "https://www.ceredigion.gov.uk/media/wfdkmf2u/school-terms-and-holidays-2027-28.pdf",
+        "publisher": "Ceredigion County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Same layout as the 2026-27 PDF."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Ceredigion'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Ceredigion' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.ceredigion.gov.uk/preswyliwr/ysgolion-ac-addysg/gwybodaeth-am-ysgolion/tymhorau-a-gwyliau-ysgol/. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_CONWY",
+    "country": "wales",
+    "name": "Conwy County Borough Council",
+    "place_name": "Conwy",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000003",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.conwy.gov.uk/en/Resident/Education-and-Families/School-Holiday-Dates.aspx",
+        "publisher": "Conwy County Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per term: Term starts / Half term closes / Half term opens / End of term. Half term is given as last and first school days (e.g. closes 23 Oct, opens 2 Nov), not holiday start/end."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Conwy'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Conwy' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.conwy.gov.uk/cy/Resident/Education-and-Families/School-Holiday-Dates.aspx. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_DENBIGHSHIRE",
+    "country": "wales",
+    "name": "Denbighshire County Council",
+    "place_name": "Denbighshire (Sir Ddinbych)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000004",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.denbighshire.gov.uk/en/education-and-schools/terms-and-training-days/term-dates.aspx",
+        "publisher": "Denbighshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2024-25",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Year selector; each year split into half-terms (Autumn term one/two etc.) with holidays between. A 2024/25 block is still on the page; 2025/26 is only a PDF link."
+      },
+      {
+        "url": "https://www.denbighshire.gov.uk/en/documents/education/school-term-dates/2027-2028.pdf",
+        "publisher": "Denbighshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Bilingual PDF, 'subject to change'."
+      },
+      {
+        "url": "https://www.denbighshire.gov.uk/en/documents/education/school-term-dates/2026-2027-v3.pdf",
+        "publisher": "Denbighshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Versioned filename (-v3); may change if reissued."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Denbighshire'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Denbighshire' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.denbighshire.gov.uk/cy/addysg-ac-ysgolion/tymhorau-a-diwrnodau-hyfforddiant-staff/dyddiadau-tymor.aspx. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_FLINTSHIRE",
+    "country": "wales",
+    "name": "Flintshire County Council",
+    "place_name": "Flintshire (Sir y Fflint)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000005",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.flintshire.gov.uk/en/Resident/Schools/School-Holidays--Training-Days.aspx",
+        "publisher": "Flintshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Start/Half Term/Finish per term under 'School Term dates YYYY / YYYY'. Already shows 2028-29 (one-week autumn half-term 30 Oct-3 Nov 2028), ahead of gov.wales."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Flintshire'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Flintshire' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.siryfflint.gov.uk/cy/Resident/Schools/School-Holidays--Training-Days.aspx. Training days are set by schools. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_GWYNEDD",
+    "country": "wales",
+    "name": "Gwynedd Council",
+    "place_name": "Gwynedd",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000002",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.gwynedd.llyw.cymru/en-gb/schools-and-learning/school-term-dates-holidays",
+        "publisher": "Gwynedd Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2024-25",
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Holiday tables (Starts on/Finishes on) rather than term tables; past years in an 'Archive' accordion. Links a PDF and an.ics per year."
+      },
+      {
+        "url": "https://www.gwynedd.llyw.cymru/en/Residents/Documents-Residents/Schools-and-learning-documents/School-term-and-holidays/SchoolHolidays2027-2028.ics",
+        "publisher": "Gwynedd Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "All-day holiday events with English summaries."
+      },
+      {
+        "url": "https://www.gwynedd.llyw.cymru/cy/Trigolion/Dogfennau-trigolion/Ysgolion-a-dysgu---dogfennau/Gwyliau-a-thymhorau-ysgol/GwyliauYsgol2026-2027.ics",
+        "publisher": "Gwynedd Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Linked from the English page but event summaries are in Welsh (e.g. 'Hanner tymor Hydref')."
+      },
+      {
+        "url": "https://www.gwynedd.llyw.cymru/asset-library/en/Residents/Documents-Residents/Schools-and-learning-documents/School-term-and-holidays/gwyliau-ysgol-2027-28.pdf",
+        "publisher": "Gwynedd Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "The page links /en/Residents/../Gwyliau-Ysgol-2027-28.pdf, which redirects here."
+      },
+      {
+        "url": "https://www.gwynedd.llyw.cymru/asset-library/school-holidays-202627.pdf",
+        "publisher": "Gwynedd Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term and holiday list; pupils return Wednesday 2 September 2026."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Gwynedd'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Gwynedd' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Council is 'Cyngor Gwynedd' in Welsh. Welsh page under gwynedd.llyw.cymru/cy/. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_ISLE_OF_ANGLESEY",
+    "country": "wales",
+    "name": "Isle of Anglesey County Council",
+    "place_name": "Isle of Anglesey (Ynys Môn)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000001",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.anglesey.gov.wales/en/Residents/Schools-and-learning/Schools/School-term-dates.aspx",
+        "publisher": "Isle of Anglesey County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Separate 'School term' and 'School holidays' tables per year (Start date/End date). Links a PDF per year."
+      },
+      {
+        "url": "https://www.anglesey.gov.wales/documents/Docs-en/Learning/School-dates/School-Term-Dates-2027-2028.pdf",
+        "publisher": "Isle of Anglesey County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One-page PDF; text-extractable."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Anglesey'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Anglesey' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "The 2026-27 PDF (/documents/Docs-en/Learning/School-dates/School-Term-Dates-2026-to-2027.pdf) downloads but its text could not be extracted, so it is not listed. Welsh-language site: anglesey.gov.wales/cy. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_MERTHYR_TYDFIL",
+    "country": "wales",
+    "name": "Merthyr Tydfil County Borough Council",
+    "place_name": "Merthyr Tydfil (Merthyr Tudful)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000024",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.merthyr.gov.uk/resident/learning-in-merthyr-tydfil/general-information/school-term-and-holiday-dates/?lang=en-GB",
+        "publisher": "Merthyr Tydfil County Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table per academic year (Term begins/Half term starts/Half term ends/Term ends); dates without year in cells. Keep ?lang=en-GB or a language chooser may appear."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Merthyr Tydfil'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Merthyr Tydfil' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: same path with ?lang=cy-GB. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_MONMOUTHSHIRE",
+    "country": "wales",
+    "name": "Monmouthshire County Council",
+    "place_name": "Monmouthshire (Sir Fynwy)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000021",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.monmouthshire.gov.uk/school-term-dates/",
+        "publisher": "Monmouthshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table per year with dd/mm/yyyy dates (Start/Half Term Starts/Half Term Ends/Term Ends)."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Monmouthshire'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Monmouthshire' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.monmouthshire.gov.uk/cy/dyddiadau-tymhorau-ysgol/. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_NEATH_PORT_TALBOT",
+    "country": "wales",
+    "name": "Neath Port Talbot Council",
+    "place_name": "Neath Port Talbot (Castell-nedd Port Talbot)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000012",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.npt.gov.uk/schools-and-learning/schools/school-term-dates/",
+        "publisher": "Neath Port Talbot Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per term as half-term blocks ('Monday, 4 January - Friday, 5 February') with holidays between; weekday-comma format, years only in headings. Shows a 'next school holiday' banner."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Neath Port Talbot'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Neath Port Talbot' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.npt.gov.uk/cy/ysgolion-a-dysgu/ysgolion/dyddiadau-tymhorau-ysgolion/. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_NEWPORT",
+    "country": "wales",
+    "name": "Newport City Council",
+    "place_name": "Newport (Casnewydd)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000022",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.newport.gov.uk/schools-and-learning/term-dates",
+        "publisher": "Newport City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "Plain HTTP fetch gets 403; verified in a browser. Starts/Half term/Ends per term under year headings. Already shows 2028-29."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Newport'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Newport' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh version on the site's Cymraeg switch. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_PEMBROKESHIRE",
+    "country": "wales",
+    "name": "Pembrokeshire County Council",
+    "place_name": "Pembrokeshire (Sir Benfro)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000009",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.pembrokeshire.gov.uk/pembrokeshire-schools/term-dates-and-school-holidays",
+        "publisher": "Pembrokeshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Term begins/Half term/Term ends/holiday lines per term under 'YYYY/YYYY'; includes designated staff training day."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Pembrokeshire'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Pembrokeshire' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.sir-benfro.gov.uk/ysgolion-sir-benfro/tymhorau-a-gwyliau-ysgol. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_POWYS",
+    "country": "wales",
+    "name": "Powys County Council",
+    "place_name": "Powys",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000023",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://en.powys.gov.uk/article/1166/School-Term-Dates",
+        "publisher": "Powys County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Plain fetch is bounced to the same URL with ?ccp=true#cookie-consent-prompt but the dates are served. Each term split into half-term ranges, plus long per-cluster non-pupil day lists."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Powys'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Powys' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Powys differs from the rest of Wales: autumn 2026 ends Tuesday 22 December and summer 2027 ends Friday 16 July (gov.wales agrees); autumn 2027 ends Monday 20 December. Welsh: https://cy.powys.gov.uk/article/1879/Dyddiadaur-Tymhorau-Ysgol. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_RHONDDA_CYNON_TAF",
+    "country": "wales",
+    "name": "Rhondda Cynon Taf County Borough Council",
+    "place_name": "Rhondda Cynon Taf",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000016",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.rctcbc.gov.uk/EN/Resident/SchoolsandLearning/Schooltermdatesinsetdaysandemergencies/Schooltermdates.aspx",
+        "publisher": "Rhondda Cynon Taf County Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table per year (TERM/FROM/TO) with half-term blocks and holiday rows; notes designated INSET day."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Rhondda Cynon Taf'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Rhondda Cynon Taf' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.rctcbc.gov.uk/CY/Resident/SchoolsandLearning/Schooltermdatesinsetdaysandemergencies/Schooltermdates.aspx. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_SWANSEA",
+    "country": "wales",
+    "name": "Swansea Council",
+    "place_name": "Swansea (Abertawe)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000011",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.swansea.gov.uk/termdates2027",
+        "publisher": "Swansea Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "Plain HTTP fetch gets 403; verified in a browser. One page per academic year, named after the year it ends (termdates2027 = 2026-27). Table: Term/Term begins/Mid-term holiday begins/ends/Term ends."
+      },
+      {
+        "url": "https://www.swansea.gov.uk/termdates2028",
+        "publisher": "Swansea Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "As termdates2027."
+      },
+      {
+        "url": "https://www.swansea.gov.uk/termdates2029",
+        "publisher": "Swansea Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "As termdates2027; includes bank holidays."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Swansea'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Swansea' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Landing page https://www.swansea.gov.uk/schoolholidays links each year's page and INSET days but shows no dates itself; use it to discover new termdatesYYYY pages. Official name is the City and County of Swansea Council; brands itself 'Swansea Council'. Welsh pages via ?lang=cy. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_TORFAEN",
+    "country": "wales",
+    "name": "Torfaen County Borough Council",
+    "place_name": "Torfaen",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000020",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.torfaen.gov.uk/en/schools-and-learning/schools/school-term-and-holiday-dates",
+        "publisher": "Torfaen County Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table per year with dd.mm.yy dates (Term Begins/Half Term Begins/Half Term Ends/Term Ends)."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Torfaen'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Torfaen' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "The old URL linked from gov.wales (/en/EducationLearning/SchoolsColleges/Termholidayandotherclosuredates/School-Term-and-Holiday-Dates.aspx) redirects here. Welsh version via the site's Cymraeg switch. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_VALE_OF_GLAMORGAN",
+    "country": "wales",
+    "name": "Vale of Glamorgan Council",
+    "place_name": "Vale of Glamorgan (Bro Morgannwg)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000014",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.valeofglamorgan.gov.uk/en/living/schools/School-Term-Dates.aspx",
+        "publisher": "Vale of Glamorgan Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Start/Half Term/End per term with number of school days; notes on designated INSET days and bank holidays."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Vale of Glamorgan'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Vale of Glamorgan' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.valeofglamorgan.gov.uk/cy/living/schools/School-Term-Dates.aspx. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  },
+  {
+    "id": "WALES_WREXHAM",
+    "country": "wales",
+    "name": "Wrexham County Borough Council",
+    "place_name": "Wrexham (Wrecsam)",
+    "authority_type": "principal_area",
+    "region": null,
+    "gss_code": "W06000006",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in the authority; governing bodies of voluntary aided and foundation schools set their own term dates, which may differ. INSET days are set by each school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.wrexham.gov.uk/school-term-dates",
+        "publisher": "Wrexham County Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month calendar marking each day 'School open'/'School closed'; default is the current month, others at /school-term-dates/YYYYMM (August 2026 to July 2028 offered). Links the PDF."
+      },
+      {
+        "url": "https://www.wrexham.gov.uk/sites/default/files/2026-01/term-dates-25-28.pdf",
+        "publisher": "Wrexham County Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table per year: Term open/Half term close/Half term open/Term close (last and first school days). Upload-dated path; will change when reissued."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Consolidated page for all 22 LAs; this authority is the section headed 'Wrexham'. Dates as 'Term starts/Half term holiday/Term ends' lines per term. Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2027-i-2028-wediu-cymeradwyo. A new page is published per year; the index is https://www.gov.wales/school-terms-holidays-and-closures."
+      },
+      {
+        "url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+        "publisher": "Welsh Government",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Approved (Ministerial direction) dates for all 22 LAs; this authority is the table headed 'Wrexham' (Period/Start/End rows). Welsh: https://www.llyw.cymru/dyddiadau-tymor-ysgol-2026-i-2027-wediu-cymeradwyo-html."
+      }
+    ],
+    "notes": "Welsh: https://www.wrecsam.gov.uk/school-term-dates. School-year reform: in May 2024 the Welsh Government said it would pursue a 5-week summer break and 2-week autumn break, but deferred implementation to after the May 2026 Senedd election (gov.wales/reform-school-year, last updated 7 June 2024). Not in force: the approved 2026-27 and 2027-28 dates keep a one-week autumn half-term, and no gov.wales decision or consultation on reform was found as of 2026-12-05."
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "authority": "ENGLAND_NORTH_LINCOLNSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Suggested dates; the council says the majority of schools follow them, some take a two-week October half term and some choose different training days. Published as 'School closes'/'School opens' pairs; holiday spans are the weekdays between them. The spring half term is the week of 15 February 2027 (school reopens Monday 22 February). The Easter holiday runs Friday 26 March to Tuesday 13 April 2027.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-14",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-04"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-13"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-09-03"
+        }
+      ],
+      "source": {
+        "url": "https://www.northlincs.gov.uk/schools-libraries-and-learning/schools-colleges-and-further-education/school-term-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "89662b09bed9939caf6d4e0ca4fc89db7cfe425b960289861d5b3874a3ed6efd"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Suggested dates; the council says the majority of schools follow them, some take a two-week October half term and some choose different training days. Published as 'School closes'/'School opens' pairs; holiday spans are the weekdays between them. Summer holiday end given as 31 August 2028; the source does not show 2028-29.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-19",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-04"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2028-07-22",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.northlincs.gov.uk/schools-libraries-and-learning/schools-colleges-and-further-education/school-term-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "89662b09bed9939caf6d4e0ca4fc89db7cfe425b960289861d5b3874a3ed6efd"
+      }
+    }
+  ]
+}

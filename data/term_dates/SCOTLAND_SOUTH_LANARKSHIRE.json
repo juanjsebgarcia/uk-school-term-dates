@@ -1,0 +1,211 @@
+{
+  "authority": "SCOTLAND_SOUTH_LANARKSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Term blocks and the Christmas holiday are derived from the month-by-month list (schools close 22 Dec 2026, pupils return 6 Jan 2027). The May local holiday (Fri 28 May and Mon 31 May 2027) is marked with an asterisk: Lanark schools close on Thu 10 and Fri 11 Jun 2027 instead, so 28 May is not listed as a council-wide closure. In-service days 11-12 Aug 2026 and 17 Feb 2027 fall between pupil terms. Good Friday (26 Mar), May Day (3 May) and 31 May 2027 are bank holidays. Approved 9 Sep 2025; 190 pupil days.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-13",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-19",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-06",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-18",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-19",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October break",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-23",
+          "end": "2027-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "February break",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring break",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-25",
+          "name": "September weekend holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-28",
+          "name": "September weekend holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-11-09",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.southlanarkshire.gov.uk/secondary-school-information/school-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "6de0644f45d019a23ac467a6e3f11cab666b990da92b605ebc0877de252acf7e"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Term blocks and the Christmas holiday are derived from the month-by-month list. The May local holiday (Fri 26 May and Mon 29 May 2028) is marked with an asterisk: Lanark schools close on Thu 8 and Fri 9 Jun 2028 instead, so 26 May is not listed as a council-wide closure. In-service days 13 and 16 Aug 2027 and 16 Feb 2028 fall between pupil terms. May Day (1 May) and 29 May 2028 are bank holidays. Approved 30 Jun 2026; 190 pupil days.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-17",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-18",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-27"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October break",
+          "start": "2027-10-11",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February break",
+          "start": "2028-02-14",
+          "end": "2028-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring break",
+          "start": "2028-04-03",
+          "end": "2028-04-14",
+          "kind": "easter"
+        },
+        {
+          "name": "Easter Monday",
+          "start": "2028-04-17",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-24",
+          "name": "September weekend holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-27",
+          "name": "September weekend holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-11-08",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-25",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.southlanarkshire.gov.uk/secondary-school-information/school-holidays/2",
+        "retrieved": "2026-12-05",
+        "sha256": "7c50989322dede8cb42b0107d1ada2abbed089d639824bd51d198c08e9cc2d7c"
+      }
+    }
+  ]
+}

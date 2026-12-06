@@ -1,0 +1,210 @@
+{
+  "authority": "SCOTLAND_RENFREWSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The end of the second term is the last weekday before the spring holiday (no last day is published). In-service days 14 and 17 Aug 2026, 19 Oct 2026 and 17 Feb 2027 fall between pupil terms. Schools also close on St Andrew's Day (30 Nov 2026), Good Friday (26 Mar 2027), the May holiday (3 May 2027) and 31 May 2027, all bank holidays. Summer holiday starts Thu 1 Jul 2027 (no end date given). Page last revised 4 Dec 2026.",
+      "terms": [
+        {
+          "name": "First term (part 1)",
+          "start": "2026-08-18",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "First term (part 2)",
+          "start": "2026-10-20",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Second term (part 1)",
+          "start": "2027-01-06",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Second term (part 2)",
+          "start": "2027-02-18",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Third term",
+          "start": "2027-04-19",
+          "end": "2027-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-23",
+          "end": "2027-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Holiday",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-25",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-28",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-11-30",
+          "name": "St Andrew's Day holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter holiday (Easter Monday)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Spring bank holiday",
+          "kind": "bank_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.renfrewshire.gov.uk/education-schools-and-adult-learning/school-term-dates-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "80beecd5d104402a57dd9a95312fbcdf4d930dedb00dfacff5d3f9981e25fb3c"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The Christmas holiday is published as starting Thu 23 Dec 2027 with schools reopening Thu 6 Jan 2028; its end is the day before. The end of the second term is the last weekday before the spring holiday. In-service days 16-17 Aug 2027, 18 Oct 2027 and 16 Feb 2028 fall between pupil terms. Schools also close on St Andrew's Day (30 Nov 2027), the May holiday (1 May 2028) and 29 May 2028, all bank holidays. Summer holiday starts Fri 30 Jun 2028 (no end date given).",
+      "terms": [
+        {
+          "name": "First term (part 1)",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "First term (part 2)",
+          "start": "2027-10-19",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Second term (part 1)",
+          "start": "2028-01-06",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Second term (part 2)",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Third term",
+          "start": "2028-04-18",
+          "end": "2028-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-23",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Holiday",
+          "start": "2028-02-14",
+          "end": "2028-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-24",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-27",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-11-30",
+          "name": "St Andrew's Day holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-25",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-26",
+          "name": "Holiday (May weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "Spring bank holiday",
+          "kind": "bank_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.renfrewshire.gov.uk/education-schools-and-adult-learning/school-term-dates-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "80beecd5d104402a57dd9a95312fbcdf4d930dedb00dfacff5d3f9981e25fb3c"
+      }
+    }
+  ]
+}

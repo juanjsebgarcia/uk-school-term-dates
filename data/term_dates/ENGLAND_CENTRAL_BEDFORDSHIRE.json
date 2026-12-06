@@ -1,0 +1,135 @@
+{
+  "authority": "ENGLAND_CENTRAL_BEDFORDSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-13",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-08",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half-term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half-term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter (published as \"half-term\")",
+          "kind": "easter",
+          "start": "2027-03-30",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half-term",
+          "kind": "half_term",
+          "start": "2027-06-01",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.centralbedfordshire.gov.uk/termdates",
+        "retrieved": "2026-12-05",
+        "sha256": "86f3a14a69c0b357ec1ac2e2973751c76683b9162f82aba7df4143ce899733bc"
+      },
+      "notes": "Schools closed up to and including Monday 4 January 2027 after Christmas. The council fixes two teacher training days on which schools are closed, Monday 12 April and Monday 7 June 2027; they fall just before Summer 1 and Summer 2 start, so they lie between terms. Autumn 1 and Spring 1 end dates are the Fridays before the published half terms."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half-term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half-term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half-term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.centralbedfordshire.gov.uk/termdates",
+        "retrieved": "2026-12-05",
+        "sha256": "86f3a14a69c0b357ec1ac2e2973751c76683b9162f82aba7df4143ce899733bc"
+      },
+      "notes": "Autumn 1, Spring 1 and Summer 1 end dates are the Fridays before the published half terms. Christmas and Easter breaks are not published as ranges."
+    }
+  ]
+}

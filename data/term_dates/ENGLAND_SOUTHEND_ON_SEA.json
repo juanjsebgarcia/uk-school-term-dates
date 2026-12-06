@@ -1,0 +1,162 @@
+{
+  "authority": "ENGLAND_SOUTHEND_ON_SEA",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.southend.gov.uk/schools-colleges-university-essex/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "98e1b5db5165c11194920428c288257cbd59fbb60680896903811176630b3f56"
+      },
+      "notes": "The page gives each term and its half term without day names. Block ends either side of each half term are the weekdays next to the published half-term week."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-30",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.southend.gov.uk/schools-colleges-university-essex/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "98e1b5db5165c11194920428c288257cbd59fbb60680896903811176630b3f56"
+      },
+      "notes": "The council's page prints the autumn half term as '22 October to 29 October 2027' without day names; 3 community schools confirm Autumn 1 runs Wednesday 1 September to Friday 22 October and half term runs Monday 25 to Friday 29 October 2027. All other dates agree with the council's page. Block ends either side of each half term are the weekdays next to the published half-term week.",
+      "corroboration": {
+        "basis": "Southend's page gives the 2027-28 autumn half term as '22 October to 29 October 2027' (22 October 2027 is a Friday) and no other official Southend publication of the year was found; three community schools publish the same 2027-28 framework calendar with Friday 22 October as a school day.",
+        "agreed": "all term dates and half terms (framework; each school's INSET days excluded)",
+        "schools": [
+          {
+            "name": "Chalkwell Hall Infant School",
+            "urn": "114719",
+            "type": "Community school",
+            "url": "https://www.chalkwellhallinfants.co.uk/attachments/download.asp?file=95&type=pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "5f3726421380346306f9286949bb00d9f39c34aa2e7cc7871d88c910c465e63b",
+            "seed_code": null
+          },
+          {
+            "name": "Earls Hall Primary School",
+            "urn": "114720",
+            "type": "Community school",
+            "url": "https://www.earlshallprimary.co.uk/wp-content/uploads/2026/10/Term-Dates-2027-28-.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "2fccc24e0076f6001824fe0251eceb2a5bc7a7a238f0c5581243a1be446653f0",
+            "seed_code": null
+          },
+          {
+            "name": "Fairways Primary School",
+            "urn": "114841",
+            "type": "Community school",
+            "url": "https://www.fairways.southend.sch.uk/_site/data/files/documents/FFABC5427A76F70D12333AD7F4367226.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "659b8b9b8610483fbcae657e2a65dbb60cd2908c1d54116201b39a94d3f4e918",
+            "seed_code": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "authority": "SCOTLAND_CLACKMANNANSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Staff development days 10-11 Aug 2026 and 8-9 Feb 2027 (before the half-term holiday) fall between pupil terms. The staff development day on 31 May 2027 coincides with the Spring bank holiday. The summer holiday end is marked provisional.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2026-08-12",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Winter term",
+          "start": "2026-10-26",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Spring term 1",
+          "start": "2027-01-05",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Spring term 2",
+          "start": "2027-02-15",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer term",
+          "start": "2027-04-19",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-23",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half-term holiday",
+          "start": "2027-02-10",
+          "end": "2027-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holidays",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holidays",
+          "start": "2027-06-28",
+          "end": "2027-08-06",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-11-27",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-06-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.clacks.gov.uk/learning/schooltermdates/",
+        "retrieved": "2026-12-05",
+        "sha256": "c4cef236466cea6fcc699eb1a157ffd9bbe888a14f5f4689a22af9c4a1038a04"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Staff development days 9-10 Aug 2027 and 14-15 Feb 2028 (before the half-term holiday) fall between pupil terms. The summer holiday end is marked provisional.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2027-08-11",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Winter term",
+          "start": "2027-10-25",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Spring term 1",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring term 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer term",
+          "start": "2028-04-18",
+          "end": "2028-06-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half-term holiday",
+          "start": "2028-02-16",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holidays",
+          "start": "2028-04-03",
+          "end": "2028-04-13",
+          "kind": "easter"
+        },
+        {
+          "name": "Good Friday and Easter Monday",
+          "start": "2028-04-14",
+          "end": "2028-04-17",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holidays",
+          "start": "2028-06-26",
+          "end": "2028-08-11",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-26",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.clacks.gov.uk/learning/schooltermdates2728/",
+        "retrieved": "2026-12-05",
+        "sha256": "e67c19347f50db0b26f9205c3712cd70755bed5508f55b71788ddb2681b4107f"
+      }
+    }
+  ]
+}

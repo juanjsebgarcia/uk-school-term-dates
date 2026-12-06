@@ -1,0 +1,44 @@
+[
+  {
+    "id": "NORTHERN_IRELAND_EDUCATION_AUTHORITY",
+    "country": "northern_ireland",
+    "name": "Education Authority",
+    "place_name": "Northern Ireland",
+    "authority_type": "education_authority",
+    "region": null,
+    "gss_code": "N92000002",
+    "dfe_la_code": null,
+    "dates_set_by": "authority_recommended",
+    "scope": "All grant-aided schools in Northern Ireland (controlled, Catholic maintained, integrated, Irish-medium, voluntary grammar): common non-operational dates on which EA school transport and school meals do not run; each school's Board of Governors sets its own calendar and 'schools can operate on these dates at their own discretion'.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.education-ni.gov.uk/articles/school-holidays",
+        "publisher": "Department of Education (Northern Ireland)",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2024-25",
+          "2025-26",
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One HTML table per academic year (newest first), headed 'School holidays YYYY/YYYY', rows Event / Dates (inclusive): schools resume, Halloween, Christmas and New Year, Mid-term, St Patrick's Day, Easter, May Day, Spring Bank Holiday, Summer holiday begins. Dates are prose ('29 & 30 October 2026', '21 December 2026 to 1 January 2027'). 2026-27 also lists three extra ministerial closure days (TransformED NI): 25 September 2026, 25 January 2027, 4 May 2027, in a paragraph below the table. Page modified 2026-11-19. nidirect's 'School terms and school closures' page links here as the official list."
+      },
+      {
+        "url": "https://www.eani.org.uk/schools/policies-and-guidance/other-policies-and-procedures/non-operational-dates-202627",
+        "publisher": "Education Authority",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. Per-year URL (slug ends 202627); find the next one via the EA site search for 'Non-operational Dates'. Table of non-operational date ranges with day counts, including all of August and July (67 days total), and a note that 3 optional closure days remain at the Board of Governors' discretion. Addressed to schools: also asks for each school's calendar return to EA by 1 April."
+      }
+    ],
+    "notes": "Who decides: the 11 district councils have no education role. The Education Authority (single body since 2015, replacing the five Education and Library Boards) 'is responsible for approving the Easter, Christmas, Bank Holiday, mid-term and summer holiday closures for schools.. in consultation with other managing authorities and sectoral bodies' (DE Circular 2022/14, para 8: https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%202022%20School%20Optional%20Days%20and%20Exceptional%20Closure%20Days%20-%20Nov22_0.pdf). nidirect: 'All school sectors agree holiday dates each year when schools can close' (https://www.nidirect.gov.uk/articles/school-terms-and-school-closures). DE publishes the agreed list; EA publishes the same dates as non-operational dates for transport and meals. The board of governors of each school then sets its own calendar: schools must be in operation 200 days (Primary Schools (General) Regulations (NI) 1973 and Secondary Schools (Grant Conditions) Regulations, per the circular), with up to 5 optional days (the school authority decides: EA for controlled, CCMS for Catholic maintained, the Board of Governors otherwise), up to 5 school development days and professional days on which pupils do not attend, all chosen school by school; EA's 2026-27 page says schools' calendars are planned under DE Circular 2026/10 (School Operational Days and Hours, not fetched here). So these are the common closures, not any school's actual term dates: a school may open on them, and will add its own closures. There is one list for all sectors: CCMS (statutory, www.ccmsschools.com) publishes no separate holiday calendar (site checked 2026-12-05; ccms.org.uk and onlineccms.com are unrelated), nothing is published per former ELB area or per district council. Id is named after EA rather than plain NORTHERN_IRELAND because EA is the body that approves the common closures; DE's page is listed first only because it is fetchable, covers more years and is the page nidirect points to. gss_code is the Northern Ireland country code because EA's area is the whole of NI; there is no N09 equivalent for it. 2027-28 not yet published on either site as of 2026-12-05 (EA's 2026-27 page was dated 19 Feb 2026, so expect 2027-28 around February 2027)."
+  }
+]

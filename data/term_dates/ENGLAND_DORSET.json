@@ -1,0 +1,201 @@
+{
+  "authority": "ENGLAND_DORSET",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "start": "2026-10-26",
+          "end": "2026-10-30",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-01",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half term",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer half term",
+          "start": "2027-05-31",
+          "end": "2027-06-04",
+          "kind": "half_term"
+        }
+      ],
+      "closures": [],
+      "source": {
+        "url": "https://www.dorsetcouncil.gov.uk/w/school-term-holiday-dates",
+        "retrieved": "2026-12-06"
+      },
+      "notes": "Council page no longer shows this year (it drops terms once they have passed; its PDFs return 404); dates agreed by 4 maintained schools (listed in corroboration). Framework Tuesday 1 September 2026 to Wednesday 21 July 2027, which gives exactly 195 days: every school has its first staff day on 1 September and its last day (pupil or INSET) on 21 July. Each school sets 5 staff development days within it.",
+      "corroboration": {
+        "basis": "Dorset's page no longer shows 2026-27; four community schools publish identical holidays and the same framework edges.",
+        "agreed": "all holidays; term edges from the schools' staff days and the 195-day count",
+        "schools": [
+          {
+            "name": "Radipole Primary School",
+            "type": "Community school",
+            "url": "https://www.radipole.dorset.sch.uk/term-dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "d0eae4c207e4c297381957017051c9adfb5cd71b96fb1630ece15a32366cbd42",
+            "urn": "113717",
+            "seed_code": null
+          },
+          {
+            "name": "Rushcombe First School",
+            "type": "Community school",
+            "url": "https://rushcombe.co.uk/news-events/term-dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "3199b125b8426afab6c0bd473301cfccbe1d1af497546e00fa23adc7a9e36dc9",
+            "urn": "113684",
+            "seed_code": null
+          },
+          {
+            "name": "Bincombe Valley Primary School",
+            "type": "Community school",
+            "url": "https://www.bincombe.dorset.sch.uk/page/?title=Term+dates&pid=26",
+            "retrieved": "2026-12-06",
+            "sha256": "2316515f1bbc592b6b8230e963a2261d198a0cfaf9623be2e84fa1204d472d45",
+            "urn": "113716",
+            "seed_code": null
+          },
+          {
+            "name": "Sturminster Marshall First School",
+            "type": "Community school",
+            "url": "https://www.sturminstermarshall.dorset.sch.uk/News/Term-Dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "7e61410ee82d60887fc4d94f226b458360706512dac9fed695ee4f9fec60ffe7",
+            "urn": "113675",
+            "seed_code": null
+          }
+        ]
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Christmas holidays published as 20 to 31 December 2027 (bank holiday Monday 3 January 2028); Easter holidays as 3 to 13 April 2028 (Good Friday 14 and Easter Monday 17 April are bank holidays); summer half term starts after the 29 May bank holiday. Each school sets 5 staff development days.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2027-12-31"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-13"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-30",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.dorsetcouncil.gov.uk/w/school-term-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "c2fbd7d4c6e1d088737b0b457c560e7ac22606a536e11c1446e60b84aac69919"
+      }
+    }
+  ]
+}

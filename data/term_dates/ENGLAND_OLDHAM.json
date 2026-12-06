@@ -1,0 +1,153 @@
+{
+  "authority": "ENGLAND_OLDHAM",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-24",
+          "end": "2026-11-01"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2026-12-19",
+          "end": "2027-01-03"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-13",
+          "end": "2027-02-21"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-11"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-29",
+          "end": "2027-06-06"
+        }
+      ],
+      "source": {
+        "url": "https://www.oldham.gov.uk/info/200226/schools/1960/school_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "67b97b52f2511293f6eae2df978f8fcf20af1acbe2b17fe396c91741ab68b585"
+      },
+      "notes": "Guidance pattern (\"for guidance only\"); the 195 days include INSET days that each school chooses (not listed). Holidays are published as weekend-inclusive ranges. Summer holiday given only as a start date, so not listed. Only one official source; no weekday names given."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-23",
+          "end": "2027-10-31"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2027-12-18",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-19",
+          "end": "2028-02-27"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2028-04-08",
+          "end": "2028-04-23"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-27",
+          "end": "2028-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.oldham.gov.uk/info/200226/schools/1960/school_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "67b97b52f2511293f6eae2df978f8fcf20af1acbe2b17fe396c91741ab68b585"
+      },
+      "notes": "Guidance pattern (\"for guidance only\"); the 195 days include INSET days that each school chooses (not listed). Holidays are published as weekend-inclusive ranges. Summer holiday given only as a start date, so not listed. Only one official source; no weekday names given."
+    }
+  ]
+}

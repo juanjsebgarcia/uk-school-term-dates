@@ -1,0 +1,191 @@
+{
+  "authority": "ENGLAND_BOLTON",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.bolton.gov.uk/school-information/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "1a50dd9d584970df1f793e976afec2d27d092fdae78d05bb72a388689157e1d2"
+      },
+      "notes": "Source gives term start/end and half terms only; Christmas, Easter and summer breaks are the gaps between terms and are not given as named ranges. Pattern is 197 days; governing boards set occasional days and schools set 5 INSET days (not listed). Web page and the 2026-27 Word document agree."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.bolton.gov.uk/downloads/file/7254/school-term-dates-2027-2028",
+        "retrieved": "2026-12-05",
+        "sha256": "8d15b4579984d949a3b6dbe4ca363c4d3fb9592c41674c63ccb21a88530da0fe"
+      },
+      "notes": "Source gives term start/end and half terms only; Christmas, Easter and summer breaks are the gaps between terms and are not given as named ranges. Pattern is 197 days; governing boards set occasional days and schools set 5 INSET days (not listed)."
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-04",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-08",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-26",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2029-02-19",
+          "end": "2029-02-23"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.bolton.gov.uk/downloads/file/7874/school-term-dates-2028-2029",
+        "retrieved": "2026-12-05",
+        "sha256": "c63b90ca6fc6ebe2426cc9bc3669214ea277252f4ca25f3d967bdc759637777a"
+      },
+      "notes": "Source gives term start/end and half terms only; Christmas, Easter and summer breaks are the gaps between terms and are not given as named ranges. Pattern is 197 days; governing boards set occasional days and schools set 5 INSET days (not listed)."
+    }
+  ]
+}

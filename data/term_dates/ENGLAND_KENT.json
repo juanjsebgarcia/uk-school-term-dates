@@ -1,0 +1,164 @@
+{
+  "authority": "ENGLAND_KENT",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Council-set dates; the page warns term dates for some schools may be different and staff training days are set by schools. Six numbered terms, each with its following school holiday. The 2027-28 PDF calendar linked from the page gave no readable text in the browser's PDF viewer, so 2027-28 is not included. Holiday names are ours; the page lists each only as 'School holidays'.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.kent.gov.uk/education-and-children/schools/term-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Taken from Kent's 'Determined School Term dates for 2027-28' PDF linked from the term-dates page (fetched in a browser; the site blocks automated fetches). Six numbered terms; the published school-day counts (38, 35, 29, 30, 28, 35) match the weekdays in each term less bank holidays. Staff training/non-contact days are set by individual schools. Holiday names are ours; the PDF gives the breaks only as shaded school holidays. The Christmas holiday runs to the 3 January 2028 bank holiday, the day before term 3.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.kent.gov.uk/__data/assets/pdf_file/0003/196509/Kent-term-dates-2027-28.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "821c52d86b8e35b14adf985984d31c5742b14a9b76927f7d9640d47888c4ce04"
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_TRAFFORD",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.trafford.gov.uk/schools-and-learning/term-dates-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "9b2bce4c05a57df9fe0eaffb1b7cf48bbc945fbb13a9946821744ec35fb2df87"
+      },
+      "notes": "Source gives opening/closing dates per half term with day counts (counts checked); holidays are the gaps between terms and are not named. 190 teaching days plus five INSET days chosen by schools (not listed). Dates are \"a general guide\"; some schools vary. Cross-checked against the Trafford Virtual School term-dates page: agrees."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-26"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.trafford.gov.uk/schools-and-learning/term-dates-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "9b2bce4c05a57df9fe0eaffb1b7cf48bbc945fbb13a9946821744ec35fb2df87"
+      },
+      "notes": "Source gives opening/closing dates per half term with day counts (counts checked); holidays are the gaps between terms and are not named. 190 teaching days plus five INSET days chosen by schools (not listed). Dates are \"a general guide\"; some schools vary."
+    }
+  ]
+}

@@ -1,0 +1,2238 @@
+[
+  {
+    "id": "ENGLAND_BARNSLEY",
+    "country": "england",
+    "name": "Barnsley Metropolitan Borough Council",
+    "place_name": "Barnsley",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000038",
+    "dfe_la_code": 370,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; voluntary aided schools, trust schools and academies can set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.barnsley.gov.uk/services/schools-and-education/school-terms-and-holidays/",
+        "publisher": "Barnsley Metropolitan Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Dates as text per term; links to a PDF calendar per year.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.barnsley.gov.uk/media/m2zjmwwz/barnsley-school-holiday-dates-2026-27.pdf",
+        "publisher": "Barnsley Metropolitan Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid; holidays shown by shading only. 195 days incl. 5 professional development days.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.barnsley.gov.uk/media/2jzouvdy/school-holiday-dates-2027-28.pdf",
+        "publisher": "Barnsley Metropolitan Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid; holidays shown by shading only.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Dates on the page as text, one block per academic year (Autumn/Spring/Summer with 'Term starts', 'Half term holiday', 'Term ends' and holiday lines). Each school also has five INSET days agreed with its governing body (not listed). Per-year PDFs are colour-coded month grids (holidays shown only by shading; not machine-readable as text). Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils. Observed (no official joint-calendar statement found): 2026-27 holiday weeks are identical across Barnsley, Doncaster, Rotherham, Sheffield, Kirklees and Wakefield (start Tue 1 Sep 2026, Easter 26 Mar-9 Apr 2027, end 21 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_BLACKBURN_WITH_DARWEN",
+    "country": "england",
+    "name": "Blackburn with Darwen Borough Council",
+    "place_name": "Blackburn with Darwen",
+    "authority_type": "unitary",
+    "region": "North West",
+    "gss_code": "E06000008",
+    "dfe_la_code": 889,
+    "dates_set_by": "authority",
+    "scope": "Community and Controlled schools in Blackburn with Darwen; other schools may have different holiday patterns.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.blackburn.gov.uk/schools-and-education/school-attendance/school-holidays",
+        "publisher": "Blackburn with Darwen Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Plain-text list per term ('Re-open on', 'Mid term closure', 'Closure after school', 'Number of openings'); 2027-28 not yet published."
+      }
+    ],
+    "notes": "Only one official source found: no PDF/ics or second council page for 2026-27 (democracy.blackburn.gov.uk holds committee reports for earlier years only, e.g. documents/s24199 for 2025-26). Page is under School attendance, not a 'term dates' URL; guessed /school-term-dates URLs 404. Page states Edgworth CE/Methodist Primary and Belmont Community Primary follow Bolton LA's holiday pattern instead. Pattern is 195 openings (INSET within). Lancashire local government reorganisation is under review, not confirmed. The Government's 16 July 2026 decision (four unitary councils replacing Lancashire County Council, its 12 districts, Blackpool and Blackburn with Darwen from 1 April 2028) was withdrawn on 29 October 2026 (MHCLG letter to 9 areas: https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders). Blackpool Council: the review continues into early 2027 and new unitaries are now expected to take on services in April 2029 (https://www.blackpool.gov.uk/your-council/the-council/local-government-reorganisation). Watch for a new decision."
+  },
+  {
+    "id": "ENGLAND_BLACKPOOL",
+    "country": "england",
+    "name": "Blackpool Council",
+    "place_name": "Blackpool",
+    "authority_type": "unitary",
+    "region": "North West",
+    "gss_code": "E06000009",
+    "dfe_la_code": 890,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary-controlled schools, which must follow the council's dates. Most Blackpool schools are academies, which may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://kincraig.blackpool.sch.uk/parents-and-carers/term-dates/",
+        "publisher": "Kincraig Primary School (community)",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.layton.blackpool.sch.uk/page/?title=Term+Dates&pid=74",
+        "publisher": "Layton Primary School (community)",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "http://www.woodlands.blackpool.sch.uk/Term-Dates",
+        "publisher": "Woodlands School (community special)",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "The council sets term dates for its community and voluntary-controlled schools (as it must) but does not publish them; dates are corroborated from those schools. Its maintained schools publish a common core pattern based on Lancashire's. Council page: https://www.blackpool.gov.uk/residents/education-and-schools/blackpool-schools/school-dates (says schools set their own dates and INSET days). Most Blackpool schools are academies, which may set their own dates."
+  },
+  {
+    "id": "ENGLAND_BOLTON",
+    "country": "england",
+    "name": "Bolton Council",
+    "place_name": "Bolton",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000001",
+    "dfe_la_code": 350,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; the term dates for foundation and voluntary aided schools are decided by their governing bodies.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bolton.gov.uk/school-information/school-term-dates",
+        "publisher": "Bolton Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Shows the current year only (2026-27) as label/value lines; links to a.docx per year for 2026-27, 2027-28, 2028-29."
+      },
+      {
+        "url": "https://www.bolton.gov.uk/downloads/file/6212/school-term-dates-2026-2027",
+        "publisher": "Bolton Council",
+        "origin": "other_official",
+        "format": "docx",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Word doc 'Dates for 2026/27 holiday pattern'; includes bank holidays and day counts."
+      },
+      {
+        "url": "https://www.bolton.gov.uk/downloads/file/7254/school-term-dates-2027-2028",
+        "publisher": "Bolton Council",
+        "origin": "other_official",
+        "format": "docx",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Word doc; search engines also index the phase slug school-term-dates-2027---2028 (same file id 7254)."
+      },
+      {
+        "url": "https://www.bolton.gov.uk/downloads/file/7874/school-term-dates-2028-2029",
+        "publisher": "Bolton Council",
+        "origin": "other_official",
+        "format": "docx",
+        "academic_years": [
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Word doc; only official publication of 2028-29 dates."
+      }
+    ],
+    "notes": "Download index of all years: https://www.bolton.gov.uk/downloads/download/19/school-term-dates (file ids change per year; scrape the index). 5 INSET days allocated by the school during non-term time; pattern is 197 days and governing boards set occasional days (7 in 2026-27). Blackburn with Darwen states that Edgworth and Belmont primaries (in BwD) follow Bolton's pattern."
+  },
+  {
+    "id": "ENGLAND_BRADFORD",
+    "country": "england",
+    "name": "City of Bradford Metropolitan District Council",
+    "place_name": "Bradford",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000032",
+    "dfe_la_code": 380,
+    "dates_set_by": "authority",
+    "scope": "The council's statutory academic year calendar for Bradford District schools; each school sets its own five INSET days within it, and academies and other own-admission schools may differ (check the BSO Schools Finder).",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://bso.bradford.gov.uk/content/data-guidance-for-schools/term-dates",
+        "publisher": "City of Bradford Metropolitan District Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Stable landing page; dates are in linked PDFs (and DOCX) per year, none on the page itself.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://bso.bradford.gov.uk/userfiles/file/IMT/Bradford%20Term%20Dates%202026-27.pdf",
+        "publisher": "City of Bradford Metropolitan District Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid (bank holidays, other holidays, likely Eid). Note path has no SchoolHolidays/ folder unlike other years.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://bso.bradford.gov.uk/userfiles/file/IMT/SchoolHolidays/Bradford%20Term%20Dates%202027-28.pdf",
+        "publisher": "City of Bradford Metropolitan District Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "The main council page https://www.bradford.gov.uk/education-and-skills/school-holidays-and-term-dates/school-holidays-and-term-dates/ shows no dates (points to the Schools Finder), so the primary is the council's Bradford Schools Online (bso.bradford.gov.uk) term-dates page, which itself shows no dates: dates are in linked PDF/DOCX calendars per year (2025/26, 2026/27, 2027/28). Calendars are colour-coded month grids (holidays shaded; text layer has only day numbers and the footnote), so dates must be read from cell shading (DOCX cell fills may be easier to parse than the PDF). 2026/27 footnote: autumn term commences Tuesday 1 September 2026; probable Eid dates 10 March 2027 and 17 May 2027 marked, and schools with many pupils celebrating Eid are expected to consider this. Per-school holiday dates are on the BSO Schools Finder. DOCX versions also exist at the same paths with.docx. Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils."
+  },
+  {
+    "id": "ENGLAND_BURY",
+    "country": "england",
+    "name": "Bury Council",
+    "place_name": "Bury",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000002",
+    "dfe_la_code": 351,
+    "dates_set_by": "authority",
+    "scope": "Dates agreed by the Local Authority for community and voluntary controlled schools; in voluntary aided and foundation schools the governing bodies approve their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bury.gov.uk/schools-and-learning/school-term-dates",
+        "publisher": "Bury Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Accordion per year with term start/half term/end and bank holidays; each links a PDF. Page also says 'Our calendars are only a guide'."
+      },
+      {
+        "url": "https://www.bury.gov.uk/asset-library/holiday-pattern-2026-27.pdf",
+        "publisher": "Bury Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid (HOLIDAY PATTERN 2026-2027, 195 pupil days incl. occasional days); text extraction yields day numbers only, holidays are shown by colour."
+      },
+      {
+        "url": "https://www.bury.gov.uk/asset-library/school-term-dates-2027-28.pdf",
+        "publisher": "Bury Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid, same layout as 2026-27."
+      }
+    ],
+    "notes": "Pattern includes 'occasional days holiday' that schools choose, so school calendars vary by a few days. PDF filenames are not consistent year to year (holiday-pattern-YYYY-YY.pdf vs school-term-dates-YYYY-YY.pdf)."
+  },
+  {
+    "id": "ENGLAND_CALDERDALE",
+    "country": "england",
+    "name": "Calderdale Council",
+    "place_name": "Calderdale",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000033",
+    "dfe_la_code": 381,
+    "dates_set_by": "authority",
+    "scope": "Community, voluntary controlled and special schools only; academy, foundation and voluntary aided schools set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://new.calderdale.gov.uk/schools-and-learning/schools/school-term-dates",
+        "publisher": "Calderdale Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Dates as text per year; day-month without weekday; bank holidays under 'Dates to remember'.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Page lists dates as text lines per year ('1st September - Opens for Autumn term.', 'Closes for.. half-term', 'Re-opens after..'), years without weekday names; collapsible sections '2026 to 2027' and '2027 to 2028'. Each block also has an 'Important note': 'These are the Council's recommended term dates for schools in the Calderdale area. Please note: Some schools may choose to adopt different dates.' Kept dates_status 'set' because the same page says the dates apply to community, VC and special schools. Five School Training/Professional Development Days chosen by each school (not listed). Site is new.calderdale.gov.uk (old www.calderdale.gov.uk/v2/.. term-dates URL returns 404). No PDF or second official publication found. Do not confuse with the Adult learning term dates page (new.calderdale.gov.uk/schools-and-learning/adult-learning/term-dates), which has different dates. Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils."
+  },
+  {
+    "id": "ENGLAND_CHESHIRE_EAST",
+    "country": "england",
+    "name": "Cheshire East Council",
+    "place_name": "Cheshire East",
+    "authority_type": "unitary",
+    "region": "North West",
+    "gss_code": "E06000049",
+    "dfe_la_code": 895,
+    "dates_set_by": "authority",
+    "scope": "Community and controlled schools; recommended for adoption by voluntary-aided, foundation, academies and free schools, and clusters of schools may agree minor local variations.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.cheshireeast.gov.uk/schools/school_term_dates_for_cheshire.aspx",
+        "publisher": "Cheshire East Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per term (Status/Date rows: Open, Half term, Christmas Holiday, Spring break); open-day counts in brackets. Table captions are mislabelled (e.g. the 2027-28 autumn table caption says 'Autumn term 2026'): use the h3 heading, not the caption. Summer holiday given only as a start date."
+      },
+      {
+        "url": "https://www.cheshireeast.gov.uk/pdf/schools/school-term-dates/term-dates-2026-2027/ce-term-dates-2026-2027-calendar-view.pdf",
+        "publisher": "Cheshire East Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; holidays and bank holidays shown by cell colour only, no text dates."
+      },
+      {
+        "url": "https://www.cheshireeast.gov.uk/pdf/schools/school-term-dates/term-dates-2027-2028/calendar-view-of-2027-2028-school-term-dates.pdf",
+        "publisher": "Cheshire East Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; holidays shown by cell colour only. A 2028-29 calendar PDF is also linked from the page."
+      }
+    ],
+    "notes": "Page says \"These term dates are for guidance only\" (aimed at parents) but also \"The Local Authority is responsible for setting dates for community and controlled schools\", hence status set. 190 pupil days; the five INSET days are set by each governing board (2028-29 recommends 23-24 July 2029 as INSET). Primary schools may take a two-week Whitsun break with governors' agreement. Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep)."
+  },
+  {
+    "id": "ENGLAND_CHESHIRE_WEST_AND_CHESTER",
+    "country": "england",
+    "name": "Cheshire West and Chester Council",
+    "place_name": "Cheshire West and Chester",
+    "authority_type": "unitary",
+    "region": "North West",
+    "gss_code": "E06000050",
+    "dfe_la_code": 896,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools, community special schools and maintained nursery schools; adoption is recommended for voluntary aided, foundation, academy and free schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates",
+        "publisher": "Cheshire West and Chester Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Plain paragraphs per year (h2 'Term and holiday dates for the academic year YYYY - YYYY', h3 per term); also still shows 2025-26. Day counts in brackets."
+      }
+    ],
+    "notes": "Only one official publication found: the page links no PDF or calendar file (web search budget ran out before a wider search). Page says \"these term dates are for guidance only\" for parents but \"CW&C sets the school term and holiday dates for all community and voluntary controlled schools\", hence set. 190 days; governing bodies set five INSET days (2028-29: 23-24 July 2029 named as INSET). Schools with >50% pupils from a neighbouring LA may align with that LA. Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep)."
+  },
+  {
+    "id": "ENGLAND_CUMBERLAND",
+    "country": "england",
+    "name": "Cumberland Council",
+    "place_name": "Cumberland",
+    "authority_type": "unitary",
+    "region": "North West",
+    "gss_code": "E06000063",
+    "dfe_la_code": 942,
+    "dates_set_by": "authority",
+    "scope": "Cumberland schools; the council advises checking with individual schools as there can be slight variation in start and finish dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.cumberland.gov.uk/schools-and-education/school-term-and-holiday-dates",
+        "publisher": "Cumberland Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per year (Term / Start of term / Half term / End of term); no Christmas/Easter rows, holidays are implied. Also shows 2025-26 and links a PDF per year (2024-25 to 2028-29)."
+      },
+      {
+        "url": "https://www.cumberland.gov.uk/sites/default/files/2025-04/2026-27_cumberland_school_term_holiday_dates_.pdf",
+        "publisher": "Cumberland Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid (weekdays only) with monthly day totals and suggested INSET days in text; holidays by cell colour."
+      },
+      {
+        "url": "https://www.cumberland.gov.uk/sites/default/files/2025-04/2027-28_cumberland_school_term_holiday_dates_.pdf",
+        "publisher": "Cumberland Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid as above. 2028-29 PDF is at the same path pattern (2028-29_cumberland_school_term_holiday_dates_.pdf)."
+      }
+    ],
+    "notes": "Shared calendar with Westmorland and Furness: the PDFs are headed \"(dates agreed jointly by Cumberland and Westmorland & Furness Councils)\", and the two councils' pages show identical dates for 2026-27 to 2028-29. 190 pupil days; INSET days fall outside these dates (2026-27 PDF suggests Tue 1 Sep 2026 and Mon 4 Jan 2027 plus three locally determined). Successor to Cumbria County Council (cumbria.gov.uk) for the former Allerdale, Carlisle and Copeland areas. Created 1 April 2023 on the abolition of Cumbria County Council (DfE LA 909); covers the former Allerdale, Carlisle and Copeland districts."
+  },
+  {
+    "id": "ENGLAND_DARLINGTON",
+    "country": "england",
+    "name": "Darlington Borough Council",
+    "place_name": "Darlington",
+    "authority_type": "unitary",
+    "region": "North East",
+    "gss_code": "E06000005",
+    "dfe_la_code": 841,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools in Darlington; the page notes \"dates may vary at each school, so it is always best to check with your school\" (academies may set their own).",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.darlington.gov.uk/education-and-learning/school-years/school-holiday-dates/",
+        "publisher": "Darlington Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Plain-text list per year: \"Term ends\" / half-term range / \"Term commences\" lines under a year heading (2025-2026 etc.); links to a PDF calendar per year."
+      },
+      {
+        "url": "https://www.darlington.gov.uk/media/bufp5m1j/darlington-2026-27-school-term-dates-final.pdf",
+        "publisher": "Darlington Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded month grid (Tees Valley template \"DARLINGTON LA School Holiday and Term Dates\"); holidays shown only by cell colour, so text extraction gives no dates."
+      },
+      {
+        "url": "https://www.darlington.gov.uk/media/vq4bbn3u/darlington-2027-28-school-term-dates-final.pdf",
+        "publisher": "Darlington Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded month grid; dates only by cell colour."
+      }
+    ],
+    "notes": "Shares the Tees Valley calendar with Hartlepool, Middlesbrough, Redcar and Cleveland and Stockton, with small deviations: Stockton's Cabinet report of 16 July 2026 (https://moderngov.stockton.gov.uk/documents/s22818/SCHOOL%20TERM%20AND%20HOLIDAY%20DATES%2020272028.pdf) says \"There is a slight difference to Darlington dates (two days) in that they return on 1 September 2027 and break up on 20 July 2028\". Darlington's 2027-28 February half-term is also 28 Feb-3 Mar 2028 (page and PDF agree), a week later than Hartlepool/Stockton (21-25 Feb 2028). Calendars show 195 days; five INSET days are set by schools. The 2026-27 PDF search result on new.darlington.gov.uk did not resolve; use www. The legacy URL /education-and-learning/school-years/school-holiday-dates.aspx shows old content."
+  },
+  {
+    "id": "ENGLAND_DONCASTER",
+    "country": "england",
+    "name": "City of Doncaster Council",
+    "place_name": "Doncaster",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000017",
+    "dfe_la_code": 371,
+    "dates_set_by": "authority",
+    "scope": "Community primary schools, community special schools and pupil referral units; for academies, free schools and church schools check with the school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.doncaster.gov.uk/services/schools/school-holidays-and-term-dates",
+        "publisher": "City of Doncaster Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "One table per year; links to a PDF calendar per year in Downloads.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.doncaster.gov.uk/Documents/DocumentView/Stream/Media/Default/ChildrenYoungPeopleFamilies/Documents/School%20Calendar%202026-27.pdf",
+        "publisher": "City of Doncaster Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid; holidays shown by shading.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.doncaster.gov.uk/Documents/DocumentView/Stream/Media/Default/ChildrenYoungPeopleFamilies/Documents/School%20Calendar%202027-28-1.pdf",
+        "publisher": "City of Doncaster Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid; file name has '-1' suffix.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Page has a table per year ('2025-26/2026-27/2027-28 School Holiday Pattern') with columns Holiday | Closed From | Reopens (rows Autumn Term, Autumn Half Term, Christmas Holiday, Spring Half Term, Easter Holiday, May Bank Holiday, Summer Half Term, Summer Holiday). Dates are holiday 'closed from' Monday and 'reopens' day rather than last day of term. 'There are five training days to be arranged.' The council set the Easter holiday to cover most of the first two weeks of April. PDF file names change (e.g. 'School Calendar 2027-28-1.pdf'); a 'School Calendar 2026 - 27 DRAFT.pdf' under../Documents/Admissions/ also appears in search results but is a draft. Old URL /services/schools/school-term-dates is 404. Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils. Observed (no official joint-calendar statement found): 2026-27 holiday weeks are identical across Barnsley, Doncaster, Rotherham, Sheffield, Kirklees and Wakefield (start Tue 1 Sep 2026, Easter 26 Mar-9 Apr 2027, end 21 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_DURHAM",
+    "country": "england",
+    "name": "Durham County Council",
+    "place_name": "County Durham",
+    "authority_type": "unitary",
+    "region": "North East",
+    "gss_code": "E06000047",
+    "dfe_la_code": 840,
+    "dates_set_by": "authority_recommended",
+    "scope": "Community and voluntary controlled schools by implication; the page says \"These are our recommended dates but aided schools and academies can set different dates.\"",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://durham.gov.uk/article/2207/School-holiday-and-term-dates",
+        "publisher": "Durham County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per academic year with columns Holiday / Closing date / Date re-opens (closing date = last day in school). Also reachable via https://durham.gov.uk/schoolholidays. 195 days per year; up to five PD days set by schools."
+      }
+    ],
+    "notes": "dates_status set to recommended because the council's own wording is \"These are our recommended dates\". No separate official PDF or calendar file found for 2026-27 or 2027-28 (search budget ran out before democracy.durham.gov.uk decisions for these years could be located). Dates match North Tyneside and Northumberland for 2026-27 and North Tyneside for 2027-28."
+  },
+  {
+    "id": "ENGLAND_EAST_RIDING_OF_YORKSHIRE",
+    "country": "england",
+    "name": "East Riding of Yorkshire Council",
+    "place_name": "East Riding of Yorkshire",
+    "authority_type": "unitary",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E06000011",
+    "dfe_la_code": 811,
+    "dates_set_by": "authority_recommended",
+    "scope": "Recommended term dates for schools in the East Riding of Yorkshire; each school allocates additional closure and non-contact days, so check the individual school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.eastriding.gov.uk/learning/schools-colleges-and-academies/school-term-dates/",
+        "publisher": "East Riding of Yorkshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "The site refuses some automated clients. Accordion per year; dates without year.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.eastriding.gov.uk/download/east-riding-term-dates-academic-year-2026-27/",
+        "publisher": "East Riding of Yorkshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "redirect",
+        "notes": "Redirects to https://downloads.eastriding.org.uk/corporate/pages/school-term-dates/East%20Riding%20School%20Year%20Term%20Dates%202026-27.pdf; colour-coded calendar grid per term. Same site behaviour as the council page.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.eastriding.gov.uk/download/east-riding-term-dates-academic-year-2027-28/",
+        "publisher": "East Riding of Yorkshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "redirect",
+        "notes": "Redirects to https://downloads.eastriding.org.uk/corporate/pages/school-term-dates/East%20Riding%20School%20Year%20Term%20Dates%202027-28.pdf; colour-coded calendar grid. Same site behaviour as the council page.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "FETCH QUIRK: www.eastriding.gov.uk and downloads.eastriding.org.The site refuses some automated clients. Page wording: 'The following information shows recommended term dates for schools in the East Riding of Yorkshire' (hence dates_status 'recommended'); 'each school will allocate two additional closure days' and 'Schools can set 5 non-contact days'. Dates are in accordion sections 'School Year 2026/2027', 'School Year 2027/2028': term-time ranges 'Monday 7 September – Friday 23 October' (no year; infer from 'Autumn Term 2026' heading) plus half-term/holiday/bank-holiday lines. PDF links are /download/east-riding-term-dates-academic-year-YYYY-YY/ which redirect to downloads.eastriding.org.uk. Shared calendar: Hull City Council's primary admissions guide 2027-28 says its dates 'match with Lincolnshire, East Riding and North East Lincolnshire Councils' (East Riding 2026-27 and 2027-28 match Hull's). Per-school term_dates.pdf files exist under /files/eryc_directory/find_your_nearest_school/<school>/ (school-specific, not listed)."
+  },
+  {
+    "id": "ENGLAND_GATESHEAD",
+    "country": "england",
+    "name": "Gateshead Council",
+    "place_name": "Gateshead",
+    "authority_type": "metropolitan_borough",
+    "region": "North East",
+    "gss_code": "E08000037",
+    "dfe_la_code": 390,
+    "dates_set_by": "authority",
+    "scope": "Set by the council for local authority maintained (community) schools; voluntary aided (church) schools and academies set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.gateshead.gov.uk/article/2781/Term-dates",
+        "publisher": "Gateshead Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. One section per year with a table per term (start, half term range, last day); INSET days chosen by each governing body. Links a calendar PDF per year (not verified: links could not be resolved outside the browser)."
+      }
+    ],
+    "notes": "Whole gateshead.gov.uk domain (and democracy.gateshead.gov.uk) refuses automated requests; it needs a browser. Tyne and Wear alignment not evidenced from an official page (Gateshead's 2027-28 Easter, 10-21 April 2028, differs from some neighbours)."
+  },
+  {
+    "id": "ENGLAND_HALTON",
+    "country": "england",
+    "name": "Halton Borough Council",
+    "place_name": "Halton",
+    "authority_type": "unitary",
+    "region": "North West",
+    "gss_code": "E06000006",
+    "dfe_la_code": 876,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free schools and voluntary aided schools are hoped to adopt them.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.halton.gov.uk/education-and-families/schools/school-term-dates",
+        "publisher": "Halton Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Dates are in linked PDFs: the page shows no dates, it links 'Term Calendars' (https://www.halton.gov.uk/documents/schoolterms), a document list with one PDF per year (2025-26 to 2027-28)."
+      },
+      {
+        "url": "https://www.halton.gov.uk/sites/default/files/2026-07/Halton%20LA%202026-27%20Term%20Dates.pdf",
+        "publisher": "Halton Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; term/holiday days by cell colour only, with per-term day totals (74/54/67). Headed 'PROPOSED TERM DATES' although the page calls them determined."
+      },
+      {
+        "url": "https://www.halton.gov.uk/sites/default/files/2026-07/Halton%20LA%202027-28%20Term%20Dates.pdf",
+        "publisher": "Halton Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; colours only. Text is in Identity-H fonts: simple zlib text extraction returns nothing, PDFKit/pdfminer works."
+      }
+    ],
+    "notes": "Page: \"the Local Authority, as residual employer for all community and voluntary controlled schools, has agreed and determined the term dates for 2025-26, 2026-27 and 2027-28\". No text dates anywhere: A reader must read cell colours in the PDFs. PDF paths are dated upload folders (/sites/default/files/2026-07/) and will move; discover them from /documents/schoolterms. INSET days set by schools. Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. "
+  },
+  {
+    "id": "ENGLAND_HARTLEPOOL",
+    "country": "england",
+    "name": "Hartlepool Borough Council",
+    "place_name": "Hartlepool",
+    "authority_type": "unitary",
+    "region": "North East",
+    "gss_code": "E06000001",
+    "dfe_la_code": 805,
+    "dates_set_by": "authority",
+    "scope": "\"The term dates listed on this page apply to maintained schools in Hartlepool (schools run by us)\"; academies, voluntary aided and foundation special schools may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.hartlepool.gov.uk/schools-education/school-term-dates",
+        "publisher": "Hartlepool Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Tables per term with rows for each half-term and holiday (start/end columns); \"Downloadable calendars\" links per year."
+      },
+      {
+        "url": "https://www.hartlepool.gov.uk/downloads/file/1193/school-term-dates-2026-27",
+        "publisher": "Hartlepool Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Tees Valley template colour-coded grid (\"HARTLEPOOL LA School Holiday and Term Dates 2026-2027\"); dates only by cell colour."
+      },
+      {
+        "url": "https://www.hartlepool.gov.uk/downloads/file/1693/school-term-dates-2027-28",
+        "publisher": "Hartlepool Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded grid headed \"HARTLEPOOL APPENDIX 1\"; dates only by cell colour."
+      }
+    ],
+    "notes": "Part of the Tees Valley common calendar: Stockton's Cabinet report of 16 July 2026 says neighbouring authorities \"have endorsed the proposed matrix for 2027/2028. This includes Hartlepool, Redcar and Cleveland and Middlesbrough.\" INSET days set by schools. Older years used /download/downloads/id/NNNN/.. URLs; new files use /downloads/file/NNNN/slug."
+  },
+  {
+    "id": "ENGLAND_KINGSTON_UPON_HULL",
+    "country": "england",
+    "name": "Hull City Council",
+    "place_name": "Kingston upon Hull",
+    "authority_type": "unitary",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E06000010",
+    "dfe_la_code": 810,
+    "dates_set_by": "authority",
+    "scope": "The council's term dates for Hull schools; academy schools can set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.hull.gov.uk/schools-2/school-holidays-term-dates/2",
+        "publisher": "Hull City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Page 2 of the term-dates guide; 'School opens/closes' pairs. Page number shifts as years roll.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.hull.gov.uk/schools-2/school-holidays-term-dates/3",
+        "publisher": "Hull City Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Page 3 of the same guide.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.hull.gov.uk/downloads/file/4888/a-guide-to-primary-admissions-2027-to-2028",
+        "publisher": "Hull City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Admissions booklet; term-date tables on pp.38-39 (re-open/close per half term with day counts). Download URL slug is reused across editions (same file id 4888 earlier served the 2025-26 guide).",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "One page per academic year, paginated: /schools-2/school-holidays-term-dates (currently 2025-26), /2 (2026-27), /3 (2027-28); numbering will shift when the oldest year is removed, so A reader should follow the 'In this section' links. Each page lists 'School opens - <date>' / 'School closes - <date>' pairs under holiday headings. Pages carry no scope or INSET text. Shared-calendar evidence: the council's 'A guide to Primary Admissions 2027-2028' (p.38) says 'This table is based on LGA principles and these dates match with Lincolnshire, East Riding and North East Lincolnshire Councils. Academy schools can set their own term dates' and 195 days 'minus 5 days to be taken as non-contact days at the discretion of the school'. The guide's 2027-28 table shows the May bank holiday as Monday 3 May (2028's is 1 May). Old URL /schools-education/school-term-holiday-dates is 404. Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils."
+  },
+  {
+    "id": "ENGLAND_KIRKLEES",
+    "country": "england",
+    "name": "Kirklees Council",
+    "place_name": "Kirklees",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000034",
+    "dfe_la_code": 382,
+    "dates_set_by": "authority",
+    "scope": "Community, voluntary controlled and special schools; academies, free schools, foundation and voluntary aided schools can set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.kirklees.gov.uk/beta/schools/school-term-dates.aspx",
+        "publisher": "Kirklees Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Dates as text per term and year.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Page lists dates as text per year ('2026 to 2027 term dates', '2027 to 2028 term dates') with 'Term starts', 'Half term holiday', 'Term ends' and holiday lines per term, plus 'Dates to remember' (May Day, election day: schools used as polling stations can use a training day to close). 2027-28 summer holiday end is 'date to be confirmed'. Each school is closed for 5 training days (not listed). Page is under the legacy /beta/ path. No PDF or second official publication was found (web search budget ran out before a dedicated search for a Kirklees PDF). Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils. Observed (no official joint-calendar statement found): 2026-27 holiday weeks are identical across Barnsley, Doncaster, Rotherham, Sheffield, Kirklees and Wakefield (start Tue 1 Sep 2026, Easter 26 Mar-9 Apr 2027, end 21 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_KNOWSLEY",
+    "country": "england",
+    "name": "Knowsley Council",
+    "place_name": "Knowsley",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000011",
+    "dfe_la_code": 340,
+    "dates_set_by": "authority",
+    "scope": "All community primary and special schools; academies and voluntary aided schools are encouraged but not required to follow the same pattern.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.knowsley.gov.uk/education-and-schools/school-term-dates",
+        "publisher": "Knowsley Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per year: h3 term name, 'Day date - Day date' line, then 'Half term' line. No Christmas/Easter rows."
+      }
+    ],
+    "notes": "Only one official publication found: no PDF or calendar file linked (web search budget ran out before a wider search). Older URL https://www.knowsley.gov.uk/residents/education-and-schools/knowsley-school-term-dates appeared in search results showing an \"Essential Maintenance\" page; not used. Each school adds five staff training days. Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep)."
+  },
+  {
+    "id": "ENGLAND_LANCASHIRE",
+    "country": "england",
+    "name": "Lancashire County Council",
+    "place_name": "Lancashire",
+    "authority_type": "county",
+    "region": "North West",
+    "gss_code": "E10000017",
+    "dfe_la_code": 888,
+    "dates_set_by": "authority_recommended",
+    "scope": "Holiday frameworks set as guidance to Lancashire schools; individual schools' dates may vary.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://old.lancashire.gov.uk/children-education-families/schools/school-term-dates-and-holidays/",
+        "publisher": "Lancashire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2024-25",
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Council's legacy host (old.lancashire.gov.uk), which serves the same page without bot protection. Per term: Starts / Half term / May Day / Ends lines; 'Total number of openings - 195' per year. Shows 2024-25 to 2027-28."
+      }
+    ],
+    "notes": "Status recommended: the page says \"holiday frameworks that have been set by the Authority as guidance to Lancashire schools to cover the period of the Autumn Term 2024 to Summer Term 2028\". The 195 openings include the five INSET days, which schools designate within them. The canonical URL https://www.lancashire.gov.uk/children-education-families/schools/school-term-dates-and-holidays/ refuses automated requests, so it could not be verified and is not listed; the old. host may be retired at some point. Per-school calendars: https://schoolcalendar.lancashire.gov.uk/schoolSelect.asp (individual school dates, not the framework; not vetted). 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep). Lancashire local government reorganisation is under review, not confirmed. The Government's 16 July 2026 decision (four unitary councils replacing Lancashire County Council, its 12 districts, Blackpool and Blackburn with Darwen from 1 April 2028) was withdrawn on 29 October 2026 (MHCLG letter to 9 areas: https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders). Blackpool Council: the review continues into early 2027 and new unitaries are now expected to take on services in April 2029 (https://www.blackpool.gov.uk/your-council/the-council/local-government-reorganisation). Watch for a new decision."
+  },
+  {
+    "id": "ENGLAND_LEEDS",
+    "country": "england",
+    "name": "Leeds City Council",
+    "place_name": "Leeds",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000035",
+    "dfe_la_code": 383,
+    "dates_set_by": "authority",
+    "scope": "Leeds schools generally; academies, free schools, foundation schools and faith (voluntary aided) schools may set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.leeds.gov.uk/schools-and-education/school-holidays-and-term-dates",
+        "publisher": "Leeds City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Table per term; dates without year.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://cfl.leeds.gov.uk/get-involved/get-involved/parents-and-carers",
+        "publisher": "Leeds City Council (Child Friendly Leeds)",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Council's Child Friendly Leeds site; same table under 'Key information' (current year only, dates without year); may lag the main page.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Page has a 'Term or holiday | Starts | Ends' table per term for each year ('2026 - 2027 term dates', '2027 - 2028 term and holiday dates'). Dates have weekday + day + month but NO year, so the year must be inferred from the section heading and term. 'Our Easter break always falls in the first 2 full weeks in April, regardless of when Easter bank holiday starts' (so Easter bank holidays can fall in term time, listed as separate rows). Each school is closed for 5 training days that differ per school. A 'DRAFT Leeds school calendar (term dates) 2027-2028' appendix exists on democracy.leeds.gov.uk (s283636) but is a draft committee paper, not listed. Old URL /schools-and-education/school-term-dates is 404. Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils."
+  },
+  {
+    "id": "ENGLAND_LIVERPOOL",
+    "country": "england",
+    "name": "Liverpool City Council",
+    "place_name": "Liverpool",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000012",
+    "dfe_la_code": 341,
+    "dates_set_by": "authority",
+    "scope": "Liverpool schools; some Catholic, Church of England and Hebrew schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://liverpool.gov.uk/schools-and-learning/term-dates/",
+        "publisher": "Liverpool City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per term: Starts / Ends / Half term / Christmas or Easter break / May day lines. Typo: 2028-29 Christmas break says 'to Tuesday 2nd January 2028' (means 2029)."
+      }
+    ],
+    "notes": "Only one official publication found (no PDF or feed linked; web search budget ran out before a wider search). Page: \"The 195 days are proposed as outlined above with five training days for schools to allocate\", so term dates include the INSET days. Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep)."
+  },
+  {
+    "id": "ENGLAND_MANCHESTER",
+    "country": "england",
+    "name": "Manchester City Council",
+    "place_name": "Manchester",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000003",
+    "dfe_la_code": 352,
+    "dates_set_by": "authority",
+    "scope": "Most Manchester schools follow these dates; voluntary-aided, foundation and academy schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.manchester.gov.uk/schools-education-and-childcare/school-holidays-and-term-dates",
+        "publisher": "Manchester City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. https://www.manchester.gov.uk/termdates redirects here. Dates are listed as 'School closes'/'School opens' pairs per holiday, with bank holidays listed separately."
+      }
+    ],
+    "notes": "Whole manchester.gov.uk domain refuses automated requests; it needs a browser. Page says most Manchester schools have the same holiday dates."
+  },
+  {
+    "id": "ENGLAND_MIDDLESBROUGH",
+    "country": "england",
+    "name": "Middlesbrough Council",
+    "place_name": "Middlesbrough",
+    "authority_type": "unitary",
+    "region": "North East",
+    "gss_code": "E06000002",
+    "dfe_la_code": 806,
+    "dates_set_by": "authority",
+    "scope": "Only for maintained schools; academies, voluntary aided and foundation special schools may set different dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.middlesbrough.gov.uk/schools-and-education/school-term-dates/",
+        "publisher": "Middlesbrough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. Lists each term and holiday as 'from.. to..' lines per year and links a PDF per year. The old /schools-and-learning/school-term-dates/ URL is a 404."
+      },
+      {
+        "url": "https://www.middlesbrough.gov.uk/media/zhidys4r/school-term-dates-2026-2027.pdf",
+        "publisher": "Middlesbrough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded one-page calendar grid; dates only by cell colour. The /media/ store is not behind the bot wall. Random slug changes per file."
+      },
+      {
+        "url": "https://www.middlesbrough.gov.uk/media/xojlfaoy/school-term-dates-2027-2028.pdf",
+        "publisher": "Middlesbrough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded one-page calendar grid; dates only by cell colour."
+      }
+    ],
+    "notes": "HTML pages on middlesbrough.gov.uk are behind bot protection; the /media/ PDFs are not. The council's /media/ document store is NOT blocked: the 2025-26 PDF https://www.middlesbrough.gov.uk/media/yo5naelo/school-term-dates-2025-2026.pdf returns 200 (not listed: past year),. Tees Valley shared calendar evidence from Stockton: the 2026/27 consultation responses (https://moderngov.stockton.gov.uk/documents/s19238/Appendix%202%20Consultation%20Responses%202026-2027.doc.pdf) say \"Darlington, Middlesbrough, Redcar and Cleveland local authorities have published a calendar for 2026/27 which is the same as the proposed calendar for Stockton\", and the 2027/28 Cabinet report (https://moderngov.stockton.gov.uk/documents/s22818/SCHOOL%20TERM%20AND%20HOLIDAY%20DATES%2020272028.pdf) says the 2027/28 matrix was endorsed by \"Hartlepool, Redcar and Cleveland and Middlesbrough\". moderngov.middlesbrough.gov.uk is reachable if a decision document is wanted."
+  },
+  {
+    "id": "ENGLAND_NEWCASTLE_UPON_TYNE",
+    "country": "england",
+    "name": "Newcastle City Council",
+    "place_name": "Newcastle upon Tyne",
+    "authority_type": "metropolitan_borough",
+    "region": "North East",
+    "gss_code": "E08000021",
+    "dfe_la_code": 391,
+    "dates_set_by": "authority",
+    "scope": "\"The dates on this page are set by the council for Local Authority maintained nursery schools and Byker Primary School. Other schools are encouraged to use the same dates but don't have to.\"",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://newcastle.gov.uk/services/schools-learning-and-childcare/about-our-schools/school-term-dates",
+        "publisher": "Newcastle City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2024-25",
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Paragraphs per term: \"Term starts\" / \"Half term\" / \"Term ends\". 2027-28 entries give only the half-term start day (e.g. \"Half term: Monday 25th October 2027\") and omit weekdays on some dates. Each year links to a PDF calendar."
+      },
+      {
+        "url": "https://www.newcastle.gov.uk/sites/default/files/Education%20and%20Skills/2026-27%20Community%20School%20Term%20Calendar.pdf",
+        "publisher": "Newcastle City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded month grid \"Community Schools Term and Holiday dates for 2026 - 2027\"; 192 term days shown (2 non-teaching days within, 3 outside)."
+      },
+      {
+        "url": "https://www.newcastle.gov.uk/sites/default/files/2025-12/School%20Term%20Calendar%202027%2028.pdf",
+        "publisher": "Newcastle City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded grid; text not extractable (fonts), render to read. Page links to it via https://www.newcastle.gov.uk/media/1090 (HTML media page). 193 term days shown."
+      }
+    ],
+    "notes": "Newcastle's dates differ from the other Tyne and Wear councils in places (e.g. 2026-27 summer term ends Fri 16 July 2027 vs 21 July in North Tyneside; 2027-28 starts Mon 6 Sept 2027). No sub-regional agreement wording found on the page. Non-teaching (INSET) days are set by each school; PDFs explain the 190/192/193-day split."
+  },
+  {
+    "id": "ENGLAND_NORTHUMBERLAND",
+    "country": "england",
+    "name": "Northumberland County Council",
+    "place_name": "Northumberland",
+    "authority_type": "unitary",
+    "region": "North East",
+    "gss_code": "E06000057",
+    "dfe_la_code": 929,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools; the calendar says \"Foundation Trust, Academy and Voluntary Aided (church) schools are not obliged to follow these dates and may choose to set a different calendar.\"",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.northumberland.gov.uk/education-skills/schools/school-term-and-holiday-dates",
+        "publisher": "Northumberland County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table: Holiday or occasion of closure / Date on which school will close / Date on which school will reopen; only the current year is in HTML, later years are \"Printable versions\" PDFs. Same page links teacher-training-day PDFs per school (mainstream and special)."
+      },
+      {
+        "url": "https://www.northumberland.gov.uk/NorthumberlandCountyCouncil/media/Document-store/Term-Dates-2026-2027.pdf",
+        "publisher": "Northumberland County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded month grid; 195 term-time days incl. 5 non-teaching days."
+      },
+      {
+        "url": "https://www.northumberland.gov.uk/NorthumberlandCountyCouncil/media/Document-store/School%20admissions/School%20Holiday%20and%20Term%20Dates%202027-28.pdf",
+        "publisher": "Northumberland County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded month grid."
+      }
+    ],
+    "notes": "Old URL https://www.northumberland.gov.uk/Education/Schools/Holidays.aspx now redirects to the generic /education-skills page, not the term-dates page. PDF paths vary by year (Document-store/ vs Document-store/School%20admissions/). Teacher-training (INSET) days are published per school in separate PDFs, e.g. https://www.northumberland.gov.uk/NorthumberlandCountyCouncil/media/Schools-Media/Teacher-Training-Days-2026-27.pdf (not vetted as a term-date source)."
+  },
+  {
+    "id": "ENGLAND_NORTH_EAST_LINCOLNSHIRE",
+    "country": "england",
+    "name": "North East Lincolnshire Council",
+    "place_name": "North East Lincolnshire",
+    "authority_type": "unitary",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E06000012",
+    "dfe_la_code": 812,
+    "dates_set_by": "authority",
+    "scope": "Schools that follow the Local Authority's term dates; most North East Lincolnshire schools (largely academies) follow a different pattern, so check the school's website.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.nelincs.gov.uk/children-families-and-schools/school-term-dates/",
+        "publisher": "North East Lincolnshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Open/Close table per year; dates without weekday.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Page says 'Some schools in North East Lincolnshire follow the term dates and teacher training days set by the Local Authority. However, most schools follow a different pattern.' It then links each individual school's own term-dates page (not official LA sources). Layout: a 'Term | Open | Close' table per year with six half-terms ('1 (2026) 3 September 23 October'), dates without weekday or year (year in the term label), plus bank holidays; 'Schools will identify a further 5 training days outside the dates shown.' 2026-27 term 1 opens Thursday 3 September. Typo on page: 2028 Easter Monday given as 'Monday 17 March 2028' (should be 17 April). Hull's admissions guide claims Hull's dates 'match with.. North East Lincolnshire', but NELC's own LA dates differ from Hull's (e.g. Feb half term 15-19 Feb 2027 vs Hull's 8-12 Feb). Old URL /schools-and-education/school-term-dates/ redirects here. No PDF or second official publication found. Not affected by a confirmed change: the Government's 16 July 2026 Greater Lincolnshire decision left North Lincolnshire and North East Lincolnshire unchanged (https://www.nelincs.gov.uk/local-government-reorganisation-north-east-lincolnshire-to-stay-as-a-unitary-authority-from-2028/), but that decision is now part of the 2026 LGR programme review (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders)."
+  },
+  {
+    "id": "ENGLAND_NORTH_LINCOLNSHIRE",
+    "country": "england",
+    "name": "North Lincolnshire Council",
+    "place_name": "North Lincolnshire",
+    "authority_type": "unitary",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E06000013",
+    "dfe_la_code": 813,
+    "dates_set_by": "authority_recommended",
+    "scope": "Suggested school term dates for schools in North Lincolnshire, which the majority of schools follow; some schools take a two-week October half term or choose different training dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.northlincs.gov.uk/schools-libraries-and-learning/schools-colleges-and-further-education/school-term-dates/",
+        "publisher": "North Lincolnshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Some automated clients get a verification page instead of the dates. Accordion per year with School opens/closes lines.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "The site shows a verification page to some automated clients; the dates are on the public page, found through the site's page-sitemap.xml. Wording: 'Suggested school term dates for schools in North Lincolnshire. The majority of schools will follow these dates.' (hence 'recommended'). Layout: accordion per year ('September 2026 to July 2027 school term dates', 'September 2027 to July 2028..') with 'School opens <weekday date year>' / 'School closes..' lines under holiday headings plus bank holidays. Dates are identical to North East Lincolnshire's LA dates for 2026-27 and 2027-28 (e.g. opens Thursday 3 September 2026, Easter return Wednesday 14 April 2027), though no official statement of a joint calendar was found. No PDF found. Not affected by a confirmed change: the Government's 16 July 2026 Greater Lincolnshire decision left North Lincolnshire and North East Lincolnshire unchanged (https://www.nelincs.gov.uk/local-government-reorganisation-north-east-lincolnshire-to-stay-as-a-unitary-authority-from-2028/), but that decision is now part of the 2026 LGR programme review (https://www.gov.uk/government/publications/local-government-reorganisation-review-update-letters-to-council-leaders)."
+  },
+  {
+    "id": "ENGLAND_NORTH_TYNESIDE",
+    "country": "england",
+    "name": "North Tyneside Council",
+    "place_name": "North Tyneside",
+    "authority_type": "metropolitan_borough",
+    "region": "North East",
+    "gss_code": "E08000022",
+    "dfe_la_code": 392,
+    "dates_set_by": "authority",
+    "scope": "The Local Authority Term and Holiday Calendar; the page asks parents to \"contact your school(s) to confirm that they are following the Local Authority Term and Holiday Calendar.\"",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.northtyneside.gov.uk/schools-education-and-childcare/school-term-dates/2026-2027",
+        "publisher": "North Tyneside Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table: Holiday / School breaks up / Return to school; dates without years in this year's table. Guide with one sub-page per year: landing page https://www.northtyneside.gov.uk/schools-education-and-childcare/school-term-dates still shows 2025-26."
+      },
+      {
+        "url": "https://www.northtyneside.gov.uk/schools-education-and-childcare/school-term-dates/2027-2028",
+        "publisher": "North Tyneside Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Same table layout, full dates with years."
+      },
+      {
+        "url": "https://www.northtyneside.gov.uk/sites/default/files/2026-01/2026%20to%202027%20School%20holidays.pdf",
+        "publisher": "North Tyneside Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded July-Sept grid (\"Term and Holiday dates 2026 - 27\"); text not extractable, render to read. An.ods version is also linked."
+      },
+      {
+        "url": "https://www.northtyneside.gov.uk/sites/default/files/2026-03/School%20term%20dates%202027-28.pdf",
+        "publisher": "North Tyneside Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded grid; marks the 4 May 2028 local election day."
+      }
+    ],
+    "notes": "URL pattern /school-term-dates/YYYY-YYYY per year; file paths include the upload month. 2026-27 also offered as ODS: https://www.northtyneside.gov.uk/sites/default/files/2026-01/2026%20to%202027%20School%20holidays.ods (format not in schema). Calendars show 195 days incl. 5 training days set by each school; the 6 May 2027 local election day is highlighted. Dates match Durham and Northumberland for 2026-27."
+  },
+  {
+    "id": "ENGLAND_NORTH_YORKSHIRE",
+    "country": "england",
+    "name": "North Yorkshire Council",
+    "place_name": "North Yorkshire",
+    "authority_type": "unitary",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E06000065",
+    "dfe_la_code": 815,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools in North Yorkshire; some schools have slightly different dates, and academy, voluntary aided and foundation schools set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.northyorks.gov.uk/education-and-learning/education-and-learning/school-term-and-holiday-dates",
+        "publisher": "North Yorkshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Dates as text per year, incl. council-set PD days; links a PDF per year.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.northyorks.gov.uk/sites/default/files/2025-07/School%20term%20dates%202026%20to%202027%20academic%20year.pdf",
+        "publisher": "North Yorkshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid (bank holiday / school holiday / PD days); text layer scrambled.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.northyorks.gov.uk/sites/default/files/2026-08/School%20term%20dates%202027%20to%202028.pdf",
+        "publisher": "North Yorkshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid; text layer scrambled.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Page lists dates as text lines per year ('Term and holiday dates for academic year 2026 to 2027', '.. 2027 to 2028', plus a 'Previous' 2025-26 block): 'Autumn term starts', 'Half term holiday: <from> to <to>', 'Christmas holiday', 'Bank holiday', 'Term ends'. UNUSUAL: the council fixes three of the five professional development training days (listed as 'Professional development training day: <date>'); schools set the other two. Shared-calendar evidence: Executive Members report 23 June 2026 (https://edemocracy.northyorks.gov.uk/documents/s69479/260602%20Report%20to%20CD%20Re%20Term%20Dates%20draft.pdf): 'North Yorkshire Council is part of the group of LAs across Yorkshire which has agreed a set of guiding principles the aim of which is to achieve more consistent holiday dates' and the 2027-28 proposal 'aligns with City of York and East Riding of Yorkshire'. Proposed/draft PDFs also exist on cyps.northyorks.gov.uk (schools portal 'Red bag' noticeboard) and edemocracy; not listed. Old URL /education-and-learning/schools/school-term-dates is 404. Unitary since 1 April 2023 (North Yorkshire County Council plus its seven districts became North Yorkshire Council; GSS changed from E10000023 to E06000065)."
+  },
+  {
+    "id": "ENGLAND_OLDHAM",
+    "country": "england",
+    "name": "Oldham Council",
+    "place_name": "Oldham",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000004",
+    "dfe_la_code": 353,
+    "dates_set_by": "authority_recommended",
+    "scope": "Guidance pattern for Oldham schools: 'These holiday dates are for guidance only. Please visit your school's website for their specific holiday timetable.'",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.oldham.gov.uk/info/200226/schools/1960/school_holidays",
+        "publisher": "Oldham Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per term: opening date, closing date, days in school for each half, then a 'Holidays' block (half term and holidays given as weekend-inclusive ranges, e.g. 'Half term: 24 October 2026 - 1 November 2026'). Older years on../info/200330/school_holidays/3205/previous_years_school_holidays."
+      }
+    ],
+    "notes": "Only one official source found (no PDF/ics). Status 'recommended' because the page says the dates are 'for guidance only'. Patterns contain 195 days; individual schools choose INSET days to reduce pupil days to 190. Holiday ranges include weekends, unlike most GM councils. Guessed /info/200211/.. URL 404s."
+  },
+  {
+    "id": "ENGLAND_REDCAR_AND_CLEVELAND",
+    "country": "england",
+    "name": "Redcar and Cleveland Borough Council",
+    "place_name": "Redcar and Cleveland",
+    "authority_type": "unitary",
+    "region": "North East",
+    "gss_code": "E06000003",
+    "dfe_la_code": 807,
+    "dates_set_by": "authority",
+    "scope": "\"School term and holiday dates for most Redcar and Cleveland schools\"; \"some schools and academies may vary their dates.\"",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.redcar-cleveland.gov.uk/schools-and-education/school-terms-and-holiday-dates",
+        "publisher": "Redcar and Cleveland Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Free-text list per term for 2026-27 (contains a typo: Christmas \"21December 2026 to 1 January 2026\"); 2027-28 only as a linked PDF."
+      },
+      {
+        "url": "https://www.redcar-cleveland.gov.uk/sites/default/files/2025-06/School%20Term%20and%20Holiday%20Dates%202026-2027.pdf",
+        "publisher": "Redcar and Cleveland Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Tees Valley colour-coded grid. The page links it through an Outlook safelinks wrapper (eur01.safelinks.protection.outlook.com); use this direct URL."
+      },
+      {
+        "url": "https://www.redcar-cleveland.gov.uk/sites/default/files/2026-06/Redcar%20and%20Cleveland%20Term%20Dates%202027-2028.pdf",
+        "publisher": "Redcar and Cleveland Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded grid \"School Holiday and Term Dates 2027 - 2028 REDCAR AND CLEVELAND\"."
+      }
+    ],
+    "notes": "Name: the site header/footer says only \"Redcar and Cleveland\"; the council's formal name is used. Part of the Tees Valley common calendar (Stockton Cabinet report 16 July 2026 names Redcar and Cleveland among neighbours endorsing the 2027/28 matrix). 195 days incl. five PD days set by schools."
+  },
+  {
+    "id": "ENGLAND_ROCHDALE",
+    "country": "england",
+    "name": "Rochdale Borough Council",
+    "place_name": "Rochdale",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000005",
+    "dfe_la_code": 354,
+    "dates_set_by": "authority_recommended",
+    "scope": "Recommended school holiday pattern given to schools in the borough; schools may change up to 2 days and choose 3 INSET days.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.rochdale.gov.uk/schools/school-terms-holiday-dates-closures",
+        "publisher": "Rochdale Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Stable landing page (short URL https://www.rochdale.gov.uk/schooldates serves the same page); dates are on the numbered subpages, not on this page."
+      },
+      {
+        "url": "https://www.rochdale.gov.uk/schools/school-terms-holiday-dates-closures/2",
+        "publisher": "Rochdale Borough Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "'2026-2027 school holidays' subpage; numbered page position will shift when years roll over, find it from the landing page's contents list."
+      },
+      {
+        "url": "https://www.rochdale.gov.uk/schools/school-terms-holiday-dates-closures/3",
+        "publisher": "Rochdale Borough Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "'2027-2028 school holidays' subpage. Typo on page: summer half term given as 'Monday, 29 May 2027-Friday, 2 June 2028' (should be 2028)."
+      }
+    ],
+    "notes": "Council explicitly calls it 'our recommended school holiday pattern'. Every school chooses 3 term-time INSET days and may change up to 2 days (e.g. polling days, religious festivals). 2026-27 autumn term begins Thursday 3 September 2026 (later than most GM neighbours). Subpage /4 is temporary school closures."
+  },
+  {
+    "id": "ENGLAND_ROTHERHAM",
+    "country": "england",
+    "name": "Rotherham Metropolitan Borough Council",
+    "place_name": "Rotherham",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000018",
+    "dfe_la_code": 372,
+    "dates_set_by": "authority",
+    "scope": "Term dates set by the Council for schools in the borough; some schools and academies may choose to adopt different dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.rotherham.gov.uk/schools-schooling/school-term-dates",
+        "publisher": "Rotherham Metropolitan Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Landing page shows the newest year (2027-28); links to the other years' pages.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.rotherham.gov.uk/schools-schooling/school-term-dates/2",
+        "publisher": "Rotherham Metropolitan Borough Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Second page of the same guide; page number for a given year shifts when a new year is added.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "One page per academic year with paginated URLs whose numbering shifts as years are added: currently /schools-schooling/school-term-dates = 2027-28, /2 = 2026-27, /3 = 2025-26. A reader should walk the 'In this section' links rather than hardcode page numbers. Each page lists Term Starts / Half Term / Term Ends per term plus bank holidays. The page meta description (not visible text) says: 'Recommended term dates set by the Council for schools in our area, although some schools and academies may choose to adopt different dates'; kept as 'set'. No INSET guidance and no PDF/second publication found. Old URL /schools-education/school-term-dates is 404. Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils. Observed (no official joint-calendar statement found): 2026-27 holiday weeks are identical across Barnsley, Doncaster, Rotherham, Sheffield, Kirklees and Wakefield (start Tue 1 Sep 2026, Easter 26 Mar-9 Apr 2027, end 21 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_SALFORD",
+    "country": "england",
+    "name": "Salford City Council",
+    "place_name": "Salford",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000006",
+    "dfe_la_code": 355,
+    "dates_set_by": "authority",
+    "scope": "Mandatory for community and voluntary controlled schools; recommended to foundation and voluntary aided schools and academies.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.salford.gov.uk/schools-and-learning/school-holidays/",
+        "publisher": "Salford City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Three years on one page; per term 'Opens', 'Half term', 'Closes on', bank holidays. Short URL https://www.salford.gov.uk/schoolholidays serves the same content."
+      }
+    ],
+    "notes": "Only one source with dates. Companion page https://www.salford.gov.uk/schools-and-learning/school-holidays/information-on-school-term-dates gives the rules (autumn half term last full week of October; spring half term third full week of February; Easter break the first two full weeks of April regardless of Easter; 5 INSET days set by each governing body, no more than two consecutive) but no dates. Salford's Easter rule makes its spring term end later than neighbours (2026-27: closes 2 April 2027, reopens 19 April). A wwwbeta.salford.gov.uk copy exists; not used."
+  },
+  {
+    "id": "ENGLAND_SEFTON",
+    "country": "england",
+    "name": "Sefton Council",
+    "place_name": "Sefton",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000014",
+    "dfe_la_code": 343,
+    "dates_set_by": "authority_recommended",
+    "scope": "Recommended model for Sefton schools; individual schools' dates may differ and schools are advised to consult neighbouring schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.sefton.gov.uk/schools-learning/school-term-and-holidays",
+        "publisher": "Sefton Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per year: columns Autumn/Spring/Summer, rows Term Commences / Half Term Holiday / Term Ends / Total No. of Days (195). Dates like '1 Sep 2026', half terms as '26 - 30 Oct 2026'."
+      }
+    ],
+    "notes": "Status recommended: page says \"the government have now made the decision that Local Authorities will remain to set term dates. Sefton Council have produced the above recommended model; however please check with your relevant schools\". 195 days include five INSET days set by schools. Only one official publication found (web search budget ran out). Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep)."
+  },
+  {
+    "id": "ENGLAND_SHEFFIELD",
+    "country": "england",
+    "name": "Sheffield City Council",
+    "place_name": "Sheffield",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000039",
+    "dfe_la_code": 373,
+    "dates_set_by": "authority",
+    "scope": "Community, voluntary controlled and special schools; academies and other admission authorities (foundation, trust, voluntary aided) are free to set their own calendars.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates",
+        "publisher": "Sheffield City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Term-time ranges as text per year; links to PDFs.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.sheffield.gov.uk/sites/default/files/2025-08/school_calendar_and_bank_holiday_2026_to_2027.pdf",
+        "publisher": "Sheffield City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Text list of term-time ranges and bank holidays (text layer has stray spaces inside numbers, e.g. '202 6'); says Friday 25 March 2027 (actually a Thursday).",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.sheffield.gov.uk/sites/default/files/2025-09/approved_sheffield_school_calendar_2026_to_2027.pdf",
+        "publisher": "Sheffield City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid; holidays shown by shading.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Page lists term-time ranges as text per year ('Tuesday 1 September 2026 until Friday 23 October 2026', six ranges) plus bank holidays, under headings 'School term dates: 2025 to 2026', '2026 to 2027', '2027 to 2028'. Five teacher professional development days chosen by each school. Committee approval dates are given (2026/27 approved 7 May 2025; 2027/28 approved 24 March 2026). The text PDF for 2026/27 says 'Friday 25 March 2027' where the page correctly says Thursday. 2027-28 calendar download is a legacy.doc (approved_sheffield_school_calendar_2027-28.doc), so not listed. Old URL /schools-childcare/school-term-dates is 404. Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils. Observed (no official joint-calendar statement found): 2026-27 holiday weeks are identical across Barnsley, Doncaster, Rotherham, Sheffield, Kirklees and Wakefield (start Tue 1 Sep 2026, Easter 26 Mar-9 Apr 2027, end 21 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_SOUTH_TYNESIDE",
+    "country": "england",
+    "name": "South Tyneside Council",
+    "place_name": "South Tyneside",
+    "authority_type": "metropolitan_borough",
+    "region": "North East",
+    "gss_code": "E08000023",
+    "dfe_la_code": 393,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary-controlled schools, which must follow the council's dates; academies may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.lordblytonprimaryschool.co.uk/term-dates-2026-27/",
+        "publisher": "Lord Blyton Primary School (community)",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://cdn.realsmart.co.uk/forestview/wp-content/uploads/2026/09/26-27-for-parents.pdf",
+        "publisher": "Forest View Primary (community)",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.laygatecommunityschool.co.uk/2024-2025-holiday-dates/",
+        "publisher": "Laygate Community School (community)",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.bedeburnprimary.co.uk/term-dates-2026-2027/",
+        "publisher": "Bede Burn Primary School (community)",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "The council sets term dates for its community and voluntary-controlled schools (as it must) but does not publish them; dates are corroborated from those schools. Council page: https://www.southtyneside.gov.uk/article/19770/School-holiday-dates (refers parents to schools)."
+  },
+  {
+    "id": "ENGLAND_STOCKPORT",
+    "country": "england",
+    "name": "Stockport Council",
+    "place_name": "Stockport",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000007",
+    "dfe_la_code": 356,
+    "dates_set_by": "authority",
+    "scope": "Stockport schools; term dates may differ for voluntary aided schools and schools with Trust or Academy status, which can set their own calendar.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.stockport.gov.uk/school-term-dates/",
+        "publisher": "Stockport Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Landing page shows the current year (same content as /school-term-dates/2026-to-2027-term-dates); next year on a subpage."
+      },
+      {
+        "url": "https://www.stockport.gov.uk/school-term-dates/2027-to-2028-term-dates",
+        "publisher": "Stockport Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Subpage per year; slug pattern YYYY-to-YYYY-term-dates."
+      }
+    ],
+    "notes": "Primary and secondary schools have different summer half terms and term ends: 2026-27 primary half term 31 May-11 June 2027 and primary term ends 28 July 2027; secondary half term 31 May-4 June and ends 21 July 2027 (same split in 2027-28; Tameside does the same). No PDF found."
+  },
+  {
+    "id": "ENGLAND_STOCKTON_ON_TEES",
+    "country": "england",
+    "name": "Stockton-on-Tees Borough Council",
+    "place_name": "Stockton-on-Tees",
+    "authority_type": "unitary",
+    "region": "North East",
+    "gss_code": "E06000004",
+    "dfe_la_code": 808,
+    "dates_set_by": "authority",
+    "scope": "The Local Authority is the term-date employer for \"maintained, voluntary controlled and maintained special schools\"; foundation, voluntary aided schools, academies and free schools set their own (Cabinet report wording).",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.stockton.gov.uk/school-holidays",
+        "publisher": "Stockton-on-Tees Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. Accordion table per term (start date / end date per half term and holiday); content is in the page DOM. Links PDFs per year on the same blocked domain (media/8387/.. 2026-27 and media/9379/.. 2027-28), not separately verified."
+      },
+      {
+        "url": "https://moderngov.stockton.gov.uk/documents/s19237/Appendix%201%20-%202026-27%20School%20Term%20Dates%20Draft%20Stockton.xlsx.pdf",
+        "publisher": "Stockton-on-Tees Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Appendix 1 to the Cabinet report of 18 Sept 2025 (https://moderngov.stockton.gov.uk/documents/s19236/School%20Term%20and%20Holiday%20Dates%2020262027.pdf); colour-coded grid \"Stockton on Tees Local Authority School Holiday and Term Dates 2026 - 2027\"; dates only by cell colour."
+      },
+      {
+        "url": "https://moderngov.stockton.gov.uk/documents/s22819/Copy%20of%20Appendix%201%202027-28%20School%20Term%20Dates%20Stockton%20Model.xlsx.pdf",
+        "publisher": "Stockton-on-Tees Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Appendix 1 to the Cabinet report of 16 July 2026, still watermarked DRAFT but agreed by Cabinet the same day (decision https://moderngov.stockton.gov.uk/ieDecisionDetails.aspx?AIId=6731: \"RESOLVED that the school term and holiday dates 2027/2028 shown at Appendix 1 of the report, be agreed\")."
+      }
+    ],
+    "notes": "The council's main site www.stockton.gov.uk is behind a Cloudflare bot wall (it refuses automated requests), so the council's own page was read in a browser; the committee papers on moderngov.stockton.gov.uk are plain-fetchable but per-decision documents. Tees Valley shared calendar evidence: the 2027/28 report says neighbouring authorities \"have endorsed the proposed matrix for 2027/2028. This includes Hartlepool, Redcar and Cleveland and Middlesbrough\" with Darlington two days different; the 2026/27 consultation appendix (https://moderngov.stockton.gov.uk/documents/s19238/Appendix%202%20Consultation%20Responses%202026-2027.doc.pdf) states \"Darlington, Middlesbrough, Redcar and Cleveland local authorities have published a calendar for 2026/27 which is the same as the proposed calendar for Stockton.\" 195 days incl. up to five PD days set by schools."
+  },
+  {
+    "id": "ENGLAND_ST_HELENS",
+    "country": "england",
+    "name": "St Helens Borough Council",
+    "place_name": "St Helens",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000013",
+    "dfe_la_code": 342,
+    "dates_set_by": "authority",
+    "scope": "Standard term and holiday pattern for St Helens schools, followed with the Greater Merseyside authorities; individual schools' dates may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.sthelens.gov.uk/article/4601/School-term-dates",
+        "publisher": "St Helens Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Short URL https://www.sthelens.gov.uk/schoolholidays serves the same page. One table per year: Holiday / Schools close / Schools open. 2027-28 marked 'Please note these are subject to change'."
+      }
+    ],
+    "notes": "Shared calendar evidence: \"We follow a standard school term and holiday pattern with the Greater Merseyside authorities.\" The page also links a per-school PDF compiled by School Admissions (https://www.sthelens.gov.uk/media/13540/School-Holiday-Dates-AY-2026-2027/pdf/AA_School_Holiday_Dates_2026-2027_-_Individual.pdf): every school's own reopen/close dates and occasional (INSET) days for 2026-27; fetched OK, not listed as a source because it publishes individual school dates rather than the standard pattern. Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep)."
+  },
+  {
+    "id": "ENGLAND_SUNDERLAND",
+    "country": "england",
+    "name": "Sunderland City Council",
+    "place_name": "Sunderland",
+    "authority_type": "metropolitan_borough",
+    "region": "North East",
+    "gss_code": "E08000024",
+    "dfe_la_code": 394,
+    "dates_set_by": "authority",
+    "scope": "Not stated on the source (the article is only a calendar PDF); academies and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.sunderland.gov.uk/article/34230/School-holiday-and-term-dates-2026-2027",
+        "publisher": "Sunderland City Council",
+        "origin": "authority",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. The article URL redirects straight to the PDF https://www.sunderland.gov.uk/media/35209/School-holiday-and-term-dates-2026-2027/pdf/2026-27SchoolTermDates.pdf: a one-page colour-coded calendar 'TERM DATES 2026/2027' with days per term and the September 2027 return date. Per-year article; no 2027-28 article found."
+      }
+    ],
+    "notes": "Whole sunderland.gov.uk domain (including /media/ PDFs) refuses automated requests; it needs a browser. No 2027-28 dates found on 2026-12-05. Tyne and Wear alignment not evidenced from an official page."
+  },
+  {
+    "id": "ENGLAND_TAMESIDE",
+    "country": "england",
+    "name": "Tameside Metropolitan Borough Council",
+    "place_name": "Tameside",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000008",
+    "dfe_la_code": 357,
+    "dates_set_by": "authority",
+    "scope": "Tameside MBC community schools; academies, free schools and voluntary aided schools are able to set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.tameside.gov.uk/education/governors/pupil-days-holidays-and-term-times-for-primary-s",
+        "publisher": "Tameside Metropolitan Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Short URL https://www.tameside.gov.uk/schools/holidays 302-redirects here. 2026-27 is a table (Term Begins / Term Ends / Holiday Dates) with ordinal suffixes in <sup> (e.g. 'Tuesday 1<sup>st</sup> September 2026'), so strip tags carefully; 2027-28 is plain label lines."
+      },
+      {
+        "url": "https://www.tameside.gov.uk/documents/d/guest/term-dates-tmbc-maintained-schools-2026-27-download-pdf",
+        "publisher": "Tameside Metropolitan Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One-page list 'Dates for 2026/27 holiday pattern - Tameside MBC Community Schools'; simple zlib text extraction returns nothing (verified by rendering), use a full PDF parser."
+      },
+      {
+        "url": "https://www.tameside.gov.uk/documents/d/guest/term-dates-tmbc-community-schools-2027-28-docx",
+        "publisher": "Tameside Metropolitan Borough Council",
+        "origin": "other_official",
+        "format": "docx",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Word doc, same content as the page's 2027-28 section."
+      }
+    ],
+    "notes": "Primary and secondary differ in summer: 2026-27 primary half term 31 May-11 June 2027, ends Wed 28 July; secondary 31 May-4 June, ends Wed 21 July (same split in 2027-28). Mossley primary schools must take Whit Friday as a pupil closure day if in term time. Local elections 6 May 2027 and 4 May 2028: schools advise individually."
+  },
+  {
+    "id": "ENGLAND_TRAFFORD",
+    "country": "england",
+    "name": "Trafford Council",
+    "place_name": "Trafford",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000009",
+    "dfe_la_code": 358,
+    "dates_set_by": "authority",
+    "scope": "Trafford schools; 'Term dates are provided as a general guide. Since some schools set their own or make minor local adjustments, always check your school's website.'",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.trafford.gov.uk/schools-and-learning/term-dates-and-holidays",
+        "publisher": "Trafford Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per year (h2 id '2026-27' etc.) with columns Opening dates / Closing dates / Number of school days, one row per half term; holidays are the gaps between rows."
+      },
+      {
+        "url": "https://www.trafford.gov.uk/trafford-virtual-school/training-and-resources/virtual-school-key-dates/trafford-term-dates",
+        "publisher": "Trafford Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Trafford Virtual School key-dates page; half-term ranges per term plus exam dates."
+      }
+    ],
+    "notes": "Found via the site's sitemap.xml (old.aspx URLs 404). 190 teaching days and five INSET days. Kept as 'set' although the page calls the dates 'a general guide' (wording is a check-with-your-school caveat, not a statement that they are only recommended); review if needed."
+  },
+  {
+    "id": "ENGLAND_WAKEFIELD",
+    "country": "england",
+    "name": "Wakefield Council",
+    "place_name": "Wakefield",
+    "authority_type": "metropolitan_borough",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E08000036",
+    "dfe_la_code": 384,
+    "dates_set_by": "authority",
+    "scope": "Most schools in the Wakefield District; dates are set and agreed by the Council, but voluntary aided schools and academies can set their own term and holiday dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.wakefield.gov.uk/schools-and-education/schools/school-term-and-holiday-dates",
+        "publisher": "Wakefield Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Stable landing page; dates are in the linked per-year calendar pages, none on this page itself.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.wakefield.gov.uk/schools-and-education/schools/202627-school-calendar",
+        "publisher": "Wakefield Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "'Holiday starts' / 'Back to school' pairs; links the approved PDF.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.wakefield.gov.uk/schools-and-education/schools/202728-school-calendar",
+        "publisher": "Wakefield Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Same layout as the 2026/27 page.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.wakefield.gov.uk/media/pnikraoe/approved-school-calendar-2026-27.pdf",
+        "publisher": "Wakefield Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "'Approved school calendar 2026/27' colour-coded month grid; holidays shown by shading.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Landing page shows no dates: it links one page per year (/schools-and-education/schools/202627-school-calendar, /202728-school-calendar), URL pattern predictable as /<YYYY><YY>-school-calendar. Each year page lists 'Holiday starts - <date>' / 'Back to school - <date>' per holiday plus bank holidays. A 'Draft 2028/29 school calendar' page (/draft-202829-school-calendar) has provisional dates, explicitly 'not been approved by Wakefield Council', so not listed. Five INSET days per school; on district election day schools used as polling stations close for INSET unless the Returning Officer permits opening. The 2027/28 page says a PDF is on the Wakefield Education Services website (educationservices.wakefield.gov.uk/SPP), not checked. Old URL /schools-and-education/school-term-dates is 404. Regional context: City of York Council's 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles) records a 2012 agreement between this and the other Yorkshire authorities (Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York) to establish common term dates as far as possible; North Yorkshire's June 2026 report confirms a Yorkshire-wide group with agreed guiding principles. This is alignment by principle, not a single shared calendar: dates still differ between councils. Observed (no official joint-calendar statement found): 2026-27 holiday weeks are identical across Barnsley, Doncaster, Rotherham, Sheffield, Kirklees and Wakefield (start Tue 1 Sep 2026, Easter 26 Mar-9 Apr 2027, end 21 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_WARRINGTON",
+    "country": "england",
+    "name": "Warrington Borough Council",
+    "place_name": "Warrington",
+    "authority_type": "unitary",
+    "region": "North West",
+    "gss_code": "E06000007",
+    "dfe_la_code": 877,
+    "dates_set_by": "authority_recommended",
+    "scope": "Recommended for all schools; all community schools and most others follow them, but some voluntary-aided and academy schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.warrington.gov.uk/schoolholidays",
+        "publisher": "Warrington Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per half term: Opens / Closes / Days lines; holidays are implied (gaps between half terms). Totals 195 days including INSET. Stray copy-paste error: 2026-27 says 'May Day is on Monday 1 May 2028'."
+      }
+    ],
+    "notes": "Status recommended: \"We publish recommended term dates for all schools annually.\" 2026-27 opens Wed 2 Sep 2026 (others in the region use 1 Sep); 2027-28 opens Thu 2 Sep with \"Wednesday 1 September 2027 is an Inset Day\". Only one official publication found (web search budget ran out). Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep)."
+  },
+  {
+    "id": "ENGLAND_WESTMORLAND_AND_FURNESS",
+    "country": "england",
+    "name": "Westmorland and Furness Council",
+    "place_name": "Westmorland and Furness",
+    "authority_type": "unitary",
+    "region": "North West",
+    "gss_code": "E06000064",
+    "dfe_la_code": 943,
+    "dates_set_by": "authority",
+    "scope": "Westmorland and Furness schools; holiday dates can vary slightly, so parents should check with their school.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.westmorlandandfurness.gov.uk/schools-and-education/school-term-and-holiday-dates",
+        "publisher": "Westmorland and Furness Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One table per year (Term / Start of term / Half term / End of term); also shows 2025-26. No documents linked."
+      }
+    ],
+    "notes": "Shared calendar with Cumberland: Cumberland Council's PDFs say \"dates agreed jointly by Cumberland and Westmorland & Furness Councils\" (e.g. https://www.cumberland.gov.uk/sites/default/files/2025-04/2026-27_cumberland_school_term_holiday_dates_.pdf) and the dates match. Council-format PDFs (\"Children's Services Directorate Proposed School Term Dates\") circulate only on school websites, so no second official publication was found. INSET days are outside the 190 days (2026-27 suggests 1 Sep 2026 and 4 Jan 2027). Successor to Cumbria County Council for the former Barrow, Eden and South Lakeland areas. Created 1 April 2023 on the abolition of Cumbria County Council (DfE LA 909); covers the former Barrow-in-Furness, Eden and South Lakeland districts."
+  },
+  {
+    "id": "ENGLAND_WIGAN",
+    "country": "england",
+    "name": "Wigan Council",
+    "place_name": "Wigan",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000010",
+    "dfe_la_code": 359,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; Academy, Foundation and Voluntary Aided Wigan schools are asked to follow but are not obliged to.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.wigan.gov.uk/Resident/Education/Schools/School-term-dates.aspx",
+        "publisher": "Wigan Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Stable landing page; dates are in linked PDFs (one per year, 2024-25 to 2027-28); page itself only lists the working-pattern principles."
+      },
+      {
+        "url": "https://www.wigan.gov.uk/Docs/PDF/Resident/Education/Schools/School-Working-Pattern-2026-27.pdf",
+        "publisher": "Wigan Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded calendar grid printed rotated 90 degrees, with a term summary block (e.g. '1 September - 18 December'); PDF metadata title 'DRAFT 2026-27 School Working Pattern.xlsx'. Simple text extraction yields only digits; verified by rendering."
+      },
+      {
+        "url": "https://www.wigan.gov.uk/Docs/PDF/Resident/Education/Schools/School-Working-Pattern-2027-28.pdf",
+        "publisher": "Wigan Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Same layout as 2026-27."
+      }
+    ],
+    "notes": "PDF filenames are inconsistent across years (School-working-pattern-2023-24.pdf, 2025-26-School-Working-Pattern.pdf, School-Working-Pattern-2026-27.pdf); scrape links from the landing page. Two fixed INSET days (start of autumn and spring terms), one in summer term set by school consortia, two more set by schools. Wigan differs from most GM neighbours: 2026-27 spring term 5 January-24 March 2027; 2027-28 autumn starts 3 September 2027."
+  },
+  {
+    "id": "ENGLAND_WIRRAL",
+    "country": "england",
+    "name": "Wirral Council",
+    "place_name": "Wirral",
+    "authority_type": "metropolitan_borough",
+    "region": "North West",
+    "gss_code": "E08000015",
+    "dfe_la_code": 344,
+    "dates_set_by": "authority",
+    "scope": "Wirral schools; each governing body also sets five INSET days.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.wirral.gov.uk/schools-and-learning/school-holidays-and-term-dates",
+        "publisher": "Wirral Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "The server always sends compressed responses. Per term: Open / half-term / holiday rows with 'D Month to D Month YYYY' ranges; summer 2028 holiday 'to be confirmed'."
+      }
+    ],
+    "notes": "Only one official publication found (no PDF/feed linked; web search budget ran out before a wider search). Five INSET days set by governing bodies on top of these dates. Cheshire West and Chester's page says the councils of the former Learn Together Partnership (Cheshire West and Chester, Cheshire East, Wirral, Liverpool, Sefton, Knowsley, St Helens, Warrington, Halton) \"originally worked together to have the same standardised school year\" (https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates); the LTP is now disbanded. 2027-28 split observed 2026-12-05: Knowsley, Liverpool, Sefton and St Helens have Feb half term 21-25 Feb 2028 and Easter 10-21 Apr 2028; Cheshire East, Cheshire West, Wirral and Lancashire have 14-18 Feb and 3-17 Apr 2028; Warrington is a hybrid (21-25 Feb, Easter 3-17 Apr). 2026-27 is the same pattern across all of them except term start (1 or 2 Sep)."
+  },
+  {
+    "id": "ENGLAND_YORK",
+    "country": "england",
+    "name": "City of York Council",
+    "place_name": "York",
+    "authority_type": "unitary",
+    "region": "Yorkshire and The Humber",
+    "gss_code": "E06000014",
+    "dfe_la_code": 816,
+    "dates_set_by": "authority_recommended",
+    "scope": "Recommended school term dates for schools in the York area; schools and academies may choose to adopt different term dates and set their own training days.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.york.gov.uk/attendance-truancy/school-term-dates",
+        "publisher": "City of York Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Stable landing page; dates are in linked per-year pages, none on this page itself.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.york.gov.uk/attendance-truancy/school-term-dates/2",
+        "publisher": "City of York Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "fetch": "ok",
+        "notes": "Calendar grid plus text list per term; page number shifts as years roll.",
+        "checked": "2026-12-05"
+      },
+      {
+        "url": "https://www.york.gov.uk/attendance-truancy/school-term-dates/3",
+        "publisher": "City of York Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "fetch": "ok",
+        "notes": "Same layout.",
+        "checked": "2026-12-05"
+      }
+    ],
+    "notes": "Landing page (also reached via https://www.york.gov.uk/SchoolTermDates) has no dates; one page per year at /attendance-truancy/school-term-dates/2 (2026-27) and /3 (2027-28), page numbers will shift. Each year page has a month-grid calendar (term/holiday/bank holiday shown by CSS class) followed by a plain list 'First half of term: Monday 7 September to Friday 23 October', 'Half-term holiday:..' per term (no year on the lines; year in the 'Autumn term 2026' heading). Wording: 'these are the recommended school term dates.. for schools in our area' (hence 'recommended'). Shared-calendar evidence: landing page says York uses 'regionally agreed principles.. in Yorkshire and the North East' and prioritises 'minimising differences with our immediate neighbours (North Yorkshire Council and East Riding of Yorkshire Council)'; the linked 'Setting the School Calendar - Guiding Principles' (https://www.york.gov.uk/downloads/file/3020/setting-term-dates-regional-principles, approved 20 Feb 2018) derives from a 2012 agreement between Barnsley, Bradford, Calderdale, Doncaster, East Yorkshire, Hull, Kirklees, Leeds, North Yorkshire, Rotherham, Sheffield, Wakefield, York and 12 North East authorities. York 2026-27 and 2027-28 dates match North Yorkshire's and East Riding's term pattern."
+  }
+]

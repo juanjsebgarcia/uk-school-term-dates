@@ -1,0 +1,280 @@
+{
+  "authority": "SCOTLAND_FIFE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Page as revised with seven in-service days (6 May 2027 and 15 Feb 2027 included). The published Spring term (6 Jan-25 Mar 2027) is split here around the February break: in-service Wed 10 Feb, Additional holiday Thu 11-Fri 12 Feb, in-service Mon 15 Feb. In-service days 17-18 Aug 2026 fall before the first term.",
+      "terms": [
+        {
+          "name": "Autumn",
+          "start": "2026-08-19",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Winter",
+          "start": "2026-10-26",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Spring (part 1)",
+          "start": "2027-01-06",
+          "end": "2027-02-09"
+        },
+        {
+          "name": "Spring (part 2)",
+          "start": "2027-02-16",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer",
+          "start": "2027-04-12",
+          "end": "2027-07-02"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn",
+          "start": "2026-10-12",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas",
+          "start": "2026-12-23",
+          "end": "2027-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Additional",
+          "start": "2027-02-11",
+          "end": "2027-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer",
+          "start": "2027-07-05",
+          "end": "2027-08-13",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-11-13",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Additional holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-06-07",
+          "name": "Additional holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-06-08",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.fife.gov.uk/closures/school-holidays,-term,-and-closure-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Five in-service days published for this year. The published Spring term (6 Jan-31 Mar 2028) is split here around the February break: in-service Wed 9 Feb, Additional holiday Thu 10-Fri 11 Feb. In-service days 16-17 Aug 2027 fall before the first term.",
+      "terms": [
+        {
+          "name": "Autumn",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Winter",
+          "start": "2027-10-25",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Spring (part 1)",
+          "start": "2028-01-06",
+          "end": "2028-02-08"
+        },
+        {
+          "name": "Spring (part 2)",
+          "start": "2028-02-14",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer",
+          "start": "2028-04-17",
+          "end": "2028-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas",
+          "start": "2027-12-23",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Additional",
+          "start": "2028-02-10",
+          "end": "2028-02-11",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring",
+          "start": "2028-04-03",
+          "end": "2028-04-14",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer",
+          "start": "2028-06-30",
+          "end": "2028-08-11",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-12",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Additional holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-06-05",
+          "name": "Additional holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-06-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.fife.gov.uk/closures/school-holidays,-term,-and-closure-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Five in-service days published for this year. The published Spring term (8 Jan-29 Mar 2029) is split here around the February break: in-service Wed 14 Feb, Additional holiday Thu 15-Fri 16 Feb. In-service days 14-15 Aug 2028 fall before the first term.",
+      "terms": [
+        {
+          "name": "Autumn",
+          "start": "2028-08-16",
+          "end": "2028-10-06"
+        },
+        {
+          "name": "Winter",
+          "start": "2028-10-23",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring (part 1)",
+          "start": "2029-01-08",
+          "end": "2029-02-13"
+        },
+        {
+          "name": "Spring (part 2)",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer",
+          "start": "2029-04-16",
+          "end": "2029-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn",
+          "start": "2028-10-09",
+          "end": "2028-10-20",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas",
+          "start": "2028-12-25",
+          "end": "2029-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Additional",
+          "start": "2029-02-15",
+          "end": "2029-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring",
+          "start": "2029-03-30",
+          "end": "2029-04-13",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer",
+          "start": "2029-07-02",
+          "end": "2029-08-17",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2028-11-10",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2029-05-07",
+          "name": "Additional holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2029-06-04",
+          "name": "Additional holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2029-06-05",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.fife.gov.uk/closures/school-holidays,-term,-and-closure-dates",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

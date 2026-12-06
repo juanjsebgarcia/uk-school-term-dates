@@ -1,0 +1,159 @@
+{
+  "authority": "ENGLAND_NORTHUMBERLAND",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The page gives the date school closes (last day) and re-opens for each break; holiday ranges here are the weekdays between them. Summer 2027: closes Wednesday 21 July, re-opens Monday 6 September 2027.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October half term 2026",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas/New year 2026/2027",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term 2027",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter 2027",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term 2027",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer 2027",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-09-03"
+        }
+      ],
+      "source": {
+        "url": "https://www.northumberland.gov.uk/education-skills/schools/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "0e18b881edabd7daad46640c11ca120ba7465eebc02cd47350ba8d319ead650c"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Only in a colour-coded calendar PDF (the page shows 2026-27 only); dates read from the school-holiday cells, names here are descriptive. Start Monday 6 September 2027 agrees with the page's 2026-27 table. The PDF says schools are \"likely to re-open on Monday 4th September 2028\". The July 2028 grid prints 10 and 11 July as \"5 6\" (term days; no effect on dates). Calendar shows 192 days.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "February half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "May half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.northumberland.gov.uk/NorthumberlandCountyCouncil/media/Document-store/School%20admissions/School%20Holiday%20and%20Term%20Dates%202027-28.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "2bf02ee8b700841542609a0bb9422f626c8fbb2ea84cfc2acc5ae5aeb9cbdd47"
+      }
+    }
+  ]
+}

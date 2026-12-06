@@ -1,0 +1,153 @@
+{
+  "authority": "ENGLAND_STOCKTON_ON_TEES",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Primary page www.stockton.gov.uk/school-holidays refuses automated requests; dates read from the colour-coded calendar appended to the Cabinet report (school holiday cells), which carries no holiday names: names here are descriptive. Matches Hartlepool's and Middlesbrough's dates for the same year (Tees Valley common calendar). Appendix 1 to the Cabinet report of 18 Sept 2025 (filename says Draft; grid title does not).",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "February half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "May half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://moderngov.stockton.gov.uk/documents/s19237/Appendix%201%20-%202026-27%20School%20Term%20Dates%20Draft%20Stockton.xlsx.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "6e2ec002f4709594bffbf65e4f350399abbd3f9cb3dd1e825896b343f36b1b84"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Primary page www.stockton.gov.uk/school-holidays refuses automated requests; dates read from the colour-coded calendar appended to the Cabinet report (school holiday cells), which carries no holiday names: names here are descriptive. Matches Hartlepool's and Middlesbrough's dates for the same year (Tees Valley common calendar). The grid is watermarked DRAFT, but Cabinet resolved on 16 July 2026 that the dates at Appendix 1 \"be agreed\" (moderngov.stockton.gov.uk/ieDecisionDetails.aspx?AIId=6731), so recorded as published.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "February half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "May half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://moderngov.stockton.gov.uk/documents/s22819/Copy%20of%20Appendix%201%202027-28%20School%20Term%20Dates%20Stockton%20Model.xlsx.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "cd91ab2495e3d1071b7bc845df2d98328709d23e17b3163f490a29f90be9cf7d"
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "authority": "ENGLAND_BROMLEY",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The page names a Christmas Break and an Easter Break without dates. Two-week October half term.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-08-26",
+          "end": "2026-10-16"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half-term",
+          "kind": "half_term",
+          "start": "2026-10-19",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.bromley.gov.uk/schools-colleges/school-term-dates/3",
+        "retrieved": "2026-12-05",
+        "sha256": "fedf95a521e76f8f45a025f95a6f8bb31717e9524a313b2f359c8433d3b26d7d"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The page names a Christmas break and an Easter break without dates. Two-week October half term.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-08-26",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half-term",
+          "kind": "half_term",
+          "start": "2027-10-18",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.bromley.gov.uk/schools-colleges/school-term-dates/4",
+        "retrieved": "2026-12-05",
+        "sha256": "5d461d5b171de848a9c166db63f7814a079b7980ad5434d02b8eba9bb6256451"
+      }
+    }
+  ]
+}

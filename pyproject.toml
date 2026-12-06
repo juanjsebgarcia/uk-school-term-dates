@@ -1,0 +1,68 @@
+[project]
+name = "uk-school-term-dates"
+version = "2026.12.0"  # CalVer YYYY.M.PATCH: see README "Versioning"
+description = "State-school term dates for every UK education authority, plus UK bank holidays, from official sources."
+readme = "README.md"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-DATA", "NOTICE"]
+requires-python = ">=3.11"
+dependencies = []  # none, on every platform
+authors = [{ name = "Juan Garcia Alvite" }]
+keywords = [
+    "uk", "school", "term dates", "school holidays", "half term", "bank holidays",
+    "england", "scotland", "wales", "northern ireland", "calendar",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Education",
+    "Topic :: Office/Business :: Scheduling",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/juanjsebgarcia/uk-school-term-dates"
+Source = "https://github.com/juanjsebgarcia/uk-school-term-dates"
+Issues = "https://github.com/juanjsebgarcia/uk-school-term-dates/issues"
+Changelog = "https://github.com/juanjsebgarcia/uk-school-term-dates/blob/main/CHANGELOG.md"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6",
+    "jsonschema>=4.26.0",
+    "pytest>=8",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uk_school_term_dates"]  # includes data/*.json and py.typed
+
+[tool.hatch.build.targets.sdist]
+exclude = [".hypothesis", ".cache", ".venv", ".github", "build", "dist"]  # public/ and schema/ ship: the tests use them
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["src/uk_school_term_dates/authorities.py", "src/uk_school_term_dates/phases.py"]  # generated
+
+[tool.ruff.format]
+exclude = ["*.md"]  # keep aligned comments in README examples
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

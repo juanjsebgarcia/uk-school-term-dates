@@ -1,0 +1,339 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/juanjsebgarcia/uk-school-term-dates/schema/term-dates.schema.json",
+  "title": "Term dates for one UK education authority",
+  "type": "object",
+  "required": [
+    "authority",
+    "years"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "authority": {
+      "type": "string",
+      "pattern": "^(ENGLAND|SCOTLAND|WALES|NORTHERN_IRELAND)(_[A-Z0-9]+)+$"
+    },
+    "years": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/year"
+      }
+    }
+  },
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "span": {
+      "type": "object",
+      "required": [
+        "name",
+        "start",
+        "end"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "start": {
+          "$ref": "#/$defs/date"
+        },
+        "end": {
+          "$ref": "#/$defs/date"
+        }
+      }
+    },
+    "year": {
+      "type": "object",
+      "required": [
+        "academic_year",
+        "status",
+        "terms",
+        "breaks",
+        "source"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "academic_year": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}$"
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "provisional",
+            "corroborated"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "terms": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/span",
+            "unevaluatedProperties": false
+          }
+        },
+        "breaks": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/span"
+              }
+            ],
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "half_term",
+                  "christmas",
+                  "easter",
+                  "summer",
+                  "other"
+                ]
+              }
+            },
+            "unevaluatedProperties": false
+          },
+          "description": "Each break between terms as the source publishes it. The build names each gap between terms after the published break it overlaps."
+        },
+        "closures": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "date",
+              "name",
+              "kind"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "$ref": "#/$defs/date"
+              },
+              "name": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "bank_holiday",
+                  "in_service",
+                  "local_holiday",
+                  "other"
+                ]
+              }
+            }
+          },
+          "description": "Days the authority shuts its schools in term. Scotland: list every closure the council publishes, bank holidays included (kind bank_holiday). England, Wales and Northern Ireland: bank holidays in term are added by the build (data/policy.json), so list only other closures."
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "url",
+            "retrieved"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "retrieved": {
+              "$ref": "#/$defs/date"
+            },
+            "sha256": {
+              "type": "string"
+            }
+          }
+        },
+        "base_phase": {
+          "enum": [
+            "primary",
+            "secondary"
+          ]
+        },
+        "phases": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "terms": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/span",
+                  "unevaluatedProperties": false
+                }
+              },
+              "breaks": {
+                "type": "array",
+                "items": {
+                  "allOf": [
+                    {
+                      "$ref": "#/$defs/span"
+                    }
+                  ],
+                  "required": [
+                    "kind"
+                  ],
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "half_term",
+                        "christmas",
+                        "easter",
+                        "summer",
+                        "other"
+                      ]
+                    }
+                  },
+                  "unevaluatedProperties": false
+                }
+              },
+              "closures": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "date",
+                    "name",
+                    "kind"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "date": {
+                      "$ref": "#/$defs/date"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "kind": {
+                      "enum": [
+                        "bank_holiday",
+                        "in_service",
+                        "local_holiday",
+                        "other"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "corroboration": {
+          "$ref": "#/$defs/corroboration"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "corroborated"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "corroboration"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "corroboration"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "corroboration": {
+      "type": "object",
+      "required": [
+        "basis",
+        "agreed",
+        "schools"
+      ],
+      "additionalProperties": false,
+      "description": "How a corroborated year was established: at least three schools bound by the authority's dates publishing the same dates.",
+      "properties": {
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "agreed": {
+          "type": "string",
+          "minLength": 1
+        },
+        "schools": {
+          "type": "array",
+          "minItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "type",
+              "url",
+              "retrieved"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "retrieved": {
+                "$ref": "#/$defs/date"
+              },
+              "urn": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "seed_code": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

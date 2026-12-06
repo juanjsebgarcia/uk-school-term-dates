@@ -1,0 +1,122 @@
+{
+  "authority": "ENGLAND_ISLES_OF_SCILLY",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-16"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "start": "2026-10-19",
+          "end": "2026-10-30",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-01",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half term",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer half term",
+          "start": "2027-05-31",
+          "end": "2027-06-04",
+          "kind": "half_term"
+        },
+        {
+          "name": "Summer holiday",
+          "start": "2027-07-26",
+          "end": "2027-08-31",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-09-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-10-19",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-10-20",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-10-21",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-04-30",
+          "name": "Gig Weekend Community Day",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://fiveislands.scilly.sch.uk/wp-content/uploads/2026/04/Term-dates-2026_27.pdf",
+        "retrieved": "2026-12-06",
+        "sha256": "0610e22828de044406c1c790b859b8163439f8a73465a86fa9f49605e20960a6"
+      },
+      "notes": "The area's only state school; its calendar is the area's calendar. One calendar covers all the academy's island bases. Its INSET days (19 to 21 October fall in the two-week autumn break) are closures for every state pupil on the islands."
+    }
+  ]
+}

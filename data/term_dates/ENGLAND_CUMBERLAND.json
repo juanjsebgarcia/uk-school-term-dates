@@ -1,0 +1,191 @@
+{
+  "authority": "ENGLAND_CUMBERLAND",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-16"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.cumberland.gov.uk/schools-and-education/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "4e0c0216298d72d13c3be68a6aef26110737b9140634b288a62238a078500cde"
+      },
+      "notes": "Dates agreed jointly with Westmorland and Furness. 190 pupil days; INSET days fall outside these dates (school-chosen; the council only suggests some). Page lists half terms only; Christmas, Easter and summer breaks are the gaps between terms. Cross-checked against the 2026-27 calendar PDF: agrees."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.cumberland.gov.uk/schools-and-education/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "4e0c0216298d72d13c3be68a6aef26110737b9140634b288a62238a078500cde"
+      },
+      "notes": "Dates agreed jointly with Westmorland and Furness. 190 pupil days; INSET days fall outside these dates (school-chosen; the council only suggests some). Page lists half terms only; Christmas, Easter and summer breaks are the gaps between terms. Cross-checked against the 2027-28 calendar PDF: agrees."
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-06",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-11-06",
+          "end": "2028-12-20"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-04",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-26",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-17",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2028-10-30",
+          "end": "2028-11-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2029-02-19",
+          "end": "2029-02-23"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.cumberland.gov.uk/schools-and-education/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "4e0c0216298d72d13c3be68a6aef26110737b9140634b288a62238a078500cde"
+      },
+      "notes": "Dates agreed jointly with Westmorland and Furness. 190 pupil days; INSET days fall outside these dates (school-chosen; the council only suggests some). Page lists half terms only; Christmas, Easter and summer breaks are the gaps between terms. 2028-29 PDF not in the fetched sources; not cross-checked."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_WARRINGTON",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1st Half Term",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2nd Half Term",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1st Half Term",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2nd Half Term",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1st Half Term",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2nd Half Term",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.warrington.gov.uk/schoolholidays",
+        "retrieved": "2026-12-05",
+        "sha256": "bf9647e94ca25e1e5c3e98dd272b276b53863424aa1a502b503ba608049f4908"
+      },
+      "notes": "Recommended term dates; community schools and most others follow them. Source gives opening/closing dates per half term with day counts (195 including INSET); holidays are the gaps between terms and are not named. Only one official source. The 2026-27 block says \"May Day is on Monday 1 May 2028\", a copy of the 2027-28 line (the 2027 May Day is Monday 3 May); term dates unaffected."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1st Half Term",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2nd Half Term",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1st Half Term",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2nd Half Term",
+          "start": "2028-02-28",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1st Half Term",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2nd Half Term",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.warrington.gov.uk/schoolholidays",
+        "retrieved": "2026-12-05",
+        "sha256": "bf9647e94ca25e1e5c3e98dd272b276b53863424aa1a502b503ba608049f4908"
+      },
+      "notes": "Recommended term dates; community schools and most others follow them. Source gives opening/closing dates per half term with day counts (195 including INSET); holidays are the gaps between terms and are not named. Only one official source. The page names Wednesday 1 September 2027 as an INSET day (the day before term opens; not listed as a closure because it is outside term)."
+    }
+  ]
+}

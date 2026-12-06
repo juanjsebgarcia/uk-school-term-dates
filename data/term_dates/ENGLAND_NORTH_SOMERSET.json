@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_NORTH_SOMERSET",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Six terms published as dates only (195 days including five in-service days); holidays are the gaps between terms.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://n-somerset.gov.uk/my-services/schools-and-learning/local-schools/school-term-dates/2026-27-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "2522377c063a891446e3813d7d1352ce13e6a87d4435d32a03262a3d241d5aaf"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Six terms published as dates only (195 days including five in-service days); holidays are the gaps between terms. Term 2 end is printed '1 Friday 17 December 2027' (stray '1'); read as Friday 17 December.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://n-somerset.gov.uk/my-services/schools-and-learning/local-schools/school-term-dates/2027-28-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "577bf3b5db94384dee63f093142f75b72f55d3f0e43ef8ccfb068e14de5137c6"
+      }
+    }
+  ]
+}

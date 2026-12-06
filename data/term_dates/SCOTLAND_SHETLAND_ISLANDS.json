@@ -1,0 +1,155 @@
+{
+  "authority": "SCOTLAND_SHETLAND_ISLANDS",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The council publishes term dates, occasional holidays and in-service days only; holidays between terms are named descriptively and span the weekdays between terms. Each school cluster also sets one floating day with its Parent Councils, not included. The council's Term 3 (5 Jan - 24 Mar 2027) is split here at the February occasional holidays; in-service day 16 Feb 2027 follows them. The October holiday span includes in-service days 26-27 Oct 2026; in-service days 17-18 Aug 2026 fall before term. No summer holiday range is published.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-19",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-28",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-05",
+          "end": "2027-02-11"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-17",
+          "end": "2027-03-24"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-07",
+          "end": "2027-07-02"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-27",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Occasional holidays",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-25",
+          "end": "2027-04-06",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-01-27",
+          "name": "Occasional holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-21",
+          "name": "Occasional holiday",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.shetland.gov.uk/schools/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "6891f0eff6e77986411cba416b839795255816d38032c35a1e9b044f91008a6a"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The council publishes term dates, occasional holidays and in-service days only; holidays between terms are named descriptively and span the weekdays between terms. Each school cluster also sets one floating day with its Parent Councils, not included. The council's Term 3 (5 Jan - 31 Mar 2028) is split here at the February occasional holiday (Fri 18 Feb), followed by in-service day Mon 21 Feb 2028. The October holiday span includes in-service days 25-26 Oct 2027; the Easter holiday span includes the occasional holiday on Mon 17 Apr 2028. In-service days 16-17 Aug 2027 fall before term. No summer holiday range is published.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-27",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-05",
+          "end": "2028-02-17"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-22",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-26",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Occasional holiday",
+          "start": "2028-02-18",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2028-01-26",
+          "name": "Occasional holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-19",
+          "name": "Occasional holiday",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.shetland.gov.uk/schools/term-dates/2",
+        "retrieved": "2026-12-05",
+        "sha256": "b0da5c2d5129f988aa03d9c6fa108ab2db16de31b4d601189e7baa7a5bed7543"
+      }
+    }
+  ]
+}

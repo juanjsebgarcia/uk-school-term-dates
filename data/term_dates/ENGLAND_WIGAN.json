@@ -1,0 +1,189 @@
+{
+  "authority": "ENGLAND_WIGAN",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-24"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-04"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-25",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-08-31"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-01-05",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.wigan.gov.uk/Docs/PDF/Resident/Education/Schools/School-Working-Pattern-2026-27.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "34a840a0f60488c8bcbd454444909bb0e842eb44b2a810ac552985aeef35ab56"
+      },
+      "notes": "Read from the School Working Pattern PDF (term summary text plus colour grid; holiday names are ours except half terms). Wigan fixes two INSET days for all its schools (first day of autumn and of spring term), listed as closures; a third is set by school consortia in the summer term and two more by each school (not listed). Terms keep the published start dates, which are those INSET days. Community and voluntary controlled schools; others are asked to follow. PDF metadata title says \"DRAFT\" but the council page links it as the standard term dates."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-03",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-08-31"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-03",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-01-04",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.wigan.gov.uk/Docs/PDF/Resident/Education/Schools/School-Working-Pattern-2027-28.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "f627a789c4f5ec7b1467e2dfe227438e4ee518b71a9fa1f86c6fa044154edd5e"
+      },
+      "notes": "Read from the School Working Pattern PDF (term summary text plus colour grid; holiday names are ours except half terms). Wigan fixes two INSET days for all its schools (first day of autumn and of spring term), listed as closures; a third is set by school consortia in the summer term and two more by each school (not listed). Terms keep the published start dates, which are those INSET days. Community and voluntary controlled schools; others are asked to follow."
+    }
+  ]
+}

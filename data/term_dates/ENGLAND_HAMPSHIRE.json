@@ -1,0 +1,322 @@
+{
+  "authority": "ENGLAND_HAMPSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Taken from Hampshire's 'School Terms And Holidays 2026-2027' PDF, the determined programme for county and controlled schools (fetched in a browser; the site blocks automated fetches). The web page omits the autumn half term; the PDF gives it as Monday 26 to Friday 30 October 2026, and its last-day-before-break markers (23 October, 12 February, 28 May) give the half-term split points. Five professional/INSET days are chosen by each school. Other dates agree with the web page.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half-term holiday",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half-term holiday",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half-term holiday",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://documents.hants.gov.uk/education/school-year-2026-2027.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "65bf986ea33d25cdc0ab610bb10b388b59744fc416b1b0110b507fae01ecc04a"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. For Hampshire community and controlled schools; voluntary aided, foundation and some academies may also use them. Five professional/INSET days are chosen by each school. Terms are published whole; the half-term split points are the weekdays either side of the published half term.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half-term holiday",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half-term holiday",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Summer half-term holiday",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-09-03"
+        }
+      ],
+      "source": {
+        "url": "https://www.hants.gov.uk/educationandlearning/schoolholidays",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. For Hampshire community and controlled schools; voluntary aided, foundation and some academies may also use them. Five professional/INSET days are chosen by each school. Terms are published whole; the half-term split points are the weekdays either side of the published half term. The published Easter holiday starts Tuesday 3 April 2029; Good Friday (30 March) and Easter Monday (2 April) fall between the end of the spring term and it.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-04",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-20"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-04",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-24"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half-term holiday",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2028-12-21",
+          "end": "2029-01-03"
+        },
+        {
+          "name": "Spring half-term holiday",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2029-04-03",
+          "end": "2029-04-13"
+        },
+        {
+          "name": "Summer half-term holiday",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2029-07-25",
+          "end": "2029-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.hants.gov.uk/educationandlearning/schoolholidays",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2029-30",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. For Hampshire community and controlled schools; voluntary aided, foundation and some academies may also use them. Five professional/INSET days are chosen by each school. Terms are published whole; the half-term split points are the weekdays either side of the published half term.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2029-09-03",
+          "end": "2029-10-19"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2029-10-29",
+          "end": "2029-12-21"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2030-01-07",
+          "end": "2030-02-15"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2030-02-25",
+          "end": "2030-04-05"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2030-04-23",
+          "end": "2030-05-24"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2030-06-03",
+          "end": "2030-07-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half-term holiday",
+          "kind": "half_term",
+          "start": "2029-10-22",
+          "end": "2029-10-26"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2029-12-24",
+          "end": "2030-01-04"
+        },
+        {
+          "name": "Spring half-term holiday",
+          "kind": "half_term",
+          "start": "2030-02-18",
+          "end": "2030-02-22"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2030-04-08",
+          "end": "2030-04-22"
+        },
+        {
+          "name": "Summer half-term holiday",
+          "kind": "half_term",
+          "start": "2030-05-27",
+          "end": "2030-05-31"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2030-07-24",
+          "end": "2030-08-30"
+        }
+      ],
+      "source": {
+        "url": "https://www.hants.gov.uk/educationandlearning/schoolholidays",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

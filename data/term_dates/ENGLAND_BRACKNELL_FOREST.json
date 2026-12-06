@@ -1,0 +1,153 @@
+{
+  "authority": "ENGLAND_BRACKNELL_FOREST",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The page also names an INSET day on Tuesday 1 September 2026, before pupils start; other INSET days are set by each school. Summer holiday not published as a named break.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Spring holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "334f8064ac4fc1270fec4950199147e7ba16c7ef626abf59af9dee9489803e3f"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The page also names an INSET day on Wednesday 1 September 2027, before pupils start. Christmas holiday is published as 20 to 31 December with the bank holiday on Monday 3 January; spring holiday as 3 to 13 April with bank holidays on 14 and 17 April; summer half term starts after the 29 May bank holiday.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2027-12-31"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-13"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-30",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "334f8064ac4fc1270fec4950199147e7ba16c7ef626abf59af9dee9489803e3f"
+      }
+    }
+  ]
+}

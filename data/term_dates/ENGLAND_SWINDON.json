@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_SWINDON",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Six terms published as dates only (195 days including five staff training days each school chooses); holidays are the gaps between terms. Term 1 ends Wednesday 21 October 2026, so the autumn break runs from Thursday 22 October.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-01",
+          "end": "2026-10-21"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.swindon.gov.uk/info/20032/schools_and_education/14/dates_for_school_terms_and_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "b83dfa745dc9be4b415fc661a882b001bf708d69aa25e2535ba99eeaf66eaa4a"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Six terms published as dates only (195 days including five staff training days each school chooses); holidays are the gaps between terms. Term 1 ends Wednesday 20 October 2027; Term 6 ends Tuesday 25 July 2028.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-20"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-25"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.swindon.gov.uk/info/20032/schools_and_education/14/dates_for_school_terms_and_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "b83dfa745dc9be4b415fc661a882b001bf708d69aa25e2535ba99eeaf66eaa4a"
+      }
+    }
+  ]
+}

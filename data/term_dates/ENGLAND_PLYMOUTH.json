@@ -1,0 +1,165 @@
+{
+  "authority": "ENGLAND_PLYMOUTH",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "'General term dates', published without weekday names; half terms given weekend to weekend. Term 1 formally starts 2 September but the page gives 3 September as the start, as pupils may return later because of 'occasional days'. The spring half term week is two school holidays (15 to 16 February) plus three 'occasional days' (17 to 19 February). Summer term ends Monday 26 July 2027.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-26"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-24",
+          "end": "2026-11-01"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-19",
+          "end": "2027-01-04"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-13",
+          "end": "2027-02-21"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-11"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-29",
+          "end": "2027-06-06"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-27",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.plymouth.gov.uk/school-term-dates-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "ddb48086ec36222dc474f2e1951b97a569dbfb1df36e5e35b6c4e7be3cf17d09"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "'General term dates', published without weekday names; half terms given weekend to weekend. Term 1 starts 1 September 2027 but pupils may return later because of 'occasional days'. The spring half term week is two school holidays (14 to 15 February) plus three 'occasional days' (16 to 18 February). Summer term ends Monday 24 July 2028. Discrepancy: the page gives the autumn half term as '24 October to 1 November 2027' (the same text as 2026; 1 November 2027 is a Monday), but the council's 2027-28 PDF lists Term 2 from 1 November and colours 25 to 29 October as holiday; the PDF is used for the autumn half term. The PDF list also gives Term 1 from 2 September (its grid leaves 1 September as a term day), Term 2 to 20 December and Term 6 to 25 July, but colours 20 December and 25 July as occasional days; the page's pupil dates are used.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-24"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-18",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-12",
+          "end": "2028-02-20"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-27",
+          "end": "2028-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-25",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.plymouth.gov.uk/school-term-dates-and-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "ddb48086ec36222dc474f2e1951b97a569dbfb1df36e5e35b6c4e7be3cf17d09"
+      }
+    }
+  ]
+}

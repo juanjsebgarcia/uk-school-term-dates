@@ -1,0 +1,11 @@
+{
+  "last_academic_year": "2028-29",
+  "minimum_years_ahead": 1,
+  "bank_holiday_closures": {
+    "england": true,
+    "wales": true,
+    "northern_ireland": true,
+    "scotland": false
+  },
+  "bank_holidays_open": {}
+}

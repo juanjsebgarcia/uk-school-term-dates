@@ -1,0 +1,179 @@
+{
+  "authority": "WALES_GWYNEDD",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Taken from the council's 2026-27 PDF; the web page, the.ics file and gov.wales agree. The council fixes INSET day 1 (Tuesday 1 September 2026, schools open to teachers only) for all schools; pupils return Wednesday 2 September (\"to be confirmed\"; \"this date can vary between schools\"). INSET days 2-5 are set by each school.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-15",
+          "end": "2027-03-19"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-05",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-08",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2027-03-22",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2027-07-21",
+          "end": "2027-08-31"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.gwynedd.llyw.cymru/asset-library/school-holidays-202627.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "a42417b1a100a6bcaaa3af3048d20e66cef8d832d21ce975a6dea1dd8bbc8bf4"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Taken from the council's 2027-28 PDF; the web page, the.ics file and gov.wales agree. The council fixes INSET day 1 (Wednesday 1 September 2027) for all schools; pupils return Thursday 2 September (\"to be confirmed\"). INSET days 2-5 are set by each school.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-06",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-19"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2027-12-23",
+          "end": "2028-01-05"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2028-07-20",
+          "end": "2028-08-31"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.gwynedd.llyw.cymru/asset-library/en/Residents/Documents-Residents/Schools-and-learning-documents/School-term-and-holidays/gwyliau-ysgol-2027-28.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "c8694f5245c0e95bbef8062ebd388f3d04099240aa39d9fd63aa625ab82d4a21"
+      }
+    }
+  ]
+}

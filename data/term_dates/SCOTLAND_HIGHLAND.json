@@ -1,0 +1,175 @@
+{
+  "authority": "SCOTLAND_HIGHLAND",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Revised 1 Dec 2026: two additional in-service days added at the Scottish Government's request (Mon 12 and Tue 13 Apr 2027; the council's January 2026 calendar had pupils returning on 12 Apr), so Term 4 now starts 14 Apr 2027. The page gives term starts as the first staff day; pupil terms here start after the in-service days (17-18 Aug 2026, 12-13 Apr 2027). In-service day 17 Feb 2027 follows the February break. May Day 3 May 2027 is a bank holiday. Summer holidays start Fri 2 Jul 2027 (no end date given). The page says dates may be subject to change. The printable calendar (revised 4 Dec 2026) agrees with the page; the.ics (revised 3 Dec 2026) also has 12-13 Apr 2027 as in-service days but ends the Christmas break on 6 Jan 2027, one day later than the page and printable calendar.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-19",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-26",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-06",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-18",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-14",
+          "end": "2027-07-01"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holidays",
+          "start": "2026-10-12",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and New Year holidays",
+          "start": "2026-12-23",
+          "end": "2027-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "February break",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holidays",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-14",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-04-12",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-04-13",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.highland.gov.uk/schools/school-term-dates/2",
+        "retrieved": "2026-12-06",
+        "sha256": "7a1aba1d26d82c520db03efe8c227412e2d6f0778f57d01c5669026e59ac6bff"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "In-service days 16-17 Aug 2027 (before term) and 16 Feb 2028 (after the February break) fall between pupil terms. May Day 1 May 2028 is a bank holiday. Summer holidays start Fri 30 Jun 2028 (no end date given). The.ics agrees.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-25",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holidays",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and New Year holidays",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February break",
+          "start": "2028-02-14",
+          "end": "2028-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holidays",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-13",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-06-05",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.highland.gov.uk/schools/school-term-dates/3",
+        "retrieved": "2026-12-05",
+        "sha256": "ec69f6d195ab6042f2c4dbe0dac805f6aedac644024b527ac77abc2347f3626d"
+      }
+    }
+  ]
+}

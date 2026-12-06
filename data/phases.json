@@ -1,0 +1,12 @@
+[
+  {
+    "id": "PRIMARY",
+    "value": "primary",
+    "description": "Primary schools, where they have different dates from secondaries (Stockport, Tameside)."
+  },
+  {
+    "id": "SECONDARY",
+    "value": "secondary",
+    "description": "Secondary schools, where they have different dates from primaries (Stockport, Tameside)."
+  }
+]

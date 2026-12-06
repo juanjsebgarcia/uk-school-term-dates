@@ -1,0 +1,186 @@
+{
+  "authority": "ENGLAND_ENFIELD",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "start": "2026-10-26",
+          "end": "2026-10-30",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-01",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half term",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer half term",
+          "start": "2027-05-31",
+          "end": "2027-06-04",
+          "kind": "half_term"
+        }
+      ],
+      "closures": [],
+      "source": {
+        "url": "https://traded.enfield.gov.uk/public-assets/attach/9831/ECSL2052-Your-Guide-to-Secondary-Schools-in-Enfield_Sept27.pdf",
+        "retrieved": "2026-12-06"
+      },
+      "notes": "Council publication for this year not found (the council's term-dates pages refuse automated fetches; the admissions guide covers 2027-28 only); dates agreed by 3 maintained schools (listed in corroboration). Framework 2 September to 22 July (the London pattern); INSET days are each school's. Not used: Winchmore School (community secondary) starts its Christmas break on 14 December 2026; Carterhatch Infant School prints the Christmas end as \"Friday 2 January\" (a Saturday); George Spicer's pupils finish on 16 July after its own INSET days.",
+      "corroboration": {
+        "basis": "No council publication of 2026-27 found; three community schools publish identical framework dates.",
+        "agreed": "all holidays and term dates (framework; each school's INSET days excluded)",
+        "schools": [
+          {
+            "name": "Capel Manor Primary School",
+            "type": "Community school",
+            "url": "https://www.capelmanor.enfield.sch.uk/term-dates",
+            "retrieved": "2026-12-06",
+            "sha256": "45b8cf9e389ec486ad4f490c8af8048359ee9dbc71c61240dfc8d5521b4e7968",
+            "urn": "101981",
+            "seed_code": null
+          },
+          {
+            "name": "Garfield Primary School",
+            "type": "Community school",
+            "url": "https://garfield.enfield.sch.uk/news/calendar/",
+            "retrieved": "2026-12-06",
+            "sha256": "b903d4e93a12e7fbce0bdfe2aa9bdd42717a374c0666dc871442a1904ea19bca",
+            "urn": "101992",
+            "seed_code": null
+          },
+          {
+            "name": "Tottenhall Infant School",
+            "type": "Community school",
+            "url": "https://www.tottenhall.enfield.sch.uk/Parents/Term-Dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "57e9749b74767735b5c07e2dc4659d20a8952032cea02c6499825c5a52a2208e",
+            "urn": "102006",
+            "seed_code": null
+          }
+        ]
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Taken from the 'School Term Dates 2027-2028' table (page 8) of the council's secondary admissions guide for September 2027 entry; the council's own term-dates page and per-year PDFs on enfield.gov.uk were not fetched (Cloudflare). The table gives terms and breaks; the summer break is given only as starting Monday 24 July 2028.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas Break",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter Break",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://traded.enfield.gov.uk/public-assets/attach/9831/ECSL2052-Your-Guide-to-Secondary-Schools-in-Enfield_Sept27.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "daed7e59f45bc89ebf9edaf20ad544ab0cb8b0199148ae9e0d9976f6eb57ad1d"
+      }
+    }
+  ]
+}

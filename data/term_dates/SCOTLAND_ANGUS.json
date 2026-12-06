@@ -1,0 +1,244 @@
+{
+  "authority": "SCOTLAND_ANGUS",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-18",
+          "end": "2026-10-02"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-19",
+          "end": "2026-12-23"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-07",
+          "end": "2027-02-10"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-17",
+          "end": "2027-03-26"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-12",
+          "end": "2027-07-01"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn holiday",
+          "start": "2026-10-05",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-24",
+          "end": "2027-01-06",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term holiday",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2027-03-29",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holiday",
+          "start": "2027-07-02",
+          "end": "2027-08-16",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-12-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-12-03",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-12-04",
+          "name": "St Andrew's Day holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-02-11",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-02-16",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.angus.gov.uk/schools_and_young_people/school_terms_and_holidays",
+        "retrieved": "2026-12-06"
+      },
+      "notes": "Council page refuses automated fetches and its 2026-27 calendar feed is stale; dates agreed by 3 council schools (listed in corroboration; two say they copy the council's page). The two additional in-service days on Tuesday 16 February and Thursday 6 May 2027, added later at the Scottish Government's request, are taken from the council's own page as read in a browser on 2026-12-05 (recorded in the register); the schools' copies predate them. Pupils return after mid-term on Wednesday 17 February.",
+      "corroboration": {
+        "basis": "Angus's own page could not be read automatically; three council schools publish the council's 2026-27 dates identically.",
+        "agreed": "all holidays, term dates and closures except the two later in-service days (see notes)",
+        "schools": [
+          {
+            "name": "Strathmore Primary School",
+            "type": "Local authority school",
+            "url": "https://www.strathmoreschool.co.uk/termdates",
+            "retrieved": "2026-12-06",
+            "sha256": "3f602cb9142f0663cf623b9df5dab5915a4304f9932849236696d7289be45145",
+            "seed_code": "5303222",
+            "urn": null
+          },
+          {
+            "name": "Monikie Primary School",
+            "type": "Local authority school",
+            "url": "https://blogs.glowscotland.org.uk/an/monikieprimaryschool/information-for-parents/school-holidays/",
+            "retrieved": "2026-12-06",
+            "sha256": "6ec1b32ae19146ede7c9ffcc42d1d8bcd1a191278fc51d8222d4ad0c6be47a45",
+            "seed_code": "5305624",
+            "urn": null
+          },
+          {
+            "name": "Newbigging Primary School",
+            "type": "Local authority school",
+            "url": "https://blogs.glowscotland.org.uk/an/newbiggingprimaryschool/information-for-parents-2/school-holidays/",
+            "retrieved": "2026-12-06",
+            "sha256": "112a7835b0a45e3bfe8f4b3f2d277ce51543d8428f4433b37d5882e8963a69c1",
+            "seed_code": "5306124",
+            "urn": null
+          }
+        ]
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Primary page (angus.gov.uk) is  refuse automated requests and could not be read; taken from the council's linked public Google Calendar feed for 2027-28. The feed lists the term start, holidays and in-service days only, so each term end is the last weekday before the next published holiday or in-service day. In-service day 10 Feb 2028 falls between Term 3a and the mid-term holiday. The in-service day on 29 May 2028 coincides with the Spring bank holiday. May holiday 1 May 2028 is a bank holiday.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-17",
+          "end": "2027-10-01"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-18",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-06",
+          "end": "2028-02-09"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-15",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn holiday",
+          "start": "2027-10-04",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-23",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term holiday",
+          "start": "2028-02-11",
+          "end": "2028-02-14",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holiday",
+          "start": "2028-07-03",
+          "end": "2028-08-14",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-12-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-12-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-12-03",
+          "name": "St Andrew's Day holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://calendar.google.com/calendar/ical/2744887e3d06d44e506c2a7ffc6fbe109a423e6274428ab88aa8e4c2d6997a5e%40group.calendar.google.com/public/basic.ics",
+        "retrieved": "2026-12-05",
+        "sha256": "e844fb4d9fab56aac1374f860217141219587171b61f38cb830a64b3e3379d95"
+      }
+    }
+  ]
+}

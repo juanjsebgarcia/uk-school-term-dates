@@ -1,0 +1,160 @@
+{
+  "authority": "WALES_PEMBROKESHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Agrees with gov.wales. Tuesday 1 September 2026 is a designated staff training day for all schools; further training days are set by each school.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-15",
+          "end": "2027-03-19"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-05",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-08",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2027-03-22",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day (designated staff training day)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.pembrokeshire.gov.uk/pembrokeshire-schools/term-dates-and-school-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "1a06cdd0095117360985748d888be72f6ef484cccacb972efb9652686fcd0cd7"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "DISCREPANCY: the council gives Spring term ending 6 April 2028 (Thursday) and Easter holidays 7 to 21 April 2028; gov.wales (approved term dates 2027 to 2028) gives Spring term ending Friday 7 April 2028 and Easter holiday Monday 10 to Friday 21 April 2028. The council's own page (revised 30/07/2026) is used. All other dates agree. No designated staff training day is given for 2027-28. Re-checked in a browser on 2026-12-05: the English and Welsh council pages (both revised 30/07/2026, no day names) still give 6 April and 7-21 April 2028; gov.wales (last updated 9 June 2026) still gives Friday 7 April and Monday 10 to Friday 21 April 2028.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-06"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2028-04-07",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.pembrokeshire.gov.uk/pembrokeshire-schools/term-dates-and-school-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "1a06cdd0095117360985748d888be72f6ef484cccacb972efb9652686fcd0cd7"
+      }
+    }
+  ]
+}

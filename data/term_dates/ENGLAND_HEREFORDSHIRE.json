@@ -1,0 +1,239 @@
+{
+  "authority": "ENGLAND_HEREFORDSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Terms and half terms from the council page; Christmas, Easter and summer holiday ranges from the council's linked school term calendar (.ics feed), which agrees with the page on every half term.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-09-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.herefordshire.gov.uk/termdates",
+        "retrieved": "2026-12-05",
+        "sha256": "ab1811c4fe007cb725766de8b91e1b468e06e868867ec5bb60ca2da10163e306"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Terms and half terms from the council page; Christmas, Easter and summer holiday ranges from the council's linked school term calendar (.ics feed), which agrees with the page on every half term.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-09-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.herefordshire.gov.uk/termdates",
+        "retrieved": "2026-12-05",
+        "sha256": "ab1811c4fe007cb725766de8b91e1b468e06e868867ec5bb60ca2da10163e306"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Terms and half terms from the council page; Christmas, Easter and summer holiday ranges from the council's linked school term calendar (.ics feed), which agrees with the page on every half term. Summer 2029 holiday not yet in the feed.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-04",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-21"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-08",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        },
+        {
+          "name": "Christmas holidays",
+          "kind": "christmas",
+          "start": "2028-12-22",
+          "end": "2029-01-05"
+        },
+        {
+          "name": "Easter holidays",
+          "kind": "easter",
+          "start": "2029-03-30",
+          "end": "2029-04-13"
+        }
+      ],
+      "source": {
+        "url": "https://www.herefordshire.gov.uk/termdates",
+        "retrieved": "2026-12-05",
+        "sha256": "ab1811c4fe007cb725766de8b91e1b468e06e868867ec5bb60ca2da10163e306"
+      }
+    }
+  ]
+}

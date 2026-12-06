@@ -1,0 +1,127 @@
+{
+  "authority": "ENGLAND_GATESHEAD",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Set by the council for local authority maintained (community) schools; voluntary aided (church) schools and academies set their own. Published as start of term, half term and last day per term (half terms without weekday names); only the half terms are named as holidays. Split points are the weekdays either side of the half term, skipping the late May bank holiday. Summer half term is published as 1 to 4 June 2027 with the 31 May bank holiday noted beside it. The summer term ends Friday 16 July 2027 and the next year starts Monday 6 September 2027. Two staff development days are chosen by each governing body; schools used as polling stations also set one occasional closure day in the summer term (not listed, as it is school-chosen).",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-16"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-06-01",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.gateshead.gov.uk/article/2781/Term-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Set by the council for local authority maintained (community) schools; voluntary aided (church) schools and academies set their own. Published as start of term, half term and last day per term (half terms without weekday names); only the half terms are named as holidays. Split points are the weekdays either side of the half term, skipping the late May bank holiday. Summer half term is published as 30 May to 2 June 2028 with the 29 May bank holiday noted beside it. Proposed return for 2028-29 is Monday 4 September 2028. Three staff development days are chosen by each governing body.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-30",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.gateshead.gov.uk/article/2781/Term-dates",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "authority": "ENGLAND_WILTSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Set for community and voluntary controlled schools; foundation, voluntary aided, academies and residential special schools decide their own, and schools in the Mere and Tisbury area may choose Dorset dates. Published as six terms with day counts (195 days including five school-chosen staff development days); each term's day count was checked against its dates. The page does not name the holidays: the holiday entries are the weekdays between terms, named by us. Term 1 ends Wednesday 21 October 2026, so the autumn half term runs Thursday 22 October to Friday 30 October.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-01",
+          "end": "2026-10-21"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-22",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-26",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.wiltshire.gov.uk/article/1684/School-term-dates-and-holidays",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Set for community and voluntary controlled schools; foundation, voluntary aided, academies and residential special schools decide their own, and schools in the Mere and Tisbury area may choose Dorset dates. Published as six terms with day counts (195 days including five school-chosen staff development days); each term's day count was checked against its dates. The page does not name the holidays: the holiday entries are the weekdays between terms, named by us. Term 1 ends Wednesday 20 October 2027, so the autumn half term runs Thursday 21 October to Friday 29 October. No summer holiday is given because 2028-29 dates are still under consultation.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-20"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-21",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.wiltshire.gov.uk/article/1684/School-term-dates-and-holidays",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

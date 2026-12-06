@@ -1,0 +1,198 @@
+{
+  "authority": "SCOTLAND_SOUTH_AYRSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. In-service days 18-19 Aug 2026, 19 Oct 2026, 16 Feb 2027 and 25 Mar 2027 fall between pupil terms (the page lists 25 Mar under 'Third Term', but pupils' last day before the spring closure is 24 Mar). Last day of term 30 Jun 2027. The page gives dates without weekday names; every date was checked to fall on a weekday. Every break is published only as 'Schools closed'; holiday names here are descriptive. No summer holiday end is published. Early years centres share these dates.",
+      "terms": [
+        {
+          "name": "First term (part 1)",
+          "start": "2026-08-20",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "First term (part 2)",
+          "start": "2026-10-20",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Second term (part 1)",
+          "start": "2027-01-05",
+          "end": "2027-02-11"
+        },
+        {
+          "name": "Second term (part 2)",
+          "start": "2027-02-17",
+          "end": "2027-03-24"
+        },
+        {
+          "name": "Third term",
+          "start": "2027-04-12",
+          "end": "2027-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday (schools closed)",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday (schools closed)",
+          "start": "2026-12-23",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February holiday (schools closed)",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday (schools closed)",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-18",
+          "name": "Schools closed (September weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Schools closed (September weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Schools closed (May Day)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-07",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "Schools closed (May weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Schools closed (May weekend)",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.south-ayrshire.gov.uk/school-holidays/",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. In-service days 12-13 Aug 2027 and 17 Feb 2028 fall between pupil terms. Pupils return after the October closure is not stated; term resumes Mon 25 Oct 2027. Last day of term 30 Jun 2028. The page gives dates without weekday names; every date was checked to fall on a weekday. Every break is published only as 'Schools closed'; holiday names here are descriptive. No summer holiday end is published. Early years centres share these dates.",
+      "terms": [
+        {
+          "name": "First term (part 1)",
+          "start": "2027-08-16",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "First term (part 2)",
+          "start": "2027-10-25",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Second term (part 1)",
+          "start": "2028-01-06",
+          "end": "2028-02-16"
+        },
+        {
+          "name": "Second term (part 2)",
+          "start": "2028-02-22",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Third term",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday (schools closed)",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday (schools closed)",
+          "start": "2027-12-23",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "February holiday (schools closed)",
+          "start": "2028-02-18",
+          "end": "2028-02-21",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday (schools closed)",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-17",
+          "name": "Schools closed (September weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-20",
+          "name": "Schools closed (September weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-11-19",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Schools closed (May Day)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "Schools closed (May weekend)",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-30",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.south-ayrshire.gov.uk/school-holidays/",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

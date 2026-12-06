@@ -1,0 +1,473 @@
+{
+  "authority": "ENGLAND_LEICESTERSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Early-start pattern for local authority schools; some schools follow a different term-time pattern, and INSET days are chosen by each school. Published as 'Schools open'/'Schools close' per term with the half-term week; split points are the weekdays either side of the half term. Christmas, Easter and summer holiday entries are the weekdays between terms, named by us. Term starts Monday 24 August 2026 and ends Tuesday 6 July 2027.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-08-24",
+          "end": "2026-10-16"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-10-26",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-19"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-05",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-06"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-19",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-22",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-07",
+          "end": "2027-08-24"
+        }
+      ],
+      "source": {
+        "url": "https://www.leicestershire.gov.uk/education-and-children/schools-colleges-and-academies/school-term-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Early-start pattern for local authority schools; some schools follow a different term-time pattern, and INSET days are chosen by each school. Published as 'Schools open'/'Schools close' per term with the half-term week; split points are the weekdays either side of the half term. Christmas, Easter and summer holiday entries are the weekdays between terms, named by us. Term starts Wednesday 25 August 2027 and ends Friday 7 July 2028.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-08-25",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-10-25",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-07"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-18",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-10",
+          "end": "2028-08-28"
+        }
+      ],
+      "source": {
+        "url": "https://www.leicestershire.gov.uk/education-and-children/schools-colleges-and-academies/school-term-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Early-start pattern for local authority schools; some schools follow a different term-time pattern, and INSET days are chosen by each school. Published as 'Schools open'/'Schools close' per term with the half-term week; split points are the weekdays either side of the half term. Christmas, Easter and summer holiday entries are the weekdays between terms, named by us. Term starts Tuesday 29 August 2028 and ends Wednesday 11 July 2029.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-08-29",
+          "end": "2028-10-13"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-23",
+          "end": "2028-12-15"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-02",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-23"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-09",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-11"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2028-10-16",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2028-12-18",
+          "end": "2029-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2029-03-26",
+          "end": "2029-04-06"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2029-07-12",
+          "end": "2029-08-27"
+        }
+      ],
+      "source": {
+        "url": "https://www.leicestershire.gov.uk/education-and-children/schools-colleges-and-academies/school-term-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2029-30",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Early-start pattern for local authority schools; some schools follow a different term-time pattern, and INSET days are chosen by each school. Published as 'Schools open'/'Schools close' per term with the half-term week; split points are the weekdays either side of the half term. Christmas, Easter and summer holiday entries are the weekdays between terms, named by us. Term starts Tuesday 28 August 2029 and ends Wednesday 10 July 2030.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2029-08-28",
+          "end": "2029-10-12"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2029-10-22",
+          "end": "2029-12-21"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2030-01-07",
+          "end": "2030-02-15"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2030-02-25",
+          "end": "2030-04-05"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2030-04-23",
+          "end": "2030-05-24"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2030-06-03",
+          "end": "2030-07-10"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2029-10-15",
+          "end": "2029-10-19"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2029-12-24",
+          "end": "2030-01-04"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2030-02-18",
+          "end": "2030-02-22"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2030-04-08",
+          "end": "2030-04-22"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2030-05-27",
+          "end": "2030-05-31"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2030-07-11",
+          "end": "2030-08-26"
+        }
+      ],
+      "source": {
+        "url": "https://www.leicestershire.gov.uk/education-and-children/schools-colleges-and-academies/school-term-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2030-31",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Early-start pattern for local authority schools; some schools follow a different term-time pattern, and INSET days are chosen by each school. Published as 'Schools open'/'Schools close' per term with the half-term week; split points are the weekdays either side of the half term. Christmas, Easter and summer holiday entries are the weekdays between terms, named by us. Term starts Tuesday 27 August 2030 and ends Tuesday 8 July 2031.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2030-08-27",
+          "end": "2030-10-11"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2030-10-21",
+          "end": "2030-12-20"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2031-01-06",
+          "end": "2031-02-14"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2031-02-24",
+          "end": "2031-04-04"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2031-04-21",
+          "end": "2031-05-23"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2031-06-02",
+          "end": "2031-07-08"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2030-10-14",
+          "end": "2030-10-18"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2030-12-23",
+          "end": "2031-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2031-02-17",
+          "end": "2031-02-21"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2031-04-07",
+          "end": "2031-04-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2031-05-26",
+          "end": "2031-05-30"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2031-07-09",
+          "end": "2031-08-25"
+        }
+      ],
+      "source": {
+        "url": "https://www.leicestershire.gov.uk/education-and-children/schools-colleges-and-academies/school-term-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2031-32",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. Early-start pattern for local authority schools; some schools follow a different term-time pattern, and INSET days are chosen by each school. Published as 'Schools open'/'Schools close' per term with the half-term week; split points are the weekdays either side of the half term. Christmas, Easter and summer holiday entries are the weekdays between terms, named by us. Term starts Tuesday 26 August 2031 and ends Wednesday 7 July 2032.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2031-08-26",
+          "end": "2031-10-10"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2031-10-20",
+          "end": "2031-12-19"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2032-01-05",
+          "end": "2032-02-13"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2032-02-23",
+          "end": "2032-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2032-04-12",
+          "end": "2032-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2032-06-07",
+          "end": "2032-07-07"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2031-10-13",
+          "end": "2031-10-17"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2031-12-22",
+          "end": "2032-01-02"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2032-02-16",
+          "end": "2032-02-20"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2032-03-26",
+          "end": "2032-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2032-05-31",
+          "end": "2032-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.leicestershire.gov.uk/education-and-children/schools-colleges-and-academies/school-term-dates",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

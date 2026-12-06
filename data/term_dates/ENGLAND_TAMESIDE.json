@@ -1,0 +1,279 @@
+{
+  "authority": "ENGLAND_TAMESIDE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "base_phase": "secondary",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term (secondary)",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday (secondary)",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-08-31"
+        }
+      ],
+      "phases": {
+        "primary": {
+          "terms": [
+            {
+              "name": "Autumn 1",
+              "start": "2026-09-01",
+              "end": "2026-10-23"
+            },
+            {
+              "name": "Autumn 2",
+              "start": "2026-11-02",
+              "end": "2026-12-18"
+            },
+            {
+              "name": "Spring 1",
+              "start": "2027-01-04",
+              "end": "2027-02-12"
+            },
+            {
+              "name": "Spring 2",
+              "start": "2027-02-22",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Summer 1",
+              "start": "2027-04-12",
+              "end": "2027-05-28"
+            },
+            {
+              "name": "Summer 2",
+              "start": "2027-06-14",
+              "end": "2027-07-28"
+            }
+          ],
+          "breaks": [
+            {
+              "name": "Autumn half term",
+              "kind": "half_term",
+              "start": "2026-10-26",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Christmas holiday",
+              "kind": "christmas",
+              "start": "2026-12-21",
+              "end": "2027-01-01"
+            },
+            {
+              "name": "Spring half term",
+              "kind": "half_term",
+              "start": "2027-02-15",
+              "end": "2027-02-19"
+            },
+            {
+              "name": "Easter holiday",
+              "kind": "easter",
+              "start": "2027-03-26",
+              "end": "2027-04-09"
+            },
+            {
+              "name": "Summer half term (primary)",
+              "kind": "half_term",
+              "start": "2027-05-31",
+              "end": "2027-06-11"
+            },
+            {
+              "name": "Summer holiday (primary)",
+              "kind": "summer",
+              "start": "2027-07-29",
+              "end": "2027-08-31"
+            }
+          ]
+        }
+      },
+      "source": {
+        "url": "https://www.tameside.gov.uk/education/governors/pupil-days-holidays-and-term-times-for-primary-s",
+        "retrieved": "2026-12-05",
+        "sha256": "0f4e4b1287d906f2481354287efd465472faedec1ea9e999f019ccb495e05111"
+      },
+      "notes": "PHASE SPLIT: primary and secondary schools have different summer half terms and term ends. The base calendar is the secondary one; the 'primary' phase holds the primary dates (summer half term Monday 31 May to Friday 11 June 2027, back Monday 14 June, term ends Wednesday 28 July 2027, summer holiday Thursday 29 July to Tuesday 31 August 2027). Tameside community schools only; academies, free and voluntary aided schools set their own. Mossley primary schools must close for Whit Friday if it falls in term time (not listed: applies to some schools only). Cross-checked against the 2026-27 PDF: agrees."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "base_phase": "secondary",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term (secondary)",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "phases": {
+        "primary": {
+          "terms": [
+            {
+              "name": "Autumn 1",
+              "start": "2027-09-01",
+              "end": "2027-10-22"
+            },
+            {
+              "name": "Autumn 2",
+              "start": "2027-11-01",
+              "end": "2027-12-17"
+            },
+            {
+              "name": "Spring 1",
+              "start": "2028-01-04",
+              "end": "2028-02-11"
+            },
+            {
+              "name": "Spring 2",
+              "start": "2028-02-21",
+              "end": "2028-03-31"
+            },
+            {
+              "name": "Summer 1",
+              "start": "2028-04-18",
+              "end": "2028-05-26"
+            },
+            {
+              "name": "Summer 2",
+              "start": "2028-06-12",
+              "end": "2028-07-28"
+            }
+          ],
+          "breaks": [
+            {
+              "name": "Autumn half term",
+              "kind": "half_term",
+              "start": "2027-10-25",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Spring half term",
+              "kind": "half_term",
+              "start": "2028-02-14",
+              "end": "2028-02-18"
+            },
+            {
+              "name": "Summer half term (primary)",
+              "kind": "half_term",
+              "start": "2028-05-29",
+              "end": "2028-06-09"
+            }
+          ]
+        }
+      },
+      "source": {
+        "url": "https://www.tameside.gov.uk/education/governors/pupil-days-holidays-and-term-times-for-primary-s",
+        "retrieved": "2026-12-05",
+        "sha256": "0f4e4b1287d906f2481354287efd465472faedec1ea9e999f019ccb495e05111"
+      },
+      "notes": "PHASE SPLIT: primary and secondary schools have different summer half terms and term ends. The base calendar is the secondary one; the 'primary' phase holds the primary dates (summer half term Monday 29 May to Friday 9 June 2028, back Monday 12 June, term ends Friday 28 July 2028). Tameside community schools only; academies, free and voluntary aided schools set their own. Mossley primary schools must close for Whit Friday if it falls in term time (not listed: applies to some schools only). Christmas, Easter and summer breaks are not given as ranges for 2027-28. Cross-checked against the 2027-28 Word document: agrees."
+    }
+  ]
+}

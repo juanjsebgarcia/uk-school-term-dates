@@ -1,0 +1,33 @@
+uk-school-term-dates
+Copyright 2026 Juan Garcia Alvite
+https://github.com/juanjsebgarcia/uk-school-term-dates
+
+The code in this project is licensed under the Apache License, Version 2.0
+(see LICENSE).
+
+The data (term dates, the authority register and the bundled bank holidays) is
+licensed separately under the Creative Commons Attribution 4.0 International
+licence (CC BY 4.0); see LICENSE-DATA. Anyone using the data must credit it as:
+
+    Data: uk-school-term-dates by Juan Garcia Alvite, CC BY 4.0,
+    https://github.com/juanjsebgarcia/uk-school-term-dates
+    Contains public sector information licensed under the Open Government
+    Licence v3.0.
+
+Third-party data, each containing public sector information licensed under the
+Open Government Licence v3.0
+(https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/):
+
+- Bank holidays: GOV.UK (https://www.gov.uk/bank-holidays.json).
+- School names, types and URNs, and local authority codes: Department for
+  Education, Get Information about Schools.
+- School names and SEED codes: Scottish Government, school contact details.
+- Approved school term dates for Welsh local authorities: Welsh Government.
+- Northern Ireland school holidays: Department of Education (Northern Ireland)
+  and nidirect.
+- Area codes (GSS) and region names: Office for National Statistics.
+
+Term dates are facts published by each authority (and, for corroborated years,
+by its schools), reproduced with a link to their source. This project is
+independent and is not affiliated with or endorsed by any council, school or
+government body.

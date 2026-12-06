@@ -1,0 +1,205 @@
+{
+  "authority": "SCOTLAND_EAST_DUNBARTONSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "In-service days 13-14 Aug 2026, 9 Oct 2026 (before the October break) and 17 Feb 2027 (after the February break) fall between pupil terms. Easter weekend (26-29 Mar 2027) and the May weekend (28-31 May 2027) include bank holidays (Good Friday, Spring bank holiday); May Day 3 May 2027 is a bank holiday. The page gives the last day of the summer term (30 Jun 2027) but no summer holiday range. The page's.ics agrees, except that it labels the February break 'January break'.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-17",
+          "end": "2026-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-19",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-18",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-19",
+          "end": "2027-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October break",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and New Year",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February break",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter Break",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-25",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-28",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/primary-secondary-and-early-years-education/school-holidays/",
+        "retrieved": "2026-12-05",
+        "sha256": "c032cb57b6262e1c7777d857de89dbdf8308d77b6850d7259c13b02bf6945e16"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "In-service days 12-13 Aug 2027, 8 Oct 2027 (before the October week) and 16 Feb 2028 (after the mid-term break) fall between pupil terms. The end of Term 3b is the last weekday before the Easter holiday (no last day is published). May Day 1 May 2028 and 29 May 2028 (in the May Holiday Weekend) are bank holidays. Last day of school 28 Jun 2028; no summer holiday range given. The page's.ics agrees.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-16",
+          "end": "2027-10-07"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-18",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-10",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-28"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October week",
+          "start": "2027-10-11",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and New Year",
+          "start": "2027-12-23",
+          "end": "2028-01-07",
+          "kind": "christmas"
+        },
+        {
+          "name": "February mid-term break",
+          "start": "2028-02-14",
+          "end": "2028-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter Holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-24",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-27",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-26",
+          "name": "May Holiday Weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/primary-secondary-and-early-years-education/school-holidays/",
+        "retrieved": "2026-12-05",
+        "sha256": "c032cb57b6262e1c7777d857de89dbdf8308d77b6850d7259c13b02bf6945e16"
+      }
+    }
+  ]
+}

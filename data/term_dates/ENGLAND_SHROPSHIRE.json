@@ -1,0 +1,141 @@
+{
+  "authority": "ENGLAND_SHROPSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Source gives dates without weekday names for 2026-27. Term starts as published (1 Sep 2026, 4 Jan 2027); the council lists both days as PD (professional development) days, so pupils are likely not in school on them; they are recorded as closures. Christmas, Easter and summer holidays are not published as ranges.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://shropshire.gov.uk/schools-and-education/schools-and-term-dates/term-time-and-holiday-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "06f8c5a174a20c74964c042702faca1a99b7241504b9a82ae9631b4f87779247"
+      },
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ]
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "No council PD days listed for 2027-28 (five PD days chosen by schools). Christmas, Easter and summer holidays are not published as ranges.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://shropshire.gov.uk/schools-and-education/schools-and-term-dates/term-time-and-holiday-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "06f8c5a174a20c74964c042702faca1a99b7241504b9a82ae9631b4f87779247"
+      }
+    }
+  ]
+}

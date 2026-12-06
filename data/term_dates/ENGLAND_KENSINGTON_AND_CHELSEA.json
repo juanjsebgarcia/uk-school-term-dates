@@ -1,0 +1,297 @@
+{
+  "authority": "ENGLAND_KENSINGTON_AND_CHELSEA",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Verified in a browser on 2026-12-05 against the council page (all term dates and weekdays match). Recommended dates for community schools (page headings say 'determined'). Bi-borough calendar shared with Westminster. The page prints the end of Spring 1 as 'Friday 12& February 2027'.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.rbkc.gov.uk/children-and-education/school-admissions/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Verified in a browser on 2026-12-05 against the council page (all term dates and weekdays match). Recommended dates for community schools (page headings say 'determined'). Bi-borough calendar shared with Westminster. The page prints the Christmas holiday as 'Monday 20 December to Friday 3 January'; 3 January 2028 is a Monday, and the bi-borough PDF on westminster.gov.uk gives 'Monday 20 December – Monday 3 January', which is used.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.rbkc.gov.uk/children-and-education/school-admissions/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Verified in a browser on 2026-12-05 against the council page (all term dates and weekdays match). Recommended dates for community schools (page headings say 'determined'). Bi-borough calendar shared with Westminster.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-04",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-15"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-02",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2028-12-18",
+          "end": "2029-01-01"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2029-03-30",
+          "end": "2029-04-13"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.rbkc.gov.uk/children-and-education/school-admissions/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2029-30",
+      "status": "confirmed",
+      "notes": "Verified in a browser on 2026-12-05 against the council page (all term dates and weekdays match). Recommended dates for community schools (page headings say 'determined'). Bi-borough calendar shared with Westminster.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2029-09-03",
+          "end": "2029-10-19"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2029-10-29",
+          "end": "2029-12-14"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2030-01-02",
+          "end": "2030-02-15"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2030-02-25",
+          "end": "2030-04-05"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2030-04-23",
+          "end": "2030-05-24"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2030-06-03",
+          "end": "2030-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-10-22",
+          "end": "2029-10-26"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2029-12-17",
+          "end": "2030-01-01"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2030-02-18",
+          "end": "2030-02-22"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2030-04-08",
+          "end": "2030-04-22"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2030-05-27",
+          "end": "2030-05-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.rbkc.gov.uk/children-and-education/school-admissions/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "authority": "ENGLAND_HOUNSLOW",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.hounslow.gov.uk/schools-colleges/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "b54b36a8b7112a82ace1c2886f50843e86dc91e8a8ba87856c8bc2c43de4e370"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.hounslow.gov.uk/schools-colleges/school-term-dates",
+        "retrieved": "2026-12-06",
+        "sha256": "b54b36a8b7112a82ace1c2886f50843e86dc91e8a8ba87856c8bc2c43de4e370"
+      },
+      "notes": "Council page printed the spring term as \"Monday 4 January to Friday 31 March 2028 (63 days)\"; 4 January 2028 is a Tuesday (Monday 3 January is the New Year bank holiday) and those dates give 59 days (73 + 59 + 63 = 195). Four community schools confirm Tuesday 4 January 2028 and all other dates; the page's other dates are unchanged. Terms are the council's 195-day framework; each school's INSET days within it are excluded. Christmas and Easter holidays as the schools publish them (20 Dec-3 Jan, 3-17 Apr).",
+      "corroboration": {
+        "basis": "Hounslow's page gives a 2027-28 spring term start day that does not match its date (Monday 4 January 2028, a Tuesday) and its day count; four community schools publish the same 2027-28 framework dates.",
+        "agreed": "all holidays and term dates (framework; each school's INSET days excluded)",
+        "schools": [
+          {
+            "name": "Belmont Primary School",
+            "urn": "102470",
+            "type": "Community school",
+            "url": "https://belmontprimaryschool.org.uk/school_info/term-dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "afb8fa6d3d371f89ee9f2147ce1cc5201a473262f05c5b02ca596cee236f321f",
+            "seed_code": null
+          },
+          {
+            "name": "Cranford Primary School",
+            "urn": "136809",
+            "type": "Community school",
+            "url": "https://www.cranfordprimary.com/attachments/download.asp?file=562&type=pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "c711a580636621709d7913ed87a144966d1ffe7707c9751041103bfa8e1a5f96",
+            "seed_code": null
+          },
+          {
+            "name": "Edward Pauling Primary School",
+            "urn": "102514",
+            "type": "Community school",
+            "url": "https://www.edwardpauling.hounslow.sch.uk/attachments/download.asp?file=1093&type=pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "1d243c1798c82ef68a524438d9b265c2fa5fd51dc94164a7fd3d7a8ffb2a5b78",
+            "seed_code": null
+          },
+          {
+            "name": "Bedfont Primary School",
+            "urn": "135831",
+            "type": "Community school",
+            "url": "https://www.bedfontprimary.co.uk/docs/Current_Parents/Term_Dates/2027-28/27-28_TERM_DATES.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "9c6d8d3a48d0aaf74f9a4cb4a902a3990a90f4dc27f6433ca1fdece18af986d6",
+            "seed_code": null
+          }
+        ]
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-01",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-15"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-02",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-24"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.hounslow.gov.uk/schools-colleges/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "b54b36a8b7112a82ace1c2886f50843e86dc91e8a8ba87856c8bc2c43de4e370"
+      }
+    },
+    {
+      "academic_year": "2029-30",
+      "status": "confirmed",
+      "notes": "The page gives per-term day counts of 71, 58 and 66 for 2029-30 (the same as 2028-29); the dates themselves give 70, 63 and 62 (195 in total). Dates match Hillingdon and Kensington and Chelsea for 2029-30.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2029-09-03",
+          "end": "2029-10-19"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2029-10-29",
+          "end": "2029-12-14"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2030-01-02",
+          "end": "2030-02-15"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2030-02-25",
+          "end": "2030-04-05"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2030-04-23",
+          "end": "2030-05-24"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2030-06-03",
+          "end": "2030-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-10-22",
+          "end": "2029-10-26"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2030-02-18",
+          "end": "2030-02-22"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2030-05-27",
+          "end": "2030-05-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.hounslow.gov.uk/schools-colleges/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "b54b36a8b7112a82ace1c2886f50843e86dc91e8a8ba87856c8bc2c43de4e370"
+      }
+    }
+  ]
+}

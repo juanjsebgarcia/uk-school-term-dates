@@ -1,0 +1,34 @@
+name: Refresh checklist
+
+# Two weeks before each twice-yearly refresh (2 March, 2 September), open an issue
+# listing what the automation cannot do: councils to re-check by hand, councils
+# still missing next year, open data questions, and the release steps.
+on:
+  schedule:
+    - cron: "0 9 15 2,8 *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  checklist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Write the checklist
+        run: python scripts/refresh_checklist.py --output checklist.md
+      - name: Open the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Data refresh checklist ($(date -u +'%B %Y'))"
+          if gh issue list --state open --search "in:title \"$title\"" --json number -q '.[0].number' | grep -q .; then
+            echo "already open: $title"
+          else
+            gh issue create --title "$title" --body-file checklist.md
+          fi

@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_SHEFFIELD",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "5430ec63e84043405ee46abf3086e2a82fe33e7930d9bd9d0553964437944888"
+      },
+      "notes": "Community, voluntary controlled and special schools; schools choose 5 professional development days (not listed). Source gives term-time ranges only, so holidays are not listed (they are the gaps between terms). Cross-checked against the council's text PDF \"School calendar and bank holiday 2026 to 2027\": same dates, but the PDF calls 25 March 2027 a Friday (it is a Thursday; the web page says Thursday). Approved 7 May 2025."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "5430ec63e84043405ee46abf3086e2a82fe33e7930d9bd9d0553964437944888"
+      },
+      "notes": "Community, voluntary controlled and special schools; schools choose 5 professional development days (not listed). Source gives term-time ranges only, so holidays are not listed (they are the gaps between terms). Approved 24 March 2026. Not cross-checked (the 2027-28 calendar is a Word.doc not in the fetched sources)."
+    }
+  ]
+}

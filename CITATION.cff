@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below (data licence: CC BY 4.0)."
+title: "uk-school-term-dates: state-school term dates for every UK education authority"
+type: dataset
+authors:
+  - family-names: "Garcia Alvite"
+    given-names: "Juan"
+version: "2026.12.0"
+date-released: "2026-12-06"
+license: CC-BY-4.0
+repository-code: "https://github.com/juanjsebgarcia/uk-school-term-dates"
+url: "https://github.com/juanjsebgarcia/uk-school-term-dates"
+keywords: [school term dates, school holidays, UK, open data, bank holidays]

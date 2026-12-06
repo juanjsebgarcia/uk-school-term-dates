@@ -1,0 +1,84 @@
+{
+  "authority": "SCOTLAND_NORTH_AYRSHIRE_ARRAN",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-20",
+          "end": "2026-10-02"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-19",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-05",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-13",
+          "end": "2027-07-01"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-05",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-21",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-11-23",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.north-ayrshire.gov.uk/Document-library/print-school-holidays-26-27-arran.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "448b4e03215faafe91e5f2fde83644b1b74d072932492d47dfcb04e146527c1e"
+      },
+      "notes": "Arran schools only; in years not listed here Arran follows SCOTLAND_NORTH_AYRSHIRE. Arran schools' calendar, from the Arran print calendar dated 4 Dec 2026 (https://www.north-ayrshire.gov.uk/Document-library/print-school-holidays-26-27-arran.pdf, sha256 448b4e03215faafe91e5f2fde83644b1b74d072932492d47dfcb04e146527c1e), agreeing with the council page from December and with the June 2025 Arran.ics (which lacks the 12 Feb and 12 Apr 2027 in-service days): October holiday 5-16 Oct 2026; no November holiday weekend; in-service days 21 Sep and 23 Nov 2026, 12 and 15 Feb 2027 (no February holiday, so Term 3 is one block with these two in-service days inside it; pupils back 16 Feb) and 31 May 2027; in-service 19 Aug 2026 and 12 Apr 2027 fall between pupil terms; summer holiday from Fri 2 Jul 2027 (end not stated, left out). Arran's calendar shows children in school on Mon 3 May 2027 and the page lists no closure that day, unlike the mainland, where schools close; recorded as an open day."
+    }
+  ]
+}

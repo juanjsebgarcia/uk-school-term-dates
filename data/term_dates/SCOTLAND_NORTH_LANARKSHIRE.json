@@ -1,0 +1,225 @@
+{
+  "authority": "SCOTLAND_NORTH_LANARKSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Term blocks are derived from the month-by-month list (no named terms). In-service days 10-11 Aug 2026 and 17 Feb 2027 (after the mid-term break) fall between pupil terms. The 6 May 2027 in-service day coincides with the Scottish Parliament election. Good Friday (26 Mar), May Public Holiday (3 May) and 31 May 2027 (May weekend) are bank holidays.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-12",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-19",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-18",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-19",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Week",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term break",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring break",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-25",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-28",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-11-16",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-27",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-06-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.northlanarkshire.gov.uk/schools-and-learning/school-holidays-and-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "1968aace757e9bf080a85fd376c731571af4d5eac9e75451e5dd5ac9c027e759"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Term blocks are derived from the month-by-month list (no named terms). In-service days 12-13 Aug 2027 and 16 Feb 2028 (after the mid-term break) fall between pupil terms. May Public Holiday (1 May) and 29 May 2028 (May weekend) are bank holidays.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-16",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-18",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-28"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Week",
+          "start": "2027-10-11",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2027-12-20",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term break",
+          "start": "2028-02-14",
+          "end": "2028-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring Holiday (Easter)",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-24",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-27",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-11-15",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-26",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.northlanarkshire.gov.uk/schools-and-learning/school-holidays-and-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "1968aace757e9bf080a85fd376c731571af4d5eac9e75451e5dd5ac9c027e759"
+      }
+    }
+  ]
+}

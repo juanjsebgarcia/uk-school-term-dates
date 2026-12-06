@@ -1,0 +1,180 @@
+{
+  "authority": "SCOTLAND_ARGYLL_AND_BUTE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The council publishes only last-day and return dates, not holiday names or ranges; each holiday here is named descriptively and spans the weekdays between the last day and the return (or the in-service day before it). In-service days 13-14 Aug 2026 and 15-16 Feb 2027 fall between pupil terms. Schools close after Thu 25 Mar 2027 and reopen Tue 30 Mar: Good Friday and Easter Monday are recorded as closures. The in-service day on 3 May 2027 coincides with the May Day bank holiday; Schools close after Thu 27 May 2027 (in-service Fri 28 May) and reopen Tue 1 Jun: 31 May 2027, the Spring bank holiday, is a closure. The summer holiday is not given (the session ends Fri 2 Jul 2027). The printable PDF updated Nov 2026 matches the page.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-17",
+          "end": "2026-10-02"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-19",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-05",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-17",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-19",
+          "end": "2027-07-02"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-05",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-23",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February mid-term",
+          "start": "2027-02-08",
+          "end": "2027-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-11-23",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.argyll-bute.gov.uk/education-and-learning/schools/school-holidays-2026-2027",
+        "retrieved": "2026-12-05",
+        "sha256": "d2e6a9ebca4ba3dd8d3e8b0ef252b14e58abdf38ebae5b717b46b1123652d15f"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The council publishes only last-day and return dates, not holiday names or ranges; each holiday here is named descriptively and spans the weekdays between the last day and the return (or the in-service day before it). In-service days 12-13 Aug 2027 and 14 Feb 2028 fall between pupil terms. Schools close after Thu 25 May 2028 (in-service Fri 26 May) and reopen Tue 30 May: 29 May 2028, the Spring bank holiday, is a closure. The summer holiday is not given (the session ends Thu 29 Jun 2028).",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-16",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-25",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-05",
+          "end": "2028-02-04"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-15",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-23",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February mid-term",
+          "start": "2028-02-07",
+          "end": "2028-02-11",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-22",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-26",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.argyll-bute.gov.uk/education-and-learning/schools/school-holidays-2027-2028",
+        "retrieved": "2026-12-05",
+        "sha256": "c6e9c08b3e4c5a7200d7f8baf9141abb341a43a02019378a5774ab06103dbafa"
+      }
+    }
+  ]
+}

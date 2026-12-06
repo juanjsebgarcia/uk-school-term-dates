@@ -1,0 +1,175 @@
+{
+  "authority": "SCOTLAND_NA_H_EILEANAN_SIAR",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Holidays between terms are not named by the council; they are named descriptively here and span the weekdays between the last day and the next pupil day. The October holiday span includes the occasional holiday on 9 Oct 2026 (PDF) and the in-service day on 21 Oct 2026. Mid Term Holidays also fall on Mon 30 Nov 2026 (St Andrew's Day) and Mon 3 May 2027 (May Day), both bank holidays. In-service days 10-12 Aug 2026 and 17 Feb 2027 fall between pupil terms. The printable PDF (dated Nov 2025) gives the May mid-term as 'Monday, 4 May 2027' (4 May 2027 is a Tuesday); the page's Monday 3 May 2027 is used. The total of 190 pupil days matches the PDF (its per-term split of 41/40/56/53 differs slightly from a count of these dates, 41/42/54/53).",
+      "terms": [
+        {
+          "name": "Term 1 - Autumn",
+          "start": "2026-08-13",
+          "end": "2026-10-08"
+        },
+        {
+          "name": "Term 2 - Winter",
+          "start": "2026-10-22",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Term 3 - Spring (part 1)",
+          "start": "2027-01-05",
+          "end": "2027-02-11"
+        },
+        {
+          "name": "Term 3 - Spring (part 2)",
+          "start": "2027-02-18",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 4 - Summer",
+          "start": "2027-04-12",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-09",
+          "end": "2026-10-21",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-23",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid Term Holiday",
+          "start": "2027-02-12",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-11-27",
+          "name": "Mid Term Holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-11-30",
+          "name": "Mid-term holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-04-30",
+          "name": "Mid Term Holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Mid-term holiday",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.cne-siar.gov.uk/education-and-learning/schools/school-holiday-and-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "0b2ac727c7abfe3e82dfbe5aac9ea3bdef6e9e4e8280ce6e8b90131803e7024b"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Holidays between terms are not named by the council; they are named descriptively here and span the weekdays between the last day and the next pupil day. The October holiday span includes the occasional holiday on 8 Oct 2027 (PDF) and the in-service day on 20 Oct 2027. Mid-term holiday Mon 1 May 2028 is the May Day bank holiday. In-service days 16-18 Aug 2027 (17 Aug centre-based for Uist and Barra, 18 Aug for Lewis and Harris) and 16 Feb 2028 fall between pupil terms. The 'Dates of Interest' list gives an in-service day as 'Thursday 21 October 2026' (page) / '21 October 2027' (PDF), contradicting the term listing (teachers 20 Oct, pupils 21 Oct 2027); the term listing is used. Pupil attendance days match the PDF (36/43/59/52).",
+      "terms": [
+        {
+          "name": "Term 1 - Autumn",
+          "start": "2027-08-19",
+          "end": "2027-10-07"
+        },
+        {
+          "name": "Term 2 - Winter",
+          "start": "2027-10-21",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Term 3 - Spring (part 1)",
+          "start": "2028-01-05",
+          "end": "2028-02-10"
+        },
+        {
+          "name": "Term 3 - Spring (part 2)",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4 - Summer",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-08",
+          "end": "2027-10-20",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-23",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid-term holiday",
+          "start": "2028-02-11",
+          "end": "2028-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-26",
+          "name": "Mid-term holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-11-29",
+          "name": "Mid-term holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-04-28",
+          "name": "Mid-term holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Mid-term holiday",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.cne-siar.gov.uk/education-and-learning/schools/school-holiday-and-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "0b2ac727c7abfe3e82dfbe5aac9ea3bdef6e9e4e8280ce6e8b90131803e7024b"
+      }
+    }
+  ]
+}

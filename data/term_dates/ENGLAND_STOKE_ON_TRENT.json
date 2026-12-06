@@ -1,0 +1,238 @@
+{
+  "authority": "ENGLAND_STOKE_ON_TRENT",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "One page per term: Autumn from this URL (hash is of this page); Spring and Summer 2027 from /2 and /3 on the same site, fetched 2026-12-05. The Spring 2027 page has a typo in the Easter holiday (\"Friday 26 March 25 to Friday 9 April\"); read as Friday 26 March.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-09-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.stoke.gov.uk/info/20007/schools_and_education/22/term_dates",
+        "retrieved": "2026-12-05",
+        "sha256": "54609c080f1980a555738cc209af0d112e3efafbc8fe4ec6af9232c0783278f8"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Autumn 2027 from this URL (hash is of this page); Spring and Summer 2028 from /5 and /6 on the same site, fetched 2026-12-05.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-09-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.stoke.gov.uk/info/20007/schools_and_education/22/term_dates/4",
+        "retrieved": "2026-12-05",
+        "sha256": "a93db5f95d873fed0718fb41a78f7563b017ff3c7f7d3041953530af970d08d4"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Verified in a browser on 2026-12-05. Pages /7, /8 and /9 on the same site (Autumn 2028 to Summer 2029); not in the register, so no hash. The summer half term is published as Tuesday 29 May to Friday 1 June 2029, with Monday 28 May listed separately as a bank holiday. Summer 2029 holiday not yet published.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-04",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-21"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-08",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2028-12-22",
+          "end": "2029-01-05"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2029-03-30",
+          "end": "2029-04-13"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2029-05-29",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.stoke.gov.uk/info/20007/schools_and_education/22/term_dates/7",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

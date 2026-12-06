@@ -1,0 +1,1555 @@
+[
+  {
+    "id": "SCOTLAND_ABERDEEN",
+    "country": "scotland",
+    "name": "Aberdeen City Council",
+    "place_name": "Aberdeen",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000033",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Aberdeen City Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.aberdeencity.gov.uk/Council-Services/education-childcare-and-young-people/school-term-and-holiday-dates/",
+        "publisher": "Aberdeen City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "js",
+        "notes": "Single-page app: plain HTTP returns only an empty shell ('You need to enable JavaScript'); dates render after JS. Term-by-term list with in-service days inline."
+      },
+      {
+        "url": "https://www.aberdeencity.gov.uk/Council-Services/education-childcare-and-young-people/school-term-and-holiday-dates/information/school-term-and-holiday-dates-2027-2030/",
+        "publisher": "Aberdeen City Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "js",
+        "notes": "Despite the '2027 - 2030' title it lists 2028-29 and 2029-30."
+      }
+    ],
+    "notes": "One calendar for all schools, with named exceptions inline: four schools used as polling stations take their May 2027 additional in-service day on 6 May instead of 5 May. Includes a September holiday weekend."
+  },
+  {
+    "id": "SCOTLAND_ABERDEENSHIRE",
+    "country": "scotland",
+    "name": "Aberdeenshire Council",
+    "place_name": "Aberdeenshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000034",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Aberdeenshire Council schools; local holidays differ between schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://online.aberdeenshire.gov.uk/schooltermdates",
+        "publisher": "Aberdeenshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Default view is term dates without local holidays; a school dropdown shows each school's full list including its local holidays."
+      },
+      {
+        "url": "https://online.aberdeenshire.gov.uk/schooltermdates/SchoolTerm/DownloadCalendar?year=08%2F01%2F2026%2000%3A00%3A00",
+        "publisher": "Aberdeenshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Appears to carry the authority-wide dates only. The year parameter is 1 August of the session's first year; change it for other years."
+      },
+      {
+        "url": "https://online.aberdeenshire.gov.uk/schooltermdates/SchoolTerm/DownloadCalendar?year=08%2F01%2F2027%2000%3A00%3A00",
+        "publisher": "Aberdeenshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Common term/holiday/in-service dates for all schools, plus local holidays that vary by school (per-school view on the same page). The page states the local holidays differ between schools, so per-school sources are needed for exact closure days."
+  },
+  {
+    "id": "SCOTLAND_ANGUS",
+    "country": "scotland",
+    "name": "Angus Council",
+    "place_name": "Angus",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000041",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Angus Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.angus.gov.uk/schools_and_young_people/school_terms_and_holidays",
+        "publisher": "Angus Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. The mygov.scot link /schools_and_young_people/school_holidays redirects here. In-service days listed inline per term."
+      },
+      {
+        "url": "https://calendar.google.com/calendar/ical/cae3e5ff231c90d1389168142faad3c57b4ef72b14e452521098553cca86b991%40group.calendar.google.com/public/basic.ics",
+        "publisher": "Angus Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Public Google Calendar feed linked from the council page as 'Import 2026-27 school holidays iCalendar file'; plain fetch works."
+      },
+      {
+        "url": "https://calendar.google.com/calendar/ical/2744887e3d06d44e506c2a7ffc6fbe109a423e6274428ab88aa8e4c2d6997a5e%40group.calendar.google.com/public/basic.ics",
+        "publisher": "Angus Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Linked from the council page as the 2027-28 iCalendar file."
+      }
+    ],
+    "notes": "Council.gov.uk pages are behind Cloudflare, but the linked Google Calendar feeds are plain-fetchable and are the practical scrape target. 2026-27 includes 'additional in service day' entries (16 Feb and 6 May 2027). Council is consulting on 2028-31 dates."
+  },
+  {
+    "id": "SCOTLAND_ARGYLL_AND_BUTE",
+    "country": "scotland",
+    "name": "Argyll and Bute Council",
+    "place_name": "Argyll and Bute",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000035",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All schools in all areas of Argyll and Bute.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.argyll-bute.gov.uk/education-and-learning/schools/school-holidays-2026-2027",
+        "publisher": "Argyll and Bute Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-by-month list; in-service days inline."
+      },
+      {
+        "url": "https://www.argyll-bute.gov.uk/education-and-learning/schools/school-holidays-2027-2028",
+        "publisher": "Argyll and Bute Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.argyll-bute.gov.uk/sites/default/files/2026-11/School%20Holidays%202026-27_updated_0.pdf",
+        "publisher": "Argyll and Bute Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Printable version, updated Nov 2026; URL is per-version and will change."
+      }
+    ],
+    "notes": "Landing page https://www.argyll-bute.gov.uk/education-and-learning/schools/school-holidays (redirected from mygov.scot's link) only links to per-year pages (2026-27, 2027-28, 2028-29). Pages say the dates are for all areas of Argyll and Bute; no separate island calendars found."
+  },
+  {
+    "id": "SCOTLAND_CLACKMANNANSHIRE",
+    "country": "scotland",
+    "name": "Clackmannanshire Council",
+    "place_name": "Clackmannanshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000005",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Clackmannanshire Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.clacks.gov.uk/learning/schooltermdates/",
+        "publisher": "Clackmannanshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Stable URL shows the current session; later years on sibling pages."
+      },
+      {
+        "url": "https://www.clacks.gov.uk/learning/schooltermdates2728/",
+        "publisher": "Clackmannanshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per-year URL pattern schooltermdatesYYYY; 2028/29 page also linked."
+      }
+    ],
+    "notes": "Page states the fixed rule behind the pattern (e.g. Easter holiday = first Monday in April for two weeks). Staff development days inline."
+  },
+  {
+    "id": "SCOTLAND_DUMFRIES_AND_GALLOWAY",
+    "country": "scotland",
+    "name": "Dumfries and Galloway Council",
+    "place_name": "Dumfries and Galloway",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000006",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Dumfries and Galloway Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.dumfriesandgalloway.gov.uk/schools-learning/schools/school-term-holiday-dates",
+        "publisher": "Dumfries and Galloway Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Guide page; first section is the current school year."
+      },
+      {
+        "url": "https://www.dumfriesandgalloway.gov.uk/schools-learning/schools/school-term-holiday-dates/2027-2028-school-year",
+        "publisher": "Dumfries and Galloway Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Council moved domain from dumgal.gov.uk to dumfriesandgalloway.gov.uk; old links 404. No PDF or.ics found."
+  },
+  {
+    "id": "SCOTLAND_DUNDEE",
+    "country": "scotland",
+    "name": "Dundee City Council",
+    "place_name": "Dundee",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000042",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Dundee City Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.dundeecity.gov.uk/service-area/children-and-families-service/education/school-term-dates",
+        "publisher": "Dundee City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per academic year, per term; in-service days inline."
+      }
+    ],
+    "notes": "Only one official publication found (no PDF or.ics)."
+  },
+  {
+    "id": "SCOTLAND_EAST_AYRSHIRE",
+    "country": "scotland",
+    "name": "East Ayrshire Council",
+    "place_name": "East Ayrshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000008",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All East Ayrshire Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.east-ayrshire.gov.uk/EducationAndLearning/SchoolHolidays.aspx",
+        "publisher": "East Ayrshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-by-month tables, in-service days inline."
+      },
+      {
+        "url": "https://www.east-ayrshire.gov.uk/Resources/PDF/S/school-holidays-2026-27.pdf",
+        "publisher": "East Ayrshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.east-ayrshire.gov.uk/Resources/PDF/S/school-holidays-2027-28.pdf",
+        "publisher": "East Ayrshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "September local holiday is tied to the Ayr Gold Cup weekend and marked 'subject to change'."
+  },
+  {
+    "id": "SCOTLAND_EAST_DUNBARTONSHIRE",
+    "country": "scotland",
+    "name": "East Dunbartonshire Council",
+    "place_name": "East Dunbartonshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000045",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All East Dunbartonshire Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/primary-secondary-and-early-years-education/school-holidays/",
+        "publisher": "East Dunbartonshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Tables by month; dates in rows omit the year (taken from the month heading)."
+      },
+      {
+        "url": "https://www.eastdunbarton.gov.uk/media/ncmpc4ll/school-holidays-26-27.ics",
+        "publisher": "East Dunbartonshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.eastdunbarton.gov.uk/media/2b5jwhnk/school-holidays-27-28.ics",
+        "publisher": "East Dunbartonshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Media URLs contain random ids; re-discover from the page each year."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "SCOTLAND_EAST_LOTHIAN",
+    "country": "scotland",
+    "name": "East Lothian Council",
+    "place_name": "East Lothian",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000010",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All East Lothian Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.eastlothian.gov.uk/children-families-and-education/schools-and-learning/school-term-dates",
+        "publisher": "East Lothian Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Current session; later years on sub-pages."
+      },
+      {
+        "url": "https://www.eastlothian.gov.uk/children-families-and-education/schools-and-learning/school-term-dates/school-term-dates-2027-2028",
+        "publisher": "East Lothian Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "A 2028-29 sub-page also exists."
+      },
+      {
+        "url": "https://www.eastlothian.gov.uk/sites/default/files/2026-12/Revised%20word%20format%20-%20session%20dates%202026-2027%20-%20dated%201%20Dec%202026.pdf",
+        "publisher": "East Lothian Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Revised 1 Dec 2026; per-version URL."
+      }
+    ],
+    "notes": "2026-27 revised 1 Dec 2026 to add two in-service days (23 Feb and 25 May 2027) 'following a request from Scottish Government to all councils'. Two additional in-service days were added to 2026-27 in late 2026 after a Scottish Government request to all councils (national implementation of the revised curriculum); re-check dates edited around Nov-Dec 2026."
+  },
+  {
+    "id": "SCOTLAND_EAST_RENFREWSHIRE",
+    "country": "scotland",
+    "name": "East Renfrewshire Council",
+    "place_name": "East Renfrewshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000011",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "East Renfrewshire Council schools; Calderwood Lodge has its own holiday dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.eastrenfrewshire.gov.uk/school-holidays",
+        "publisher": "East Renfrewshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. Dates are in accordions (present in the HTML); rows give weekday and day without year."
+      },
+      {
+        "url": "https://www.eastrenfrewshire.gov.uk/media/11553/School-Holidays-2026-to-2027/pdf/School_Holidays_2026_2027_Final.pdf",
+        "publisher": "East Renfrewshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "Also behind Cloudflare."
+      },
+      {
+        "url": "https://www.eastrenfrewshire.gov.uk/media/12589/School-Holidays-2027-to-2028/pdf/School_Holidays_27_28_Final.pdf",
+        "publisher": "East Renfrewshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": ""
+      }
+    ],
+    "notes": "Calderwood Lodge (Jewish denominational primary) has separate holiday dates on its own council page (/calderwood-lodge-school-holidays, not vetted here)."
+  },
+  {
+    "id": "SCOTLAND_EDINBURGH",
+    "country": "scotland",
+    "name": "The City of Edinburgh Council",
+    "place_name": "Edinburgh",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000036",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All City of Edinburgh Council schools; schools set their own start and finish times.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.edinburgh.gov.uk/schools/term-dates",
+        "publisher": "The City of Edinburgh Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Paged guide: /schools/term-dates (2026/27), /2 (2027/28), /3 (2028/29)."
+      },
+      {
+        "url": "https://www.edinburgh.gov.uk/schools/term-dates/2",
+        "publisher": "The City of Edinburgh Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.edinburgh.gov.uk/downloads/file/34530/school-term-dates-2026-27",
+        "publisher": "The City of Edinburgh Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "PDF is encrypted (AES); downloads fine but text extraction needs a decrypting PDF library."
+      },
+      {
+        "url": "https://www.edinburgh.gov.uk/downloads/file/40106/school-term-dates-27-28",
+        "publisher": "The City of Edinburgh Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Mid-term breaks and local holidays (Victoria Day, Edinburgh Spring Holiday) are listed inline. The mygov.scot link (/schools/term-dates/1) also works."
+  },
+  {
+    "id": "SCOTLAND_FALKIRK",
+    "country": "scotland",
+    "name": "Falkirk Council",
+    "place_name": "Falkirk",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000014",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Falkirk Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://events.falkirk.gov.uk/schools",
+        "publisher": "Falkirk Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Events-calendar site; past terms drop off (on 2026-12-05 the 2026-27 autumn term was no longer listed). Each term/holiday is also an /event/<id> page."
+      },
+      {
+        "url": "https://events.falkirk.gov.uk/ics/schools",
+        "publisher": "Falkirk Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2024-25",
+          "2025-26",
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Subscription feed (also offered as webcal://); keeps past events, so it is the better scrape target."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "SCOTLAND_FIFE",
+    "country": "scotland",
+    "name": "Fife Council",
+    "place_name": "Fife",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000047",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Fife Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.fife.gov.uk/closures/school-holidays,-term,-and-closure-dates",
+        "publisher": "Fife Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. Separate tables per year for holidays, in-service days and term dates."
+      }
+    ],
+    "notes": "The 'Add to calendar'/'Download all'.ics buttons generate files client-side (no URL), so no second source exists. Old /kb/docs/articles/.. URLs are dead."
+  },
+  {
+    "id": "SCOTLAND_GLASGOW",
+    "country": "scotland",
+    "name": "Glasgow City Council",
+    "place_name": "Glasgow",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000049",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Glasgow City Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.glasgow.gov.uk/article/4276/School-Term-Dates",
+        "publisher": "Glasgow City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. Dates are in collapsed accordions (in the HTML)."
+      }
+    ],
+    "notes": "Only one official publication found. 2026-27 includes an in-service day on 6 May 2027 'to coincide with elections, but may be subject to change'."
+  },
+  {
+    "id": "SCOTLAND_HIGHLAND",
+    "country": "scotland",
+    "name": "The Highland Council",
+    "place_name": "Highland",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000017",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Highland Council schools; dates may be subject to change.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.highland.gov.uk/schools/school-term-dates/2",
+        "publisher": "The Highland Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Paged guide: /schools/school-term-dates (summary of next holidays only), /2 (2026/27), /3 (2027/28). Dates in text omit the year."
+      },
+      {
+        "url": "https://www.highland.gov.uk/schools/school-term-dates/3",
+        "publisher": "The Highland Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.highland.gov.uk/downloads/file/55/icalendar-school-calendar-2026-2027",
+        "publisher": "The Highland Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.highland.gov.uk/downloads/file/6850/icalendar-school-calendar-2027-2028",
+        "publisher": "The Highland Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.highland.gov.uk/downloads/file/54/printable-school-calendar-2026-2027",
+        "publisher": "The Highland Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid."
+      }
+    ],
+    "notes": "Single calendar for the whole council area, islands (Skye etc.) included; no separate island dates found. Files are listed at /downloads/download/25/school-calendars."
+  },
+  {
+    "id": "SCOTLAND_INVERCLYDE",
+    "country": "scotland",
+    "name": "Inverclyde Council",
+    "place_name": "Inverclyde",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000018",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Inverclyde Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.inverclyde.gov.uk/education-and-learning/schools/schools-holidays",
+        "publisher": "Inverclyde Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-by-month list."
+      },
+      {
+        "url": "https://www.inverclyde.gov.uk/assets/attach/21043/2026_2027-Calendar-Amended-23.11.26-to-inc-CIC-2-days-.pdf",
+        "publisher": "Inverclyde Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid amended 23 Nov 2026; per-version URL."
+      },
+      {
+        "url": "https://www.inverclyde.gov.uk/assets/attach/20736/2027_2028-Calendar.pdf",
+        "publisher": "Inverclyde Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Two additional in-service days were added to 2026-27 in late 2026 after a Scottish Government request to all councils (national implementation of the revised curriculum); re-check dates edited around Nov-Dec 2026."
+  },
+  {
+    "id": "SCOTLAND_MIDLOTHIAN",
+    "country": "scotland",
+    "name": "Midlothian Council",
+    "place_name": "Midlothian",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000019",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Midlothian Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.midlothian.gov.uk/info/878/schools/2/school_term_dates_and_holidays",
+        "publisher": "Midlothian Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Paged: /2 is 2027/28, /3 is 2028/29."
+      },
+      {
+        "url": "https://www.midlothian.gov.uk/info/878/schools/2/school_term_dates_and_holidays/2",
+        "publisher": "Midlothian Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.midlothian.gov.uk/download/downloads/id/5198/2026-27_school_term_dates_calendar_for_print.pdf",
+        "publisher": "Midlothian Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid."
+      },
+      {
+        "url": "https://www.midlothian.gov.uk/download/downloads/id/5200/ical_import_school_term_dates_20252026_and_20262027.ics",
+        "publisher": "Midlothian Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2025-26",
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "The page links /downloads/file/5200/.. which is an HTML download page; this is the direct file."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "SCOTLAND_MORAY",
+    "country": "scotland",
+    "name": "The Moray Council",
+    "place_name": "Moray",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000020",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Moray Council schools; one occasional day per Associated School Group.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.moray.gov.uk/learning-and-education/schools/school-term-dates-and-holidays/",
+        "publisher": "The Moray Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "In-service closures inline."
+      },
+      {
+        "url": "https://www.moray.gov.uk/media/l53hey55/school-term-holiday-dates-2026-2029-updated-1-dec-26.pdf",
+        "publisher": "The Moray Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Revised 1 Dec 2026; text layer not readable with a naive parser (embedded CID fonts); per-version URL."
+      }
+    ],
+    "notes": "Plus one occasional holiday per Associated School Group (Buckie, Elgin, Forres, Keith, Lossiemouth, Milne's, Speyside), listed in the PDF. PDF notes '2 additional In-Service days for session 2026/27 have been granted to all schools in Scotland'."
+  },
+  {
+    "id": "SCOTLAND_NA_H_EILEANAN_SIAR",
+    "country": "scotland",
+    "name": "Comhairle nan Eilean Siar",
+    "place_name": "Na h-Eileanan Siar",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000013",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Comhairle nan Eilean Siar schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.cne-siar.gov.uk/education-and-learning/schools/school-holiday-and-term-dates",
+        "publisher": "Comhairle nan Eilean Siar",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per-term lists; in-service and mid-term holidays inline."
+      },
+      {
+        "url": "https://www.cne-siar.gov.uk/sites/default/files/2025-11/School_Term_Dates__Mid-Term_Holidays_2026-27.pdf",
+        "publisher": "Comhairle nan Eilean Siar",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.cne-siar.gov.uk/sites/default/files/2026-11/School_Term_Dates__Mid-Term_Holidays_2027-28.pdf",
+        "publisher": "Comhairle nan Eilean Siar",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "One calendar for all islands, but some teacher in-service days are centre-based by area (e.g. 2027-28: Uist and Barra one day, Lewis and Harris the next); pupil dates are common. Page also lists the National Mod dates."
+  },
+  {
+    "id": "SCOTLAND_NORTH_AYRSHIRE",
+    "country": "scotland",
+    "name": "North Ayrshire Council",
+    "place_name": "North Ayrshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000021",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "North Ayrshire Council schools outside its listed areas: the mainland and Cumbrae (Arran: SCOTLAND_NORTH_AYRSHIRE_ARRAN).",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.north-ayrshire.gov.uk/education-and-learning/school-term-dates",
+        "publisher": "North Ayrshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "js",
+        "notes": "Dates render client-side; the 2026-27 tables only list dates from Dec 2026 onward (past entries removed)."
+      },
+      {
+        "url": "https://www.north-ayrshire.gov.uk/Calendar-files/all-schools-except-arran-2026-2027.ics",
+        "publisher": "North Ayrshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Mainland and Cumbrae schools."
+      },
+      {
+        "url": "https://www.north-ayrshire.gov.uk/Calendar-files/school-dates-2027-2028.ics",
+        "publisher": "North Ayrshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "All schools."
+      },
+      {
+        "url": "https://www.north-ayrshire.gov.uk/Document-library/print-school-holidays-26-27-all-except-arran.pdf",
+        "publisher": "North Ayrshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Colour-coded grid plus text list; text layer poor."
+      },
+      {
+        "url": "https://www.north-ayrshire.gov.uk/Document-library/school-holidays-2027-2028-all-schools.pdf",
+        "publisher": "North Ayrshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Arran schools had their own calendar in 2026-27 and are a separate calendar area, SCOTLAND_NORTH_AYRSHIRE_ARRAN; from 2027-28 all schools share one calendar (with an earlier August return and a two-week October break). The.ics files are the best scrape target."
+  },
+  {
+    "id": "SCOTLAND_NORTH_AYRSHIRE_ARRAN",
+    "country": "scotland",
+    "name": "North Ayrshire Council (Arran schools)",
+    "place_name": "Isle of Arran",
+    "authority_type": "calendar_area",
+    "region": null,
+    "gss_code": "S12000021",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "North Ayrshire schools on the Isle of Arran.",
+    "pending_changes": null,
+    "parent": "SCOTLAND_NORTH_AYRSHIRE",
+    "sources": [
+      {
+        "url": "https://www.north-ayrshire.gov.uk/Document-library/print-school-holidays-26-27-arran.pdf",
+        "publisher": "North Ayrshire Council",
+        "origin": "authority",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.north-ayrshire.gov.uk/education-and-learning/school-term-dates",
+        "publisher": "North Ayrshire Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "js",
+        "notes": "Dates render client-side; the 2026-27 tables only list dates from Dec 2026 onward (past entries removed). Shared with SCOTLAND_NORTH_AYRSHIRE."
+      },
+      {
+        "url": "https://www.north-ayrshire.gov.uk/Calendar-files/arran-school-dates-2026-2027.ics",
+        "publisher": "North Ayrshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Arran schools."
+      }
+    ],
+    "notes": "A calendar area of North Ayrshire Council. Arran schools followed their own calendar in 2026-27; in any year not held here they follow SCOTLAND_NORTH_AYRSHIRE (the council's own dates are inherited), e.g. 2027-28 onwards, when all North Ayrshire schools share one calendar."
+  },
+  {
+    "id": "SCOTLAND_NORTH_LANARKSHIRE",
+    "country": "scotland",
+    "name": "North Lanarkshire Council",
+    "place_name": "North Lanarkshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000050",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All North Lanarkshire Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.northlanarkshire.gov.uk/schools-and-learning/school-holidays-and-term-dates",
+        "publisher": "North Lanarkshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Month-by-month accordions (in the HTML); in-service days inline."
+      }
+    ],
+    "notes": "Only one official publication found. May 2027 in-service day coincides with the elections."
+  },
+  {
+    "id": "SCOTLAND_ORKNEY_ISLANDS",
+    "country": "scotland",
+    "name": "Orkney Islands Council",
+    "place_name": "Orkney Islands",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000023",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Orkney Islands Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.orkney.gov.uk/schools-and-learning/schools/about-our-schools",
+        "publisher": "Orkney Islands Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Dates in the 'Orkney schools calendar' section; page also shows an AI-generated summary of the PDF, so prefer the term list itself."
+      },
+      {
+        "url": "https://www.orkney.gov.uk/uploads/documents/Schools-and-learning/Attachments/school-calendar-2026-2027-final.pdf",
+        "publisher": "Orkney Islands Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Also published as plain text at https://www.orkney.gov.uk/documents/school-calendar-2026-2027/html."
+      },
+      {
+        "url": "https://www.orkney.gov.uk/uploads/documents/Schools-and-learning/Attachments/Schools-Calendar-2027-2030.pdf",
+        "publisher": "Orkney Islands Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grids."
+      }
+    ],
+    "notes": "One calendar for all isles schools. The council's events calendar (/calendar) also carries term and in-service entries. Two-week October holiday runs to a Tuesday because of in-service days."
+  },
+  {
+    "id": "SCOTLAND_PERTH_AND_KINROSS",
+    "country": "scotland",
+    "name": "Perth & Kinross Council",
+    "place_name": "Perth and Kinross",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000048",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Perth & Kinross Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.pkc.gov.uk/schoolholiday",
+        "publisher": "Perth & Kinross Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Short URL; in-service days inline."
+      }
+    ],
+    "notes": "Only one official publication found (no PDF or.ics)."
+  },
+  {
+    "id": "SCOTLAND_RENFREWSHIRE",
+    "country": "scotland",
+    "name": "Renfrewshire Council",
+    "place_name": "Renfrewshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000038",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Renfrewshire Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.renfrewshire.gov.uk/education-schools-and-adult-learning/school-term-dates-and-holidays",
+        "publisher": "Renfrewshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Tables per term; in-service days inline. Page shows last-revised date (4 Dec 2026)."
+      }
+    ],
+    "notes": "Only one official publication found. Old /article/.. URLs are dead."
+  },
+  {
+    "id": "SCOTLAND_SCOTTISH_BORDERS",
+    "country": "scotland",
+    "name": "Scottish Borders Council",
+    "place_name": "Scottish Borders",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000026",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Scottish Borders Council schools, plus one casual holiday per cluster.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.scotborders.gov.uk/schools-learning/term-holiday-closure-dates/2",
+        "publisher": "Scottish Borders Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Paged guide; page 1 still shows 2025-26, /2 is 2026-27, /3 2027-28, /4 2028-29."
+      },
+      {
+        "url": "https://www.scotborders.gov.uk/schools-learning/term-holiday-closure-dates/3",
+        "publisher": "Scottish Borders Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Common dates plus one casual holiday per cluster (Berwickshire, Cheviot, Earlston, Eyemouth, Galashiels, Hawick, Selkirk, Peebles), often tied to the local Common Riding or festival, so closure days differ by school cluster. The landing URL (mygov.scot link) was still on 2025-26 on 2026-12-05."
+  },
+  {
+    "id": "SCOTLAND_SHETLAND_ISLANDS",
+    "country": "scotland",
+    "name": "Shetland Islands Council",
+    "place_name": "Shetland Islands",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000027",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Shetland Islands Council schools; one floating day set by each school cluster.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.shetland.gov.uk/schools/term-dates",
+        "publisher": "Shetland Islands Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Paged: /2 is 2027/28."
+      },
+      {
+        "url": "https://www.shetland.gov.uk/schools/term-dates/2",
+        "publisher": "Shetland Islands Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "One floating day set by schools within their clusters with Parent Councils, so not in the council list. Term dates, occasional holidays and in-service days are separate lists."
+  },
+  {
+    "id": "SCOTLAND_SOUTH_AYRSHIRE",
+    "country": "scotland",
+    "name": "South Ayrshire Council",
+    "place_name": "South Ayrshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000028",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "South Ayrshire Council controlled schools (primary, secondary, early years centres, special schools).",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.south-ayrshire.gov.uk/school-holidays/",
+        "publisher": "South Ayrshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser."
+      },
+      {
+        "url": "https://www.south-ayrshire.gov.uk/media/18301/school-holidays/iCal/school-holidays2026.ics",
+        "publisher": "South Ayrshire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "Behind Cloudflare too; read in a browser (calendar feed)."
+      }
+    ],
+    "notes": "Early years centres share the page and dates."
+  },
+  {
+    "id": "SCOTLAND_SOUTH_LANARKSHIRE",
+    "country": "scotland",
+    "name": "South Lanarkshire Council",
+    "place_name": "South Lanarkshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000029",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All South Lanarkshire Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.southlanarkshire.gov.uk/secondary-school-information/school-holidays",
+        "publisher": "South Lanarkshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Despite the 'secondary-school-information' path the dates are for all schools. Paged: /2 is 2027/28."
+      },
+      {
+        "url": "https://www.southlanarkshire.gov.uk/secondary-school-information/school-holidays/2",
+        "publisher": "South Lanarkshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Page records the committee approval date for each year. Dates in rows omit the year (taken from month headings)."
+  },
+  {
+    "id": "SCOTLAND_STIRLING",
+    "country": "scotland",
+    "name": "Stirling Council",
+    "place_name": "Stirling",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000030",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All Stirling Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.stirling.gov.uk/schools-and-learning/schools/school-term-dates-and-holidays/",
+        "publisher": "Stirling Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Staff development days and local holidays listed per term."
+      },
+      {
+        "url": "https://www.stirling.gov.uk/media/mwtjysel/school-term-dates-2026-2027.pdf",
+        "publisher": "Stirling Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Linked from the 'Printable school term dates and holidays for 2026-2027' page."
+      }
+    ],
+    "notes": "Page states the fixed pattern rules (e.g. Easter holiday = first Monday in April for two weeks)."
+  },
+  {
+    "id": "SCOTLAND_WEST_DUNBARTONSHIRE",
+    "country": "scotland",
+    "name": "West Dunbartonshire Council",
+    "place_name": "West Dunbartonshire",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000039",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "All West Dunbartonshire Council schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.west-dunbarton.gov.uk/schools-and-learning/schools/term-dates/term-date-202627",
+        "publisher": "West Dunbartonshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Asterisks mark in-service days. Landing page /schools-and-learning/schools/term-dates links per-year pages."
+      },
+      {
+        "url": "https://www.west-dunbarton.gov.uk/schools-and-learning/schools/term-dates/term-dates-202728",
+        "publisher": "West Dunbartonshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Slug pattern is inconsistent between years (term-date- vs term-dates-)."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "SCOTLAND_WEST_LOTHIAN",
+    "country": "scotland",
+    "name": "West Lothian Council",
+    "place_name": "West Lothian",
+    "authority_type": "council_area",
+    "region": null,
+    "gss_code": "S12000040",
+    "dfe_la_code": null,
+    "dates_set_by": "authority",
+    "scope": "West Lothian Council primary and secondary schools; early learning and childcare dates differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.westlothian.gov.uk/article/85997/School-Terms-and-Holidays-2026-2027",
+        "publisher": "West Lothian Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Landing pages /schoolholidays and /school-holidays link per-year articles."
+      },
+      {
+        "url": "https://www.westlothian.gov.uk/article/89271/School-Terms-and-Holidays-2027-2028",
+        "publisher": "West Lothian Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.westlothian.gov.uk/media/66812/Term-Time-Calendar-2026-2027/pdf/School_Session_Dates_Calendar_2026-2027.pdf?m=1750766270810",
+        "publisher": "West Lothian Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid."
+      }
+    ],
+    "notes": "Early learning and childcare (50-week establishments) have separate dates; 38-week establishments follow the school dates."
+  }
+]

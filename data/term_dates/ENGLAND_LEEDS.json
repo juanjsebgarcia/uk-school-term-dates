@@ -1,0 +1,165 @@
+{
+  "authority": "ENGLAND_LEEDS",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn term (first half)",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn term (second half)",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring term (first half)",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring term (second half)",
+          "start": "2027-02-22",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer term (first half)",
+          "start": "2027-04-19",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer term (second half)",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-04-05",
+          "end": "2027-04-16"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2027-07-23",
+          "end": "2027-09-03"
+        }
+      ],
+      "source": {
+        "url": "https://www.leeds.gov.uk/schools-and-education/school-holidays-and-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "d7e6cfad343af16fbe6d983c1c4358abb35abdd746a411485f6b67a7d03774d6"
+      },
+      "notes": "Source dates carry no year; years taken from the section headings. Leeds fixes Easter to the first two full weeks of April, so the Easter bank holidays can fall in term time (bank holidays are not listed here). Each school is closed for 5 training days (not listed). Academies, free, foundation and voluntary-aided schools may differ. The Easter bank holidays (Friday 26 March to Monday 29 March 2027) fall inside Spring term (second half). Cross-checked against the Child Friendly Leeds page (cfl.leeds.gov.uk): agrees."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn term (first half)",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn term (second half)",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring term (first half)",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring term (second half)",
+          "start": "2028-02-28",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer term (first half)",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer term (second half)",
+          "start": "2028-06-05",
+          "end": "2028-07-26"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2028-07-27",
+          "end": "2028-09-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.leeds.gov.uk/schools-and-education/school-holidays-and-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "d7e6cfad343af16fbe6d983c1c4358abb35abdd746a411485f6b67a7d03774d6"
+      },
+      "notes": "Source dates carry no year; years taken from the section headings. Leeds fixes Easter to the first two full weeks of April, so the Easter bank holidays can fall in term time (bank holidays are not listed here). Each school is closed for 5 training days (not listed). Academies, free, foundation and voluntary-aided schools may differ."
+    }
+  ]
+}

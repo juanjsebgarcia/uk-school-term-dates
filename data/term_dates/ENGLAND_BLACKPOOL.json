@@ -1,0 +1,225 @@
+{
+  "authority": "ENGLAND_BLACKPOOL",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "start": "2026-10-26",
+          "end": "2026-10-30",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-01",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half term",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer half term",
+          "start": "2027-05-31",
+          "end": "2027-06-04",
+          "kind": "half_term"
+        },
+        {
+          "name": "Summer holiday",
+          "start": "2027-07-22",
+          "end": "2027-08-31",
+          "kind": "summer"
+        }
+      ],
+      "closures": [],
+      "source": {
+        "url": "https://www.blackpool.gov.uk/residents/education-and-schools/blackpool-schools/school-dates",
+        "retrieved": "2026-12-06"
+      },
+      "notes": "The council publishes no dates; this is the core pattern (based on Lancashire's) that its maintained schools follow, agreed by 3 maintained schools (listed in corroboration), each choosing its own 5 INSET days within it. Bispham Endowed CE Primary (voluntary controlled) states it follows this pattern but publishes a longer October break (closed 19 to 30 October 2026) and a later summer end (23 July 2027); not used.",
+      "corroboration": {
+        "basis": "Blackpool Council sets no published dates; its maintained schools publish one common core pattern.",
+        "agreed": "all holidays and term dates (framework; each school's INSET days excluded)",
+        "schools": [
+          {
+            "name": "Layton Primary School",
+            "type": "Community school",
+            "url": "https://www.layton.blackpool.sch.uk/page/?title=Term+Dates&pid=74",
+            "retrieved": "2026-12-06",
+            "sha256": "7d054b943fb176fb1fa85e99fa28cb0287025bfb0b8d68f58c3e3326d2646d09",
+            "urn": "119246",
+            "seed_code": null
+          },
+          {
+            "name": "Woodlands School",
+            "type": "Community special school",
+            "url": "http://www.woodlands.blackpool.sch.uk/Term-Dates",
+            "retrieved": "2026-12-06",
+            "sha256": "185e5cfbc1922068365b65de9044e70476ad73a55c9b63c5c5167c59d4ff046b",
+            "urn": "119871",
+            "seed_code": null
+          },
+          {
+            "name": "Kincraig Primary School",
+            "type": "Community school",
+            "url": "https://kincraig.blackpool.sch.uk/wp-content/uploads/2025/10/Core-Pattern-26-27.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "629e0b7c86ba5d3f2deb234a05db344fd883b192495c2648bc323f75bca1bffe",
+            "urn": "131414",
+            "seed_code": null
+          }
+        ]
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "start": "2027-10-25",
+          "end": "2027-10-29",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-20",
+          "end": "2028-01-03",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half term",
+          "start": "2028-02-14",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer half term",
+          "start": "2028-05-29",
+          "end": "2028-06-02",
+          "kind": "half_term"
+        }
+      ],
+      "closures": [],
+      "source": {
+        "url": "https://www.blackpool.gov.uk/residents/education-and-schools/blackpool-schools/school-dates",
+        "retrieved": "2026-12-06"
+      },
+      "notes": "The council publishes no dates; this is the core pattern (based on Lancashire's) that its maintained schools follow, agreed by 3 maintained schools (listed in corroboration), each choosing its own 5 INSET days within it. Bispham Endowed CE Primary agrees on every holiday this year.",
+      "corroboration": {
+        "basis": "Blackpool Council sets no published dates; its maintained schools publish one common core pattern.",
+        "agreed": "all holidays and term dates (framework; each school's INSET days excluded)",
+        "schools": [
+          {
+            "name": "Layton Primary School",
+            "type": "Community school",
+            "url": "https://www.layton.blackpool.sch.uk/page/?title=Term+Dates&pid=74",
+            "retrieved": "2026-12-06",
+            "sha256": "7d054b943fb176fb1fa85e99fa28cb0287025bfb0b8d68f58c3e3326d2646d09",
+            "urn": "119246",
+            "seed_code": null
+          },
+          {
+            "name": "Woodlands School",
+            "type": "Community special school",
+            "url": "http://www.woodlands.blackpool.sch.uk/Term-Dates",
+            "retrieved": "2026-12-06",
+            "sha256": "185e5cfbc1922068365b65de9044e70476ad73a55c9b63c5c5167c59d4ff046b",
+            "urn": "119871",
+            "seed_code": null
+          },
+          {
+            "name": "Kincraig Primary School",
+            "type": "Community school",
+            "url": "https://kincraig.blackpool.sch.uk/wp-content/uploads/2025/10/Core-Pattern-2027-28-.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "0e7117131ee81532b57abdeebe258da5d0198a6d238838f423e610a8b3d991c8",
+            "urn": "131414",
+            "seed_code": null
+          }
+        ]
+      }
+    }
+  ]
+}

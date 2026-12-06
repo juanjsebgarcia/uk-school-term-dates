@@ -1,0 +1,336 @@
+{
+  "authority": "SCOTLAND_ABERDEENSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "In-service days 17-18 Aug 2026 (before term) and 9-10 Feb 2027 (after the midterm holiday) fall between pupil terms. Each school also has local holidays (occasional days) that differ between schools; these are shown only in the per-school view and are not included. The page's.ics download carries the same dates.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-19",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-26",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-05",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-11",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-12",
+          "end": "2027-07-01"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas Holiday",
+          "start": "2026-12-23",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Midterm Holiday",
+          "start": "2027-02-08",
+          "end": "2027-02-08",
+          "kind": "half_term"
+        },
+        {
+          "name": "Good Friday Holiday",
+          "start": "2027-03-26",
+          "end": "2027-03-26",
+          "kind": "easter"
+        },
+        {
+          "name": "Spring Holiday",
+          "start": "2027-03-29",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer Holiday",
+          "start": "2027-07-02",
+          "end": "2027-08-20",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-11-13",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://online.aberdeenshire.gov.uk/schooltermdates",
+        "retrieved": "2026-12-05",
+        "sha256": "3454add8dd517d09011be05997c9fec4f4263900c428ff11e39597706b6a0773"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "In-service days 23-24 Aug 2027 (before term) and 15-16 Feb 2028 (after the midterm holiday) fall between pupil terms. Each school also has local holidays (occasional days) that differ between schools; these are shown only in the per-school view and are not included.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-25",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-25",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-17",
+          "end": "2028-07-06"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas Holiday",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Midterm Holiday",
+          "start": "2028-02-14",
+          "end": "2028-02-14",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring Holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-13",
+          "kind": "easter"
+        },
+        {
+          "name": "Good Friday Holiday",
+          "start": "2028-04-14",
+          "end": "2028-04-14",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer Holiday",
+          "start": "2028-07-07",
+          "end": "2028-08-18",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-12",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://online.aberdeenshire.gov.uk/schooltermdates",
+        "retrieved": "2026-12-05",
+        "sha256": "3454add8dd517d09011be05997c9fec4f4263900c428ff11e39597706b6a0773"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "In-service days 21-22 Aug 2028 and 13-14 Feb 2029 fall between pupil terms. The page says local holidays for this session will be added closer to the start of term; they will differ between schools.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2028-08-23",
+          "end": "2028-10-13"
+        },
+        {
+          "name": "Term 2",
+          "start": "2028-10-30",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2029-01-08",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2029-02-15",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Term 4",
+          "start": "2029-04-16",
+          "end": "2029-07-06"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Holiday",
+          "start": "2028-10-16",
+          "end": "2028-10-27",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas Holiday",
+          "start": "2028-12-25",
+          "end": "2029-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Midterm Holiday",
+          "start": "2029-02-12",
+          "end": "2029-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Good Friday Holiday",
+          "start": "2029-03-30",
+          "end": "2029-03-30",
+          "kind": "easter"
+        },
+        {
+          "name": "Spring Holiday",
+          "start": "2029-04-02",
+          "end": "2029-04-13",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer Holiday",
+          "start": "2029-07-09",
+          "end": "2029-08-17",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2028-11-17",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2029-05-07",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://online.aberdeenshire.gov.uk/schooltermdates",
+        "retrieved": "2026-12-05",
+        "sha256": "3454add8dd517d09011be05997c9fec4f4263900c428ff11e39597706b6a0773"
+      }
+    },
+    {
+      "academic_year": "2029-30",
+      "status": "confirmed",
+      "notes": "In-service days 20-21 Aug 2029 and 12-13 Feb 2030 fall between pupil terms. Good Friday (19 Apr 2030) and May Day (6 May 2030) holidays fall in Term 4 and are bank holidays. The page gives no summer holiday dates for 2030. Local holidays for this session not yet added; they will differ between schools.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2029-08-22",
+          "end": "2029-10-05"
+        },
+        {
+          "name": "Term 2",
+          "start": "2029-10-22",
+          "end": "2029-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2030-01-07",
+          "end": "2030-02-08"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2030-02-14",
+          "end": "2030-03-29"
+        },
+        {
+          "name": "Term 4",
+          "start": "2030-04-15",
+          "end": "2030-07-05"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Holiday",
+          "start": "2029-10-08",
+          "end": "2029-10-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas Holiday",
+          "start": "2029-12-24",
+          "end": "2030-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Midterm Holiday",
+          "start": "2030-02-11",
+          "end": "2030-02-11",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring Holiday",
+          "start": "2030-04-01",
+          "end": "2030-04-12",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2029-11-16",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://online.aberdeenshire.gov.uk/schooltermdates",
+        "retrieved": "2026-12-05",
+        "sha256": "3454add8dd517d09011be05997c9fec4f4263900c428ff11e39597706b6a0773"
+      }
+    }
+  ]
+}

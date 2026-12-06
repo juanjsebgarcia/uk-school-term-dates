@@ -1,0 +1,183 @@
+{
+  "authority": "ENGLAND_SOUTHWARK",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "start": "2026-10-26",
+          "end": "2026-10-30",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-01",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half term",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer half term",
+          "start": "2027-05-31",
+          "end": "2027-06-04",
+          "kind": "half_term"
+        }
+      ],
+      "closures": [],
+      "source": {
+        "url": "https://www.southwark.gov.uk/schools-and-education/school-term-and-holiday-dates/academic-year-2026-2027",
+        "retrieved": "2026-12-06"
+      },
+      "notes": "Council page no longer shows this year reliably (it prints spring term as starting \"Monday 5 January 2026\"); dates agreed by 4 maintained schools (listed in corroboration). The schools settle the spring start as Monday 4 January 2027 (several hold an INSET day that day, so their pupils return on Tuesday 5 January). Terms are the council's framework (2 September to 22 July, the London pattern), INSET days within it chosen by each school.",
+      "corroboration": {
+        "basis": "Southwark's 2026-27 page gives a spring term start date that does not match its weekday; four community schools publish identical 2026-27 framework dates.",
+        "agreed": "all holidays and term dates (framework; each school's INSET days excluded)",
+        "schools": [
+          {
+            "name": "Victory Primary School",
+            "type": "Community school",
+            "url": "https://victory.southwark.sch.uk/useful-information/term-dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "5d7b08f741b3602e8bbfb0ef9695ae16659e86890dce65f7cb464db35eb775c2",
+            "urn": "100815",
+            "seed_code": null
+          },
+          {
+            "name": "Brunswick Park Primary School",
+            "type": "Community school",
+            "url": "https://www.brunswickparkprimary.com/term-dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "39e1e72dc37d68563cbd1c6099b83c23038a60cef154e8b63410d02689706fe5",
+            "urn": "131843",
+            "seed_code": null
+          },
+          {
+            "name": "Oliver Goldsmith Primary School",
+            "type": "Community school",
+            "url": "https://www.olivergoldsmith.southwark.sch.uk/attendance-and-term-dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "d0e12c836f42f033e2711070db2fa6158c2d2566c0f50cb2340f6664f7d9223b",
+            "urn": "100821",
+            "seed_code": null
+          },
+          {
+            "name": "Heber Primary School",
+            "type": "Community school",
+            "url": "https://www.heberprimaryschool.com/parents/school-day-and-term-dates/",
+            "retrieved": "2026-12-06",
+            "sha256": "72d7a3d0084184c9e8524cbfc26aaa6a491d3878f861acec5cb46e755371a161",
+            "urn": "100793",
+            "seed_code": null
+          }
+        ]
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The page gives terms and half terms only.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.southwark.gov.uk/schools-and-education/school-term-and-holiday-dates/academic-year-2027-2028",
+        "retrieved": "2026-12-05",
+        "sha256": "1931cac1f3bd01234e95319f922e375353245cce7e245202e0f547cfd0056598"
+      }
+    }
+  ]
+}

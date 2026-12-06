@@ -1,0 +1,165 @@
+{
+  "authority": "ENGLAND_SOMERSET",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Published without weekday names; same on the stand-alone 2026-2027 table page. Holiday 1 is printed '23 October – 1 November', but 23 October is the last day of Term 1 (37-day count), so it is recorded from 24 October. The last holiday is labelled 'Holiday 5' a second time on the page. Holidays are given weekend to weekend.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Holiday 1",
+          "kind": "half_term",
+          "start": "2026-10-24",
+          "end": "2026-11-01"
+        },
+        {
+          "name": "Holiday 2",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-03"
+        },
+        {
+          "name": "Holiday 3",
+          "kind": "half_term",
+          "start": "2027-02-13",
+          "end": "2027-02-21"
+        },
+        {
+          "name": "Holiday 4",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-11"
+        },
+        {
+          "name": "Holiday 5",
+          "kind": "half_term",
+          "start": "2027-05-29",
+          "end": "2027-06-06"
+        },
+        {
+          "name": "Holiday 6",
+          "kind": "summer",
+          "start": "2027-07-24",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.somerset.gov.uk/children-families-and-education/school-life/school-term-dates-and-holidays/",
+        "retrieved": "2026-12-05",
+        "sha256": "141a56dab218f9d1d46f8540cde1be3dab14151e52b713973c324ddc0bfc52e6"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Published without weekday names; same on the stand-alone table page (slug '2027-2027'). Term 6 is printed '5 June – 21 July 2027'; read as 2028 (its 35-day count and the summer holiday from 24 July 2028 both fit only 2028). The last holiday is labelled 'Holiday 5' a second time.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Holiday 1",
+          "kind": "half_term",
+          "start": "2027-10-23",
+          "end": "2027-10-31"
+        },
+        {
+          "name": "Holiday 2",
+          "kind": "christmas",
+          "start": "2027-12-18",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Holiday 3",
+          "kind": "half_term",
+          "start": "2028-02-12",
+          "end": "2028-02-20"
+        },
+        {
+          "name": "Holiday 4",
+          "kind": "easter",
+          "start": "2028-04-01",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Holiday 5",
+          "kind": "half_term",
+          "start": "2028-05-27",
+          "end": "2028-06-04"
+        },
+        {
+          "name": "Holiday 6",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.somerset.gov.uk/children-families-and-education/school-life/school-term-dates-and-holidays/",
+        "retrieved": "2026-12-05",
+        "sha256": "141a56dab218f9d1d46f8540cde1be3dab14151e52b713973c324ddc0bfc52e6"
+      }
+    }
+  ]
+}

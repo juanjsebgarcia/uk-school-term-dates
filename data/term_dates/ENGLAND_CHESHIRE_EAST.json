@@ -1,0 +1,221 @@
+{
+  "authority": "ENGLAND_CHESHIRE_EAST",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas Holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Spring break",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.cheshireeast.gov.uk/schools/school_term_dates_for_cheshire.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "48bb3fc5a211cd9bed18446b5f6815018e4817c601686391da906e61991283d6"
+      },
+      "notes": "Summer holiday is given only as a start date, so it is not listed. Set for community and controlled schools and recommended to others; clusters may agree minor variations, and primary schools may add a second Whitsun week. INSET days chosen by each governing board (not listed). Cross-checked against the 2026-27 calendar PDF: agrees."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas Holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring break",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.cheshireeast.gov.uk/schools/school_term_dates_for_cheshire.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "48bb3fc5a211cd9bed18446b5f6815018e4817c601686391da906e61991283d6"
+      },
+      "notes": "Summer holiday is given only as a start date, so it is not listed. Set for community and controlled schools and recommended to others; clusters may agree minor variations, and primary schools may add a second Whitsun week. INSET days chosen by each governing board (not listed). Cross-checked against the 2027-28 calendar PDF: agrees. (Page table captions are mislabelled with earlier years; the headings were used.)"
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-04",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-11-06",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-08",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-26",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-24"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2028-10-30",
+          "end": "2028-11-03"
+        },
+        {
+          "name": "Christmas Holiday",
+          "kind": "christmas",
+          "start": "2028-12-25",
+          "end": "2029-01-05"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2029-02-19",
+          "end": "2029-02-23"
+        },
+        {
+          "name": "Spring break",
+          "kind": "easter",
+          "start": "2029-03-30",
+          "end": "2029-04-13"
+        }
+      ],
+      "source": {
+        "url": "https://www.cheshireeast.gov.uk/schools/school_term_dates_for_cheshire.aspx",
+        "retrieved": "2026-12-05",
+        "sha256": "48bb3fc5a211cd9bed18446b5f6815018e4817c601686391da906e61991283d6"
+      },
+      "notes": "Summer holiday is given only as a start date, so it is not listed. Set for community and controlled schools and recommended to others; clusters may agree minor variations, and primary schools may add a second Whitsun week. INSET days chosen by each governing board (not listed). The page gives the summer half term as \"28 May 2029 to 04 June 2029\" but also \"Open 04 June 2029 to 24 July 2029 (37 days)\"; the 37-day count includes 4 June, so Summer 2 starts 4 June, and the summer half-term holiday is left out because its end date contradicts the term start. The page recommends Monday 23 and Tuesday 24 July 2029 as INSET days (school-chosen; not listed). 2028-29 calendar PDF not cross-checked (not in the fetched sources)."
+    }
+  ]
+}

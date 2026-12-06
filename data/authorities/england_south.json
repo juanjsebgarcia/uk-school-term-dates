@@ -1,0 +1,2684 @@
+[
+  {
+    "id": "ENGLAND_BARKING_AND_DAGENHAM",
+    "country": "england",
+    "name": "London Borough of Barking and Dagenham",
+    "place_name": "Barking and Dagenham",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000002",
+    "dfe_la_code": 301,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.lbbd.gov.uk/schools-and-learning/schools-borough/school-term-dates-and-planned-closures",
+        "publisher": "London Borough of Barking and Dagenham",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Lists borough dates plus per-school INSET/closure days; links PDF calendars per year."
+      },
+      {
+        "url": "https://www.lbbd.gov.uk/sites/default/files/2025-07/LBBD%202026%20-%202027%20-%20LBBD%20term%20dates%20calendar%20-%20Final%2014%20July%202025.pdf",
+        "publisher": "London Borough of Barking and Dagenham",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid PDF."
+      },
+      {
+        "url": "https://www.lbbd.gov.uk/sites/default/files/2026-07/LBBD%20Schools%20Term%20Dates%20Calendar%202027-28%20FINAL.pdf",
+        "publisher": "London Borough of Barking and Dagenham",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid PDF."
+      }
+    ],
+    "notes": "Autumn 2026 starts Tue 1 September. The web page and the 2026-27 PDF have disagreed on the last day of autumn term (19 vs 18 December); the five non-contact days are set by schools. Per-year PDF URLs change each year. School discretion: One unallocated holiday day is left to each school.",
+    "school_discretion_days": 1
+  },
+  {
+    "id": "ENGLAND_BARNET",
+    "country": "england",
+    "name": "London Borough of Barnet",
+    "place_name": "Barnet",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000003",
+    "dfe_la_code": 302,
+    "dates_set_by": "authority",
+    "scope": "Most Barnet schools; voluntary aided, foundation, academies and free schools can set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.barnet.gov.uk/schools-and-education/school-term-and-holiday-dates",
+        "publisher": "London Borough of Barnet",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser."
+      }
+    ],
+    "notes": "Barnet differs from the common London pattern: autumn starts Tue 1 Sep 2026, spring Tue 5 Jan 2027. Per-year PDFs exist under /sites/default/files/ (e.g. 2025-07/Barnet%20Term%20Dates%202026-27_0.pdf) but are behind the same bot protection and were not verified."
+  },
+  {
+    "id": "ENGLAND_BATH_AND_NORTH_EAST_SOMERSET",
+    "country": "england",
+    "name": "Bath and North East Somerset Council",
+    "place_name": "Bath and North East Somerset",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000022",
+    "dfe_la_code": 800,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free schools, foundation and voluntary aided schools may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bathnes.gov.uk/school-term-dates",
+        "publisher": "Bath and North East Somerset Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Six-term table per academic year; links a printable PDF per year."
+      },
+      {
+        "url": "https://www.bathnes.gov.uk/sites/default/files/2026-27%20Final%20Approved%20Term%20Dates.pdf",
+        "publisher": "Bath and North East Somerset Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; per-year file, URL changes each year."
+      },
+      {
+        "url": "https://www.bathnes.gov.uk/sites/default/files/School_Term_Dates_2027-28_Final.pdf",
+        "publisher": "Bath and North East Somerset Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; per-year file."
+      }
+    ],
+    "notes": "The page calls these 'the recommended term dates across the Bath and North East Somerset area'; the council determines them for its community and VC schools by formal decision, so recorded as set. Schools choose their five INSET days within these dates. Determined dates are also on consultation pages, e.g. https://www.bathnes.gov.uk/school-term-and-holiday-dates-consultation-2027-2028 (not used as a source)."
+  },
+  {
+    "id": "ENGLAND_BEXLEY",
+    "country": "england",
+    "name": "London Borough of Bexley",
+    "place_name": "Bexley",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000004",
+    "dfe_la_code": 303,
+    "dates_set_by": "authority",
+    "scope": "Maintained schools; academies, voluntary aided and free schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bexley.gov.uk/services/schools-and-education/school-term-and-holiday-dates/school-term-dates-2026-2027",
+        "publisher": "London Borough of Bexley",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Six-term table. The parent URL../school-term-and-holiday-dates redirects to the current year's page."
+      },
+      {
+        "url": "https://www.bexley.gov.uk/services/schools-and-education/school-term-and-holiday-dates/school-term-dates-2027-2028",
+        "publisher": "London Borough of Bexley",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "One page per academic year, URL pattern school-term-dates-YYYY-YYYY. Page names schools with different half-term weeks (Birkbeck, Crook Log and Danson primaries take two weeks in October 2026)."
+  },
+  {
+    "id": "ENGLAND_BOURNEMOUTH_CHRISTCHURCH_AND_POOLE",
+    "country": "england",
+    "name": "Bournemouth, Christchurch and Poole Council",
+    "place_name": "Bournemouth, Christchurch and Poole",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000058",
+    "dfe_la_code": 839,
+    "dates_set_by": "authority",
+    "scope": "Schools following the council's dates; the page says schools can decide to operate different term dates (academies, foundation and VA schools set their own).",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bcpcouncil.gov.uk/schools-and-learning/school-term-and-holiday-dates",
+        "publisher": "Bournemouth, Christchurch and Poole Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Plain list per year ('From 2026 to 2027'); term start/end, half terms and holidays. Page <title> renders as 'Facebook' in raw HTML."
+      }
+    ],
+    "notes": "Only one official publication found; no PDF or.ics. Its 2026-27 term ends (18 Dec 2026, 21 Jul 2027) are the same as Dorset Council's."
+  },
+  {
+    "id": "ENGLAND_BRACKNELL_FOREST",
+    "country": "england",
+    "name": "Bracknell Forest Council",
+    "place_name": "Bracknell Forest",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000036",
+    "dfe_la_code": 867,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free schools, foundation and voluntary aided schools may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/term-dates",
+        "publisher": "Bracknell Forest Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "ENGLAND_BRENT",
+    "country": "england",
+    "name": "Brent Council",
+    "place_name": "Brent",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000005",
+    "dfe_la_code": 304,
+    "dates_set_by": "authority",
+    "scope": "Community schools only; other schools set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.brent.gov.uk/education-schools-and-learning/community-school-term-dates",
+        "publisher": "Brent Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses some automated requests."
+      }
+    ],
+    "notes": "Autumn 2026 starts Tue 1 September; summer 2027 ends 26 July. Brent sets 198 days of which schools must open 195."
+  },
+  {
+    "id": "ENGLAND_BRIGHTON_AND_HOVE",
+    "country": "england",
+    "name": "Brighton & Hove City Council",
+    "place_name": "Brighton and Hove",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000043",
+    "dfe_la_code": 846,
+    "dates_set_by": "authority",
+    "scope": "Community schools maintained by the council; may not apply to academies, free schools or colleges.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.brighton-hove.gov.uk/schools-and-learning/school-information-and-support/school-term-and-holiday-dates",
+        "publisher": "Brighton & Hove City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser on 2026-12-05."
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: only a 'minded-to' decision (2 unitaries for East Sussex and Brighton and Hove), representations open to 14 Dec 2026 (https://www.gov.uk/government/collections/east-sussex-and-brighton-and-hove-local-government-reorganisation). PDF calendars (sites/default/files/2026-09/School Term Dates 2026-27.pdf and 2026-04/School Term Dates 2027 to 2028_0.pdf, listed on /schools-and-learning/school-information-and-support/school-term-calendars) are behind the same Incapsula protection and their contents were not vetted."
+  },
+  {
+    "id": "ENGLAND_BRISTOL",
+    "country": "england",
+    "name": "Bristol City Council",
+    "place_name": "Bristol",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000023",
+    "dfe_la_code": 801,
+    "dates_set_by": "authority",
+    "scope": "Most state schools in Bristol; the page says academies and voluntary aided schools' dates may be different.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bristol.gov.uk/residents/schools-learning-and-early-years/school-term-and-holiday-dates",
+        "publisher": "Bristol City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Six terms listed as text per year, with a term-planner PDF per year."
+      },
+      {
+        "url": "https://www.bristol.gov.uk/files/documents/9786-bcc-school-term-dates-2026-to-2027",
+        "publisher": "Bristol City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to../file (the PDF); per-year document id."
+      },
+      {
+        "url": "https://www.bristol.gov.uk/files/documents/10979-bristol-city-council-school-term-dates-2027-to-2028",
+        "publisher": "Bristol City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to../file (the PDF); per-year document id."
+      }
+    ],
+    "notes": "GIAS names the LA 'Bristol, City of'."
+  },
+  {
+    "id": "ENGLAND_BROMLEY",
+    "country": "england",
+    "name": "London Borough of Bromley",
+    "place_name": "Bromley",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000006",
+    "dfe_la_code": 305,
+    "dates_set_by": "authority",
+    "scope": "Local authority maintained schools; academies, foundation, voluntary aided and free schools can set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.bromley.gov.uk/schools-colleges/school-term-dates/3",
+        "publisher": "London Borough of Bromley",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Multi-page guide; page /3 is 2026/27. Landing page /schools-colleges/school-term-dates shows an older year."
+      },
+      {
+        "url": "https://www.bromley.gov.uk/schools-colleges/school-term-dates/4",
+        "publisher": "London Borough of Bromley",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Page title says 2027/28 dates."
+      }
+    ],
+    "notes": "Bromley departs from the London pattern: autumn 2026 starts Wed 26 August with a two-week October half term (19-30 Oct); summer ends 23 July 2027. Page numbers in the guide shift as years are added."
+  },
+  {
+    "id": "ENGLAND_BUCKINGHAMSHIRE",
+    "country": "england",
+    "name": "Buckinghamshire Council",
+    "place_name": "Buckinghamshire",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000060",
+    "dfe_la_code": 825,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academy, voluntary aided and foundation schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.buckinghamshire.gov.uk/schools-and-learning/schools-index/school-term-dates/",
+        "publisher": "Buckinghamshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to /schools-libraries-parks/school-admissions/school-term-dates/; a table per year."
+      },
+      {
+        "url": "https://www.buckinghamshire.gov.uk/documents/41322/School_Term_Dates_2026_to_2027_PDF.pdf",
+        "publisher": "Buckinghamshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to media.buckinghamshire.gov.uk."
+      },
+      {
+        "url": "https://www.buckinghamshire.gov.uk/documents/41324/Bucks_final_term_dates_2027_2028.pdf",
+        "publisher": "Buckinghamshire Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Redirects to media.buckinghamshire.gov.uk."
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "ENGLAND_CAMDEN",
+    "country": "england",
+    "name": "Camden Council",
+    "place_name": "Camden",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000007",
+    "dfe_la_code": 202,
+    "dates_set_by": "authority",
+    "scope": "Community schools run by Camden Council; some Camden schools have different term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.camden.gov.uk/term-dates",
+        "publisher": "Camden Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. Search results indicate 2027-28 is also listed but that was not confirmed."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). Camden's Cindex directory entry (cindex.camden.gov.uk) repeats the dates but is also  refuse automated requests and was not verified."
+  },
+  {
+    "id": "ENGLAND_CITY_OF_LONDON",
+    "country": "england",
+    "name": "City of London Corporation",
+    "place_name": "City of London",
+    "authority_type": "city_of_london",
+    "region": "London",
+    "gss_code": "E09000001",
+    "dfe_la_code": 201,
+    "dates_set_by": "sole_school",
+    "scope": "The City's only state school, The Aldgate School (voluntary-aided primary); its calendar is the area's calendar.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.thealdgateschool.org/key-information-1/school-diary",
+        "publisher": "The Aldgate School",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "js",
+        "notes": ""
+      }
+    ],
+    "notes": "The City has a single state school, The Aldgate School (voluntary aided), which sets its own dates; its published calendar is used as the area's calendar.",
+    "sole_school": {
+      "name": "The Aldgate School",
+      "urn": 100000,
+      "url": "https://www.thealdgateschool.org/key-information-1/school-diary"
+    }
+  },
+  {
+    "id": "ENGLAND_CORNWALL",
+    "country": "england",
+    "name": "Cornwall Council",
+    "place_name": "Cornwall",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000052",
+    "dfe_la_code": 908,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; foundation, trust, voluntary aided schools and academies may set their own, though the dates are recommended to all schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.cornwall.gov.uk/schools-and-education/schools-and-colleges/school-term-dates-and-inset-days/",
+        "publisher": "Cornwall Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Three terms with half terms and day counts per year; links PDF and.ics per year."
+      },
+      {
+        "url": "https://www.cornwall.gov.uk/media/aivjyagd/cornwall-council-term-dates-2026-27.ics",
+        "publisher": "Cornwall Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Official iCalendar file, one per year; media id changes per file."
+      },
+      {
+        "url": "https://www.cornwall.gov.uk/media/c42hymbo/cornwall-council-term-dates-2027-28.ics",
+        "publisher": "Cornwall Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.cornwall.gov.uk/media/fp1a4cxg/term-dates-2026-27_final.pdf",
+        "publisher": "Cornwall Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.cornwall.gov.uk/media/xroaga1k/term-dates-2027-28_final.pdf",
+        "publisher": "Cornwall Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Same 2026-27 term start and end (3 Sep 2026 to 23 Jul 2027) as Torbay. Consultations run on letstalk.cornwall.gov.uk."
+  },
+  {
+    "id": "ENGLAND_CROYDON",
+    "country": "england",
+    "name": "Croydon Council",
+    "place_name": "Croydon",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000008",
+    "dfe_la_code": 306,
+    "dates_set_by": "authority",
+    "scope": "Community nursery, primary, secondary and special schools; academies, free and voluntary aided schools have similar dates but may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.croydon.gov.uk/schools-and-education/schools/school-term-and-holiday-dates",
+        "publisher": "Croydon Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "2026-27 dates inline (intro text wrongly says 'school year beginning in September 2025'); later years only as linked PDFs."
+      },
+      {
+        "url": "https://www.croydon.gov.uk/sites/default/files/2025-09/Term-dates-2026-to-2027.pdf",
+        "publisher": "Croydon Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.croydon.gov.uk/sites/default/files/2026-07/2027_28-term-dates.pdf",
+        "publisher": "Croydon Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "A 2028-29 PDF is also linked from the page."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). Web page gives the Christmas break as ending 2 January 2027, the PDF 1 January."
+  },
+  {
+    "id": "ENGLAND_DEVON",
+    "country": "england",
+    "name": "Devon County Council",
+    "place_name": "Devon",
+    "authority_type": "county",
+    "region": "South West",
+    "gss_code": "E10000008",
+    "dfe_la_code": 878,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free schools, foundation and voluntary aided schools may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.devon.gov.uk/support-schools-settings/administration-and-finance/administration/term-dates/",
+        "publisher": "Devon County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "'Setting term dates' page on the schools-support site; determined dates per year as 197 days, from which each school picks 2 occasional days and 5 INSET days."
+      }
+    ],
+    "notes": "Devon determines 197 days rather than a final 195: schools drop two occasional days themselves, so pupil dates vary by school. The public page https://www.devon.gov.uk/children-families-education/education/school-term-dates/ explains the duty but shows no dates itself; it links to the page above and to a per-school calendar finder (devon.gov.uk/schools, per-school PDFs such as termdates.php?year=2026&school=NNN), which is a further official source of per-school dates. LGR: the July 2026 decision to create 4 unitaries across Devon, Plymouth and Torbay was withdrawn into the autumn 2026 programme review; no confirmed change (https://www.gov.uk/government/collections/devon-plymouth-and-torbay-local-government-reorganisation). School discretion: Devon publishes 197 recommended days; each school drops 2 of its own choosing, so pupil dates vary at the edges.",
+    "school_discretion_days": 2
+  },
+  {
+    "id": "ENGLAND_DORSET",
+    "country": "england",
+    "name": "Dorset Council",
+    "place_name": "Dorset",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000059",
+    "dfe_la_code": 838,
+    "dates_set_by": "authority",
+    "scope": "Dorset schools generally; the page says each school chooses 5 staff development days and dates can vary (academies, foundation and VA schools may set their own).",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.dorsetcouncil.gov.uk/w/school-term-holiday-dates",
+        "publisher": "Dorset Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Tables per term (term start, half term, term end, bank holidays) per year."
+      }
+    ],
+    "notes": "The page's 'download and print' PDF links (/documents/d/guest/term-dates-2026_2027-v3-draft-for-schools and /documents/d/guest/dorset-school-term-dates-academic-year-2027-to-2028-1) returned 404 on 2026-12-05, also in a browser. Wiltshire says schools in the Mere and Tisbury area may choose Wiltshire or Dorset dates."
+  },
+  {
+    "id": "ENGLAND_EALING",
+    "country": "england",
+    "name": "Ealing Council",
+    "place_name": "Ealing",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000009",
+    "dfe_la_code": 307,
+    "dates_set_by": "authority",
+    "scope": "Community primary, high and special schools and community-maintained nurseries; academies, foundation and voluntary aided schools set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.ealing.gov.uk/info/201123/your_child_at_school/119/term_and_holiday_dates/2",
+        "publisher": "Ealing Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Multi-page document; page /2 is 2026/27, the base URL without a page number shows 2025/26."
+      },
+      {
+        "url": "https://www.ealing.gov.uk/info/201123/your_child_at_school/119/term_and_holiday_dates/3",
+        "publisher": "Ealing Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Page numbers shift as years are added; match on the page heading 'Academic year YYYY/YY'. School discretion: Schools take 3 occasional holidays of their own choosing.",
+    "school_discretion_days": 3
+  },
+  {
+    "id": "ENGLAND_EAST_SUSSEX",
+    "country": "england",
+    "name": "East Sussex County Council",
+    "place_name": "East Sussex",
+    "authority_type": "county",
+    "region": "South East",
+    "gss_code": "E10000011",
+    "dfe_la_code": 845,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; voluntary aided schools, academies and free schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.eastsussex.gov.uk/education-learning/term-dates",
+        "publisher": "East Sussex County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.eastsussex.gov.uk/api/schools/GetTermsCalendar",
+        "publisher": "East Sussex County Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Official iCalendar feed (also as webcal://); events per term, holiday and INSET day."
+      },
+      {
+        "url": "https://www.eastsussex.gov.uk/media/m2sgpgc5/east-sussex-school-term-and-holiday-dates-2026-2027-final.pdf",
+        "publisher": "East Sussex County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar view; a.docx version is also linked."
+      },
+      {
+        "url": "https://www.eastsussex.gov.uk/media/fepc3pfg/es-school-term-and-holiday-dates-2027-2028.pdf",
+        "publisher": "East Sussex County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar view; a.docx version is also linked."
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: only a 'minded-to' decision (2 unitaries for East Sussex and Brighton and Hove), representations open to 14 Dec 2026 (https://www.gov.uk/government/collections/east-sussex-and-brighton-and-hove-local-government-reorganisation). Six-term structure. The page also lists the term dates as open data on data.gov.uk (dataset school-term-dates-in-east-sussex), not vetted here."
+  },
+  {
+    "id": "ENGLAND_ENFIELD",
+    "country": "england",
+    "name": "Enfield Council",
+    "place_name": "Enfield",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000010",
+    "dfe_la_code": 308,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://traded.enfield.gov.uk/public-assets/attach/9831/ECSL2052-Your-Guide-to-Secondary-Schools-in-Enfield_Sept27.pdf",
+        "publisher": "Enfield Council",
+        "origin": "authority",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Secondary admissions guide (September 2027 entry) with a 'School Term Dates 2027-2028' table on page 8; large PDF."
+      }
+    ],
+    "notes": "The council's own term-dates page https://www.enfield.gov.uk/services/children-and-education/term-dates and its per-year PDFs (/__data/assets/pdf_file/0033/97377/Enfield-school-term-dates-calendar-2026-to-2027-Education.pdf, /__data/assets/pdf_file/0017/102293/Enfield-school-term-dates-2027-to-2028-Education.pdf) are  refuse automated requests and refuse automated requests, so they could not be verified; they are the preferred sources once reachable. Search snippets indicate 2026-27 follows the common London pattern."
+  },
+  {
+    "id": "ENGLAND_GLOUCESTERSHIRE",
+    "country": "england",
+    "name": "Gloucestershire County Council",
+    "place_name": "Gloucestershire",
+    "authority_type": "county",
+    "region": "South West",
+    "gss_code": "E10000013",
+    "dfe_la_code": 916,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free schools, foundation and voluntary aided schools may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.gloucestershire.gov.uk/education-and-learning/term-dates/",
+        "publisher": "Gloucestershire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Six-term table with day counts per academic year, plus public holidays; PDF per year."
+      },
+      {
+        "url": "https://www.gloucestershire.gov.uk/media/xgnf0ipl/gloucestershire-school-term-dates-and-holidays-for-academic-year-2026-27-pdf.pdf",
+        "publisher": "Gloucestershire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; media id changes when re-uploaded."
+      },
+      {
+        "url": "https://www.gloucestershire.gov.uk/media/pi1pbv02/gloucestershire-school-term-dates-and-holidays-for-academic-year-2027-28.pdf",
+        "publisher": "Gloucestershire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid."
+      }
+    ],
+    "notes": "LGR: only a 'minded-to' decision for a single Gloucestershire unitary (representations to 14 December 2026); no final decision or order yet (https://www.gov.uk/government/collections/gloucestershire-local-government-reorganisation)."
+  },
+  {
+    "id": "ENGLAND_GREENWICH",
+    "country": "england",
+    "name": "Royal Borough of Greenwich",
+    "place_name": "Greenwich",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000011",
+    "dfe_la_code": 203,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.royalgreenwich.gov.uk/schools-and-education/school-term-dates/term-dates-2026-2027",
+        "publisher": "Royal Borough of Greenwich",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One page per year under the landing page https://www.royalgreenwich.gov.uk/schools-and-education/school-term-dates, which shows its first chapter (2024 to 2025) and links years to 2029-30."
+      },
+      {
+        "url": "https://www.royalgreenwich.gov.uk/schools-and-education/school-term-dates/term-dates-2027-2028",
+        "publisher": "Royal Borough of Greenwich",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). Pages for 2028-29 and 2029-30 also exist (term-dates-YYYY-YYYY)."
+  },
+  {
+    "id": "ENGLAND_HACKNEY",
+    "country": "england",
+    "name": "Hackney Council",
+    "place_name": "Hackney",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000012",
+    "dfe_la_code": 204,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://education.hackney.gov.uk/content/check-school-term-dates",
+        "publisher": "Hackney Education (Hackney Council)",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Hackney Education is the council's education service; past years at /content/previous-school-term-dates."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_HAMMERSMITH_AND_FULHAM",
+    "country": "england",
+    "name": "London Borough of Hammersmith & Fulham",
+    "place_name": "Hammersmith and Fulham",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000013",
+    "dfe_la_code": 205,
+    "dates_set_by": "authority_recommended",
+    "scope": "Nursery, community primary, secondary and special schools (the council calls these 'guide dates only'); all schools and academies set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.lbhf.gov.uk/children-and-young-people/schools-and-colleges/school-term-and-holiday-dates",
+        "publisher": "London Borough of Hammersmith & Fulham",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_HAMPSHIRE",
+    "country": "england",
+    "name": "Hampshire County Council",
+    "place_name": "Hampshire",
+    "authority_type": "county",
+    "region": "South East",
+    "gss_code": "E10000014",
+    "dfe_la_code": 850,
+    "dates_set_by": "authority",
+    "scope": "Hampshire community and controlled schools only; voluntary aided, foundation and some academies may also use these dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.hants.gov.uk/educationandlearning/schoolholidays",
+        "publisher": "Hampshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser on 2026-12-05. Each year has a PDF (documents.hants.gov.uk/education/school-year-YYYY-YYYY.pdf) and an.ics download (/schooldates/DownloadIcsFile with a query string); both also refuse plain fetches and were not vetted."
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: the March 2026 decision for 5 unitaries in Hampshire and the Solent was withdrawn on 7 Sep 2026 and is under review (https://www.gov.uk/government/collections/hampshire-isle-of-wight-portsmouth-and-southampton-local-government-reorganisation). Page lists four academic years; the 2026-27 autumn half term is not shown on the page as checked."
+  },
+  {
+    "id": "ENGLAND_HARINGEY",
+    "country": "england",
+    "name": "Haringey Council",
+    "place_name": "Haringey",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000014",
+    "dfe_la_code": 309,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://haringey.gov.uk/schools-learning/schools/school-term-dates/school-term-dates-2026-to-2027",
+        "publisher": "Haringey Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One page per year under https://haringey.gov.uk/schools-learning/schools/school-term-dates (index page, years to 2029-30)."
+      },
+      {
+        "url": "https://haringey.gov.uk/schools-learning/schools/school-term-dates/school-term-dates-2027-to-2028",
+        "publisher": "Haringey Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). Schools set their own teacher-availability (INSET) days. Older per-year PDFs exist under /sites/default/files/."
+  },
+  {
+    "id": "ENGLAND_HARROW",
+    "country": "england",
+    "name": "London Borough of Harrow",
+    "place_name": "Harrow",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000015",
+    "dfe_la_code": 310,
+    "dates_set_by": "authority",
+    "scope": "Community schools; voluntary aided and academy schools set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.harrow.gov.uk/schools-learning/school-term-dates",
+        "publisher": "London Borough of Harrow",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Current year inline; future years (2027-28 to 2029-30) as linked downloads."
+      },
+      {
+        "url": "https://www.harrow.gov.uk/downloads/file/34138/harrow-school-term-dates-2027-28",
+        "publisher": "London Borough of Harrow",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). School discretion: Schools may add up to 3 optional days for non-Christian festivals, added to the end of the summer term.",
+    "school_discretion_days": 3
+  },
+  {
+    "id": "ENGLAND_HAVERING",
+    "country": "england",
+    "name": "London Borough of Havering",
+    "place_name": "Havering",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000016",
+    "dfe_la_code": 311,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.havering.gov.uk/downloads/file/7028/term-dates-2026-2027",
+        "publisher": "London Borough of Havering",
+        "origin": "authority",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "The council page https://www.havering.gov.uk/schools-education/school-term-holiday-dates shows no dates itself; it links the list https://www.havering.gov.uk/downloads/download/173/term-dates."
+      },
+      {
+        "url": "https://www.havering.gov.uk/downloads/file/7346/term-dates-2027-2028",
+        "publisher": "London Borough of Havering",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). Dates exclude the five non-pupil days set by schools."
+  },
+  {
+    "id": "ENGLAND_HILLINGDON",
+    "country": "england",
+    "name": "Hillingdon Council",
+    "place_name": "Hillingdon",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000017",
+    "dfe_la_code": 312,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.hillingdon.gov.uk/school-term-dates",
+        "publisher": "Hillingdon Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "302 redirect to https://pre.hillingdon.gov.uk/schools-education/school-term-dates (council's new-site host). Headings are calendar years, not academic years."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). Schools set their own staff training days."
+  },
+  {
+    "id": "ENGLAND_HOUNSLOW",
+    "country": "england",
+    "name": "London Borough of Hounslow",
+    "place_name": "Hounslow",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000018",
+    "dfe_la_code": 313,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, foundation and voluntary aided schools set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.hounslow.gov.uk/schools-colleges/school-term-dates",
+        "publisher": "London Borough of Hounslow",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). A Hounslow cabinet report describes the dates as based on a London-wide framework."
+  },
+  {
+    "id": "ENGLAND_ISLES_OF_SCILLY",
+    "country": "england",
+    "name": "Council of the Isles of Scilly",
+    "place_name": "Isles of Scilly",
+    "authority_type": "isles_of_scilly",
+    "region": "South West",
+    "gss_code": "E06000053",
+    "dfe_la_code": 420,
+    "dates_set_by": "sole_school",
+    "scope": "The islands' only state school, The Five Islands Academy (all-through, all island bases); its calendar is the area's calendar.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://fiveislands.scilly.sch.uk/term-dates/",
+        "publisher": "The Five Islands Academy",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27"
+        ],
+        "checked": "2026-12-06",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "The Isles of Scilly have a single state school, The Five Islands Academy (all-through, Truro and Penwith Academy Trust), whose one calendar covers all its island bases; it is used as the area's calendar. The council refers parents to the academy for term dates.",
+    "sole_school": {
+      "name": "The Five Islands Academy",
+      "urn": 144638,
+      "url": "https://fiveislands.scilly.sch.uk/term-dates/"
+    }
+  },
+  {
+    "id": "ENGLAND_ISLE_OF_WIGHT",
+    "country": "england",
+    "name": "Isle of Wight Council",
+    "place_name": "Isle of Wight",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000046",
+    "dfe_la_code": 921,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies may set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.iow.gov.uk/article/2429/School-term-dates-and-development-day-closures",
+        "publisher": "Isle of Wight Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser on 2026-12-05. Also lists each school's development-day closures."
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: the March 2026 decision for 5 unitaries in Hampshire and the Solent was withdrawn on 7 Sep 2026 and is under review (https://www.gov.uk/government/collections/hampshire-isle-of-wight-portsmouth-and-southampton-local-government-reorganisation). Isle of Wight submitted no unitary proposal and no change was proposed for it. Two-week October half term in both years; summer term ends 28 July. Per-year PDFs (media/1761/School-Term-Dates-2026-27/..) are behind the same protection and were not vetted."
+  },
+  {
+    "id": "ENGLAND_ISLINGTON",
+    "country": "england",
+    "name": "Islington Council",
+    "place_name": "Islington",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000019",
+    "dfe_la_code": 206,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.islington.gov.uk/children-and-families/schools/term-and-holiday-dates",
+        "publisher": "Islington Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2022-23",
+          "2023-24",
+          "2024-25",
+          "2025-26",
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One long page, a section per academic year."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). INSET days are chosen by headteachers with governing bodies."
+  },
+  {
+    "id": "ENGLAND_KENSINGTON_AND_CHELSEA",
+    "country": "england",
+    "name": "Royal Borough of Kensington and Chelsea",
+    "place_name": "Kensington and Chelsea",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000020",
+    "dfe_la_code": 207,
+    "dates_set_by": "authority_recommended",
+    "scope": "Recommended dates for nursery, primary and secondary schools; non-community schools determine their own, VA schools and academies are encouraged to align.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.rbkc.gov.uk/children-and-education/school-admissions/school-term-and-holiday-dates",
+        "publisher": "Royal Borough of Kensington and Chelsea",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses some automated requests."
+      }
+    ],
+    "notes": "Shares a bi-borough calendar with Westminster (the Westminster PDFs are titled 'Bi-borough (Kensington and Chelsea / Westminster) Determined School Term and Holiday Dates'). Page headings say 'determined' but the intro calls them recommended."
+  },
+  {
+    "id": "ENGLAND_KENT",
+    "country": "england",
+    "name": "Kent County Council",
+    "place_name": "Kent",
+    "authority_type": "county",
+    "region": "South East",
+    "gss_code": "E10000016",
+    "dfe_la_code": 886,
+    "dates_set_by": "authority",
+    "scope": "Council-set dates for community and voluntary controlled schools; the page warns term dates for some schools may be different (academies, foundation and VA schools set their own).",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.kent.gov.uk/education-and-children/schools/term-dates",
+        "publisher": "Kent County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser on 2026-12-05. Six terms listed for 2026-27 only."
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: the July 2026 decision for 4 unitaries in Kent and Medway was withdrawn in the Oct 2026 programme review; no new decision (https://www.gov.uk/government/collections/kent-and-medway-local-government-reorganisation). PDF calendars for 2026-27 and 2027-28 (__data/assets/pdf_file/0007/196504/Kent-term-dates-2026-27.pdf,../0003/196509/Kent-term-dates-2027-28.pdf) are linked from the page but are  refuse automated requests and their text could not be read, so they are not listed."
+  },
+  {
+    "id": "ENGLAND_KINGSTON_UPON_THAMES",
+    "country": "england",
+    "name": "Royal Borough of Kingston upon Thames",
+    "place_name": "Kingston upon Thames",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000021",
+    "dfe_la_code": 314,
+    "dates_set_by": "authority",
+    "scope": "Community schools in the boroughs; academy, voluntary aided and foundation schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://kr.afcinfo.org.uk/pages/community-information/information-and-advice/school-admissions/school-term-dates",
+        "publisher": "Achieving for Children (for the Royal Borough of Kingston upon Thames and the London Borough of Richmond upon Thames)",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Published on AfCinfo, the information site of Achieving for Children, the council-owned company that delivers Kingston's and Richmond's children's services. kingston.gov.uk/schools-education/school-term-dates redirects to the schools hub, which links here."
+      }
+    ],
+    "notes": "One calendar shared with Richmond upon Thames. Differs from the London pattern: autumn 2026 starts Thu 3 September, summer 2027 ends Fri 23 July."
+  },
+  {
+    "id": "ENGLAND_LAMBETH",
+    "country": "england",
+    "name": "Lambeth Council",
+    "place_name": "Lambeth",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000022",
+    "dfe_la_code": 208,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.lambeth.gov.uk/schools-education/school-term-holiday-dates/school-term-dates-2026-2027",
+        "publisher": "Lambeth Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Index https://www.lambeth.gov.uk/schools-education/school-term-holiday-dates links one page per year (old URL /school-term-dates redirects there)."
+      },
+      {
+        "url": "https://www.lambeth.gov.uk/schools-education/school-term-holiday-dates/school-term-dates-2027-2028",
+        "publisher": "Lambeth Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). Lambeth consults on community-school dates jointly planned with other London boroughs (haveyoursay.lambeth.gov.uk)."
+  },
+  {
+    "id": "ENGLAND_LEWISHAM",
+    "country": "england",
+    "name": "Lewisham Council",
+    "place_name": "Lewisham",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000023",
+    "dfe_la_code": 209,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://lewisham.gov.uk/myservices/education/schools/school-term-dates",
+        "publisher": "Lewisham Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2024-25",
+          "2025-26",
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One long page; older years use 'Autumn term' headings, 2027-28 onward use 'Term 1-6'."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_MEDWAY",
+    "country": "england",
+    "name": "Medway Council",
+    "place_name": "Medway",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000035",
+    "dfe_la_code": 887,
+    "dates_set_by": "authority",
+    "scope": "Council-set dates followed by most Medway schools; academy, voluntary-aided and foundation schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.medway.gov.uk/info/200137/schools_and_learning/355/school_term_dates",
+        "publisher": "Medway Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28",
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Six terms per year with breaks and bank holidays; four years on one page."
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: the July 2026 decision for 4 unitaries in Kent and Medway was withdrawn in the Oct 2026 programme review; no new decision (https://www.gov.uk/government/collections/kent-and-medway-local-government-reorganisation)."
+  },
+  {
+    "id": "ENGLAND_MERTON",
+    "country": "england",
+    "name": "Merton Council",
+    "place_name": "Merton",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000024",
+    "dfe_la_code": 315,
+    "dates_set_by": "authority",
+    "scope": "Community schools in Merton only; Church of England, Catholic, academy and free schools set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.merton.gov.uk/education-and-learning/schools/school-term-dates-and-holidays",
+        "publisher": "Merton Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_MILTON_KEYNES",
+    "country": "england",
+    "name": "Milton Keynes City Council",
+    "place_name": "Milton Keynes",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000042",
+    "dfe_la_code": 826,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; voluntary aided, foundation and academy schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.milton-keynes.gov.uk/schools-and-lifelong-learning/information-parents/school-term-dates-september-2026-july-2028",
+        "publisher": "Milton Keynes City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Page slug names the years it covers, so the URL changes when new years are added."
+      }
+    ],
+    "notes": "Dates are consulted on each year (consultation pages under /consultations/); 2027-28 adopted 17 March 2026."
+  },
+  {
+    "id": "ENGLAND_NEWHAM",
+    "country": "england",
+    "name": "Newham Council",
+    "place_name": "Newham",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000025",
+    "dfe_la_code": 316,
+    "dates_set_by": "authority_recommended",
+    "scope": "A framework for governing boards, which set each school's dates; individual school dates vary.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.newham.gov.uk/downloads/file/8985/school-term-and-holiday-dates-calendar-2026-2027",
+        "publisher": "Newham Council",
+        "origin": "authority",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Download URL serves the PDF directly."
+      },
+      {
+        "url": "https://www.newham.gov.uk/downloads/file/11386/school-term-and-holiday-dates-calendar-2027-2028",
+        "publisher": "Newham Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Marked proposed."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). No stable HTML term-dates page was found; per-year download ids change. School discretion: Schools may add up to 2 extra days of their own choosing.",
+    "school_discretion_days": 2
+  },
+  {
+    "id": "ENGLAND_NORTH_SOMERSET",
+    "country": "england",
+    "name": "North Somerset Council",
+    "place_name": "North Somerset",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000024",
+    "dfe_la_code": 802,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; the council says foundation, trust, academy and voluntary aided schools set their own term dates and may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://n-somerset.gov.uk/my-services/schools-and-learning/local-schools/school-term-dates/2026-27-term-dates",
+        "publisher": "North Somerset Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One page per academic year; six terms listed as text."
+      },
+      {
+        "url": "https://n-somerset.gov.uk/my-services/schools-and-learning/local-schools/school-term-dates/2027-28-term-dates",
+        "publisher": "North Somerset Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Next year's page; same layout."
+      }
+    ],
+    "notes": "Stable hub https://n-somerset.gov.uk/my-services/schools-and-learning/local-schools/school-term-dates only links the per-year pages (2025-26 to 2027-28); scrape from there. Older 'schools-learning' URLs redirect to 'schools-and-learning'."
+  },
+  {
+    "id": "ENGLAND_OXFORDSHIRE",
+    "country": "england",
+    "name": "Oxfordshire County Council",
+    "place_name": "Oxfordshire",
+    "authority_type": "county",
+    "region": "South East",
+    "gss_code": "E10000025",
+    "dfe_la_code": 931,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, foundation and voluntary aided schools may set their own but are recommended to align.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.oxfordshire.gov.uk/schools/term-dates-and-holidays",
+        "publisher": "Oxfordshire County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.oxfordshire.gov.uk/sites/default/files/file/school/Termdates2026-27.pdf",
+        "publisher": "Oxfordshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid only (colour-coded); dates not in text."
+      },
+      {
+        "url": "https://www.oxfordshire.gov.uk/sites/default/files/file/school/Termdates2027-28.pdf",
+        "publisher": "Oxfordshire County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid only (colour-coded); dates not in text."
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: only a 'minded-to' decision (3 unitaries), representations open to 14 Dec 2026 (https://www.gov.uk/government/collections/oxfordshire-local-government-reorganisation). 2027-28 autumn term starts 6 September."
+  },
+  {
+    "id": "ENGLAND_PLYMOUTH",
+    "country": "england",
+    "name": "Plymouth City Council",
+    "place_name": "Plymouth",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000026",
+    "dfe_la_code": 879,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; the page says schools can set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.plymouth.gov.uk/school-term-dates-and-holidays",
+        "publisher": "Plymouth City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "'General term dates' per year as autumn/spring/summer with half terms; notes on occasional days."
+      },
+      {
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-08/School-Term-Dates-2026-2027-V3.pdf",
+        "publisher": "Plymouth City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; versioned filename (V3), changes when revised."
+      },
+      {
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-06/School-Term-Dates-2027-2028-v2.pdf",
+        "publisher": "Plymouth City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Calendar grid; versioned filename."
+      }
+    ],
+    "notes": "Half terms are given as weekend-to-weekend spans. The page says term 1 starts on 2 September but pupils may return later because of 'occasional days', so the pupil start date (3 September 2026) differs from the term start. LGR: the July 2026 decision for Devon, Plymouth and Torbay was withdrawn into the autumn 2026 review; no confirmed change (https://www.gov.uk/government/collections/devon-plymouth-and-torbay-local-government-reorganisation). School discretion: Spring half term is 2 holidays plus 3 occasional days each school uses at its discretion; single occasional days also appear at term edges.",
+    "school_discretion_days": 3
+  },
+  {
+    "id": "ENGLAND_PORTSMOUTH",
+    "country": "england",
+    "name": "Portsmouth City Council",
+    "place_name": "Portsmouth",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000044",
+    "dfe_la_code": 851,
+    "dates_set_by": "authority",
+    "scope": "Council-set dates; academies, voluntary-aided and foundation schools may set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.portsmouth.gov.uk/services/schools-and-learning/schools/school-term-dates/",
+        "publisher": "Portsmouth City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: the March 2026 decision for 5 unitaries in Hampshire and the Solent was withdrawn on 7 Sep 2026 and is under review (https://www.gov.uk/government/collections/hampshire-isle-of-wight-portsmouth-and-southampton-local-government-reorganisation). Full calendar PDFs are hosted on portsmoutheducationpartnership.co.uk (Portsmouth Education Partnership); not on a council domain, so not listed as sources."
+  },
+  {
+    "id": "ENGLAND_READING",
+    "country": "england",
+    "name": "Reading Borough Council",
+    "place_name": "Reading",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000038",
+    "dfe_la_code": 870,
+    "dates_set_by": "authority",
+    "scope": "Reading's maintained schools; academies, free schools and other own-admission-authority schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://brighterfuturesforchildren.org/for-parents-carers/schools/term-dates/",
+        "publisher": "Brighter Futures for Children",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "https://www.reading.gov.uk/termdates redirects here."
+      },
+      {
+        "url": "https://brighterfuturesforchildren.org/wp-content/uploads/2025/03/Reading-Academic-school-term-dates-Calendar-26-27-1.pdf",
+        "publisher": "Brighter Futures for Children",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://brighterfuturesforchildren.org/wp-content/uploads/2026/04/Reading-Academic-school-term-dates-Calendar-27-28.pdf",
+        "publisher": "Brighter Futures for Children",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Reading publishes term dates through Brighter Futures for Children, the not-for-profit company wholly owned by Reading Borough Council that runs its children's and education services; reading.gov.uk/termdates redirects to it. Six-term structure."
+  },
+  {
+    "id": "ENGLAND_REDBRIDGE",
+    "country": "england",
+    "name": "Redbridge Council",
+    "place_name": "Redbridge",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000026",
+    "dfe_la_code": 317,
+    "dates_set_by": "authority",
+    "scope": "Council (community) schools; secondary academies, primary free schools and some named schools set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.redbridge.gov.uk/schools/school-holidays-and-term-dates/",
+        "publisher": "Redbridge Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_RICHMOND_UPON_THAMES",
+    "country": "england",
+    "name": "London Borough of Richmond upon Thames",
+    "place_name": "Richmond upon Thames",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000027",
+    "dfe_la_code": 318,
+    "dates_set_by": "authority",
+    "scope": "Community schools in the boroughs; academy, voluntary aided and foundation schools may differ.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://kr.afcinfo.org.uk/pages/community-information/information-and-advice/school-admissions/school-term-dates",
+        "publisher": "Achieving for Children (for the Royal Borough of Kingston upon Thames and the London Borough of Richmond upon Thames)",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Richmond's own page https://www.richmond.gov.uk/term_dates has no dates and links here."
+      }
+    ],
+    "notes": "One calendar shared with Kingston upon Thames, published by Achieving for Children (council-owned children's services company). Differs from the London pattern: autumn 2026 starts Thu 3 September, summer 2027 ends Fri 23 July."
+  },
+  {
+    "id": "ENGLAND_SLOUGH",
+    "country": "england",
+    "name": "Slough Borough Council",
+    "place_name": "Slough",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000039",
+    "dfe_la_code": 871,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academy, free and voluntary aided schools can set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.slough.gov.uk/schools-slough/school-term-dates",
+        "publisher": "Slough Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Page 1 of a two-page guide; next year on /2."
+      },
+      {
+        "url": "https://www.slough.gov.uk/schools-slough/school-term-dates/2",
+        "publisher": "Slough Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://thelink.slough.gov.uk/slough-school-term-dates",
+        "publisher": "Slough Borough Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "The Link, the council's schools portal; links the per-year PDFs."
+      },
+      {
+        "url": "https://thelink.slough.gov.uk/file-download/download/public/4309",
+        "publisher": "Slough Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://thelink.slough.gov.uk/file-download/download/public/4553",
+        "publisher": "Slough Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Six-term structure; first day of Term 1 is an LA-set INSET day."
+  },
+  {
+    "id": "ENGLAND_SOMERSET",
+    "country": "england",
+    "name": "Somerset Council",
+    "place_name": "Somerset",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000066",
+    "dfe_la_code": 933,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, voluntary aided, foundation and free schools may set their own, though most use the same dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.somerset.gov.uk/children-families-and-education/school-life/school-term-dates-and-holidays/",
+        "publisher": "Somerset Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Accordion per year with embedded tables."
+      },
+      {
+        "url": "https://www.somerset.gov.uk/tables/term-dates-and-holidays-2026-2027/",
+        "publisher": "Somerset Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Stand-alone table page for one year."
+      },
+      {
+        "url": "https://www.somerset.gov.uk/tables/term-dates-and-holidays-2027-2027/",
+        "publisher": "Somerset Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Stand-alone table page; the slug says '2027-2027' but the content is 2027-28."
+      }
+    ],
+    "notes": "Unitary since April 2023 (replaced Somerset County Council and four districts)."
+  },
+  {
+    "id": "ENGLAND_SOUTHAMPTON",
+    "country": "england",
+    "name": "Southampton City Council",
+    "place_name": "Southampton",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000045",
+    "dfe_la_code": 852,
+    "dates_set_by": "authority",
+    "scope": "All local authority maintained and voluntary controlled schools in Southampton.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.southampton.gov.uk/schools-learning/school-information/school-term-dates/school-year-calendar-2026-27/",
+        "publisher": "Southampton City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser on 2026-12-05. Terms and holidays tables plus calendar."
+      },
+      {
+        "url": "https://www.southampton.gov.uk/schools-learning/school-information/school-term-dates/school-year-calendar-2027-28/",
+        "publisher": "Southampton City Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser on 2026-12-05."
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: the March 2026 decision for 5 unitaries in Hampshire and the Solent was withdrawn on 7 Sep 2026 and is under review (https://www.gov.uk/government/collections/hampshire-isle-of-wight-portsmouth-and-southampton-local-government-reorganisation). Landing page /schools-learning/school-information/school-term-dates/ only links to one page per year (URL pattern school-year-calendar-YYYY-YY/)."
+  },
+  {
+    "id": "ENGLAND_SOUTHWARK",
+    "country": "england",
+    "name": "Southwark Council",
+    "place_name": "Southwark",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000028",
+    "dfe_la_code": 210,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.southwark.gov.uk/schools-and-education/school-term-and-holiday-dates/academic-year-2026-2027",
+        "publisher": "Southwark Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Index https://www.southwark.gov.uk/schools-and-education/school-term-and-holiday-dates links one page per year. Page has a typo: spring term start given as 5 January 2026."
+      },
+      {
+        "url": "https://www.southwark.gov.uk/schools-and-education/school-term-and-holiday-dates/academic-year-2027-2028",
+        "publisher": "Southwark Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). The older URL /schools-and-education/schools/school-term-and-holiday-dates returns 403 to automated requests."
+  },
+  {
+    "id": "ENGLAND_SOUTH_GLOUCESTERSHIRE",
+    "country": "england",
+    "name": "South Gloucestershire Council",
+    "place_name": "South Gloucestershire",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000025",
+    "dfe_la_code": 803,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free schools, foundation and voluntary aided schools may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.southglos.gov.uk/south-glos-life/children-families/education-learning/term-datesschool-emergency-closures/term-dates",
+        "publisher": "South Gloucestershire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Six-term table per year; links an.ics file per year."
+      },
+      {
+        "url": "https://hosted.southglos.gov.uk/SchoolTermDatesCalendarFiles/South-Gloucestershire-school-term-dates-calendar-2026-27.ics",
+        "publisher": "South Gloucestershire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Official iCalendar; filename pattern differs between years."
+      },
+      {
+        "url": "https://hosted.southglos.gov.uk/SchoolTermDatesCalendarFiles/South-Gloucestershire-School-dates-calendar-20272028.ics",
+        "publisher": "South Gloucestershire Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Headteachers set five INSET days within these dates. Consultations are on consultations.southglos.gov.uk."
+  },
+  {
+    "id": "ENGLAND_SURREY",
+    "country": "england",
+    "name": "Surrey County Council",
+    "place_name": "Surrey",
+    "authority_type": "county",
+    "region": "South East",
+    "gss_code": "E10000030",
+    "dfe_la_code": 936,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, voluntary aided and foundation schools may have different term dates.",
+    "pending_changes": "Abolished 1 April 2027 under the Surrey (Structural Changes) Order 2026; replaced by East Surrey Council and West Surrey Council.",
+    "sources": [
+      {
+        "url": "https://www.surreycc.gov.uk/schools-and-learning/schools/term-dates",
+        "publisher": "Surrey County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Has a 2028-29 heading saying dates will be published before 10 May 2027."
+      },
+      {
+        "url": "https://www.surreycc.gov.uk/__data/assets/file/0008/456947/School-term-dates-2026-27-Calendar.ics",
+        "publisher": "Surrey County Council",
+        "origin": "other_official",
+        "format": "ics",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Reorganisation source: https://www.gov.uk/government/collections/surrey-local-government-reorganisation. Dates for 2027-28 were set by Surrey County Council; after vesting they will presumably be published by the successor councils. Two-week October half term from 2026-27.",
+    "abolished_on": "2027-04-01",
+    "planned_successors": [
+      "East Surrey Council",
+      "West Surrey Council"
+    ]
+  },
+  {
+    "id": "ENGLAND_SUTTON",
+    "country": "england",
+    "name": "London Borough of Sutton",
+    "place_name": "Sutton",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000029",
+    "dfe_la_code": 319,
+    "dates_set_by": "authority",
+    "scope": "Community schools in Sutton; other schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.sutton.gov.uk/w/school-term-dates",
+        "publisher": "London Borough of Sutton",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28",
+          "2028-29",
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "redirect",
+        "notes": "Short URL redirects to https://www.sutton.gov.uk/schools-and-learning/school-admissions/school-term-dates."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_SWINDON",
+    "country": "england",
+    "name": "Swindon Borough Council",
+    "place_name": "Swindon",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000030",
+    "dfe_la_code": 866,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary-controlled schools; academies, free schools, foundation schools and voluntary-aided schools can set different term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.swindon.gov.uk/info/20032/schools_and_education/14/dates_for_school_terms_and_holidays",
+        "publisher": "Swindon Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Table per year; links a printable planner PDF per year."
+      },
+      {
+        "url": "https://www.swindon.gov.uk/download/downloads/id/11478/swindon_schools_term_and_holiday_dates_2026-27.pdf",
+        "publisher": "Swindon Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Direct file; the page links /downloads/file/11478/.. landing page."
+      },
+      {
+        "url": "https://www.swindon.gov.uk/download/downloads/id/12164/swindon_schools_term_and_holiday_dates_2027-28.pdf",
+        "publisher": "Swindon Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "ENGLAND_TORBAY",
+    "country": "england",
+    "name": "Torbay Council",
+    "place_name": "Torbay",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000027",
+    "dfe_la_code": 880,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free schools, foundation and voluntary aided schools may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.torbay.gov.uk/schools-and-learning/term-dates/term-dates-202627/",
+        "publisher": "Torbay Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "One page per year: term/half-term tables plus public holidays."
+      },
+      {
+        "url": "https://www.torbay.gov.uk/schools-and-learning/term-dates/term-dates-202728/",
+        "publisher": "Torbay Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.torbay.gov.uk/schools-and-learning/term-dates/term-dates-202829/",
+        "publisher": "Torbay Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2028-29"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Its public-holidays table repeats 2025-26 bank holidays (copy error)."
+      },
+      {
+        "url": "https://www.torbay.gov.uk/schools-and-learning/term-dates/term-dates-202930/",
+        "publisher": "Torbay Council",
+        "origin": "other_official",
+        "format": "html",
+        "academic_years": [
+          "2029-30"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Hub https://www.torbay.gov.uk/schools-and-learning/term-dates/ lists the per-year pages (2026/27 to 2029/30) but shows no dates; URL pattern term-dates-YYYYYY. The linked 2026-27 PDF (/media/21923/school-term-dates-2026-27.pdf) is headed 'Proposed', so it is not listed. Decisions are made for community and voluntary controlled schools. LGR: the July 2026 Devon, Plymouth and Torbay decision was withdrawn into the autumn 2026 review; no confirmed change (https://www.gov.uk/government/collections/devon-plymouth-and-torbay-local-government-reorganisation)."
+  },
+  {
+    "id": "ENGLAND_TOWER_HAMLETS",
+    "country": "england",
+    "name": "Tower Hamlets Council",
+    "place_name": "Tower Hamlets",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000030",
+    "dfe_la_code": 211,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.towerhamlets.gov.uk/lgnl/education_and_learning/schools/term_and_holiday_dates.aspx",
+        "publisher": "Tower Hamlets Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Close to the London pattern but autumn 2026 starts Tue 1 September; the dates give 197 days."
+  },
+  {
+    "id": "ENGLAND_WALTHAM_FOREST",
+    "country": "england",
+    "name": "Waltham Forest Council",
+    "place_name": "Waltham Forest",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000031",
+    "dfe_la_code": 320,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies and voluntary aided schools can set their own but are encouraged to follow the same pattern.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.walthamforest.gov.uk/schools-education-and-learning/school-term-and-closure-dates/school-holiday-and-term-dates",
+        "publisher": "Waltham Forest Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site needs JavaScript to show the page."
+      }
+    ],
+    "notes": "2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027). PDF calendars /sites/default/files/2025-10/Term%20Dates%202026-27%20%283%29.pdf and /sites/default/files/2025-10/Term%20Dates%202027-28.pdf are linked but sit behind the same challenge and were not verified."
+  },
+  {
+    "id": "ENGLAND_WANDSWORTH",
+    "country": "england",
+    "name": "Wandsworth Borough Council",
+    "place_name": "Wandsworth",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000032",
+    "dfe_la_code": 212,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, foundation, free and voluntary aided schools are set by governing bodies or trusts.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.wandsworth.gov.uk/schools-and-admissions/schools/school-term-dates/",
+        "publisher": "Wandsworth Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Short URL https://www.wandsworth.gov.uk/termdates also points here. Older years on s4s.wandsworth.gov.uk (schools' extranet)."
+      }
+    ],
+    "notes": "Wandsworth states its dates are based on those agreed by the London Inter Authority Admissions Group (LIAAG)."
+  },
+  {
+    "id": "ENGLAND_WESTMINSTER",
+    "country": "england",
+    "name": "Westminster City Council",
+    "place_name": "Westminster",
+    "authority_type": "london_borough",
+    "region": "London",
+    "gss_code": "E09000033",
+    "dfe_la_code": 213,
+    "dates_set_by": "authority",
+    "scope": "Community schools; academies, free schools, foundation and voluntary aided schools may set their own dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.westminster.gov.uk/sites/default/files/media/documents/Bi-borough%20determined%20term%20and%20holiday%20dates%202026-27.pdf",
+        "publisher": "Westminster City Council",
+        "origin": "authority",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Per-year PDF; file names change each year."
+      },
+      {
+        "url": "https://www.westminster.gov.uk/sites/default/files/media/documents/bi-borough-determined-term-dates-2027-28.pdf",
+        "publisher": "Westminster City Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Stable landing page https://www.westminster.gov.uk/children-and-families/education/school-term-and-holiday-dates shows no dates inline but links one bi-borough PDF per year (2026-27 to 2029-30). Bi-borough calendar shared with Kensington and Chelsea; PDFs are titled 'Determined' but their notes call them proposed dates and schools choose five training days. 2026-27 dates match the common London pattern coordinated through the London Inter Authority Admissions Group (LIAAG), per Wandsworth's page (2 Sep-18 Dec 2026, 4 Jan-25 Mar 2027, 12 Apr-22 Jul 2027)."
+  },
+  {
+    "id": "ENGLAND_WEST_BERKSHIRE",
+    "country": "england",
+    "name": "West Berkshire Council",
+    "place_name": "West Berkshire",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000037",
+    "dfe_la_code": 869,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academy, voluntary aided and foundation schools set their own term dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.westberks.gov.uk/article/40477/Find-School-Term-Dates",
+        "publisher": "West Berkshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser on 2026-12-05."
+      }
+    ],
+    "notes": "Page heading says the dates are for community, voluntary controlled and voluntary aided schools, but the body says VA schools set their own; it also calls the dates 'a guide for schools across West Berkshire'. Includes 190 pupil days plus one centrally agreed INSET day. A 2026-27 calendar PDF exists (media/61063/..) but is behind the same protection and was not vetted."
+  },
+  {
+    "id": "ENGLAND_WEST_SUSSEX",
+    "country": "england",
+    "name": "West Sussex County Council",
+    "place_name": "West Sussex",
+    "authority_type": "county",
+    "region": "South East",
+    "gss_code": "E10000032",
+    "dfe_la_code": 938,
+    "dates_set_by": "authority",
+    "scope": "Maintained and voluntary-controlled schools; may not apply to academies or voluntary aided schools.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.westsussex.gov.uk/education-children-and-families/schools-and-colleges/school-term-dates/",
+        "publisher": "West Sussex County Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Organised by calendar year (spring 2026 to autumn 2027), so 2025-26 and 2027-28 are partial."
+      },
+      {
+        "url": "https://www.westsussex.gov.uk/media/5bmdgccu/school_term_calendar_2026_27_res.pdf",
+        "publisher": "West Sussex County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.westsussex.gov.uk/media/rm3nwxts/school_term_calendar_2027_28_res.pdf",
+        "publisher": "West Sussex County Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Reorganisation unconfirmed: no decision taken; under review since Oct 2026 (https://www.gov.uk/government/collections/west-sussex-local-government-reorganisation)."
+  },
+  {
+    "id": "ENGLAND_WILTSHIRE",
+    "country": "england",
+    "name": "Wiltshire Council",
+    "place_name": "Wiltshire",
+    "authority_type": "unitary",
+    "region": "South West",
+    "gss_code": "E06000054",
+    "dfe_la_code": 865,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; in foundation, voluntary aided, academies and residential special schools the governing body decides.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.wiltshire.gov.uk/article/1684/School-term-dates-and-holidays",
+        "publisher": "Wiltshire Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27",
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "blocked",
+        "notes": "The site refuses automated requests; read in a browser. Six-term table with day counts per year in accordions; PDF per year; 2028-29 options under consultation."
+      }
+    ],
+    "notes": "Schools in the Mere and Tisbury area may choose between Wiltshire and Dorset dates. The page links a PDF per year (e.g. https://www.wiltshire.gov.uk/media/15697/Term-dates-2026-to-2027/pdf/Term_Dates_2026_to_2027.pdf and https://www.wiltshire.gov.uk/media/18642/Term-dates-2027-to-2028/pdf/2027-2028_Term-Dates.pdf); they sit behind the same Cloudflare challenge and their content was not opened, so they are not listed as sources."
+  },
+  {
+    "id": "ENGLAND_WINDSOR_AND_MAIDENHEAD",
+    "country": "england",
+    "name": "Royal Borough of Windsor and Maidenhead",
+    "place_name": "Windsor and Maidenhead",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000040",
+    "dfe_la_code": 868,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies and voluntary aided schools set their own, though most use the borough's dates.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.rbwm.gov.uk/schools-and-education/school-term-dates/school-term-dates-202627",
+        "publisher": "Royal Borough of Windsor and Maidenhead",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.rbwm.gov.uk/schools-and-education/school-term-dates/school-term-dates-202728",
+        "publisher": "Royal Borough of Windsor and Maidenhead",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.rbwm.gov.uk/sites/default/files/2025-04/afc_rbwm_school_term_dates_2026-2027-updated.pdf",
+        "publisher": "Royal Borough of Windsor and Maidenhead",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.rbwm.gov.uk/sites/default/files/2026-07/afc_rbwm_school_term_dates_2027-2028.pdf",
+        "publisher": "Royal Borough of Windsor and Maidenhead",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": "Landing guide https://www.rbwm.gov.uk/schools-and-education/school-term-dates links one page per year (school-term-dates-YYYYYY). PDFs are branded AfC (Achieving for Children, the council-owned children's services company) but hosted on rbwm.gov.uk."
+  },
+  {
+    "id": "ENGLAND_WOKINGHAM",
+    "country": "england",
+    "name": "Wokingham Borough Council",
+    "place_name": "Wokingham",
+    "authority_type": "unitary",
+    "region": "South East",
+    "gss_code": "E06000041",
+    "dfe_la_code": 872,
+    "dates_set_by": "authority",
+    "scope": "Community and voluntary controlled schools; academies, free schools, foundation and voluntary aided schools may set their own.",
+    "pending_changes": null,
+    "sources": [
+      {
+        "url": "https://www.wokingham.gov.uk/schools-and-education/school-information-and-services/school-term-dates-and-school-holidays",
+        "publisher": "Wokingham Borough Council",
+        "origin": "authority",
+        "format": "html",
+        "academic_years": [
+          "2025-26",
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": "Lists summer 2026 to summer 2027 by term; later years only via the PDFs. Server redirects to a doubled path but serves the page."
+      },
+      {
+        "url": "https://www.wokingham.gov.uk/sites/wokingham/files/2025-03/School%20term%20dates%20calendar%202026%20to%202027.pdf",
+        "publisher": "Wokingham Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2026-27"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      },
+      {
+        "url": "https://www.wokingham.gov.uk/sites/wokingham/files/2026-03/School%20term%20dates%20calendar%202027%20to%202028.pdf",
+        "publisher": "Wokingham Borough Council",
+        "origin": "other_official",
+        "format": "pdf",
+        "academic_years": [
+          "2027-28"
+        ],
+        "checked": "2026-12-05",
+        "fetch": "ok",
+        "notes": ""
+      }
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,129 @@
+{
+  "authority": "ENGLAND_NEWCASTLE_UPON_TYNE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Dates set by the council for LA maintained nursery schools and Byker Primary School; other schools are encouraged to follow them. Page and calendar PDF agree. Christmas, Easter and summer holidays are not given as named ranges on the page (gaps between terms). Calendar shows 192 term days (2 non-teaching days within, set by schools).",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-16"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://newcastle.gov.uk/services/schools-learning-and-childcare/about-our-schools/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "22d623096f5945059354ec1ee2171856c2cd534fed039e0375071c839bf17167"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Page gives only the first day of each half term and omits weekdays on most 2027-28 dates; half-term end dates (Fri 29 Oct 2027, Fri 18 Feb 2028, Fri 2 Jun 2028) taken from the council's 2027-28 calendar PDF (https://www.newcastle.gov.uk/sites/default/files/2025-12/School%20Term%20Calendar%202027%2028.pdf), which agrees with the page on every other date. Calendar shows 193 term days.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://newcastle.gov.uk/services/schools-learning-and-childcare/about-our-schools/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "22d623096f5945059354ec1ee2171856c2cd534fed039e0375071c839bf17167"
+      }
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "authority": "SCOTLAND_EAST_RENFREWSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. In-service days 10-11 Aug 2026, Fri 9 Oct 2026 and Wed 17 Feb 2027 fall between pupil terms. May Day Mon 3 May 2027 (bank holiday) is also a closure. The page lists last days, re-open days and named closure days per term (weekday and day, no year); the October, Christmas and spring holiday spans are the gaps between a published last day (or in-service day) and the re-open day, not separately published. Calderwood Lodge has its own holiday dates and is not covered. Page last modified 22 Oct 2026; the linked PDFs are older (June 2025 / June 2026) and image-only.",
+      "terms": [
+        {
+          "name": "First term (part 1)",
+          "start": "2026-08-12",
+          "end": "2026-10-08"
+        },
+        {
+          "name": "First term (part 2)",
+          "start": "2026-10-19",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Second term (part 1)",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Second term (part 2)",
+          "start": "2027-02-18",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Third term",
+          "start": "2027-04-19",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid term",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-25",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-28",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.eastrenfrewshire.gov.uk/school-holidays",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. In-service days 12-13 Aug 2027, Fri 8 Oct 2027 and Wed 16 Feb 2028 fall between pupil terms. Good Friday (14 Apr) and Easter Monday (17 Apr 2028) fall in the spring holiday. May Day Mon 1 May 2028 (bank holiday) is also a closure. The first-term table has no 'Event' header row, otherwise identical layout. The page lists last days, re-open days and named closure days per term (weekday and day, no year); the October, Christmas and spring holiday spans are the gaps between a published last day (or in-service day) and the re-open day, not separately published. Calderwood Lodge has its own holiday dates and is not covered. Page last modified 22 Oct 2026; the linked PDFs are older (June 2025 / June 2026) and image-only.",
+      "terms": [
+        {
+          "name": "First term (part 1)",
+          "start": "2027-08-16",
+          "end": "2027-10-07"
+        },
+        {
+          "name": "First term (part 2)",
+          "start": "2027-10-18",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Second term (part 1)",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Second term (part 2)",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Third term",
+          "start": "2028-04-18",
+          "end": "2028-06-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-23",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Mid term",
+          "start": "2028-02-14",
+          "end": "2028-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holiday (incl. Good Friday and Easter Monday)",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-24",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-27",
+          "name": "September weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-26",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "May weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.eastrenfrewshire.gov.uk/school-holidays",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

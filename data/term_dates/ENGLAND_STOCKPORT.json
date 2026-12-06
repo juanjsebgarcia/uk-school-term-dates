@@ -1,0 +1,243 @@
+{
+  "authority": "ENGLAND_STOCKPORT",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "base_phase": "secondary",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Secondary half term holiday",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "phases": {
+        "primary": {
+          "terms": [
+            {
+              "name": "Autumn 1",
+              "start": "2026-09-01",
+              "end": "2026-10-23"
+            },
+            {
+              "name": "Autumn 2",
+              "start": "2026-11-02",
+              "end": "2026-12-18"
+            },
+            {
+              "name": "Spring 1",
+              "start": "2027-01-04",
+              "end": "2027-02-12"
+            },
+            {
+              "name": "Spring 2",
+              "start": "2027-02-22",
+              "end": "2027-03-25"
+            },
+            {
+              "name": "Summer 1",
+              "start": "2027-04-12",
+              "end": "2027-05-28"
+            },
+            {
+              "name": "Summer 2",
+              "start": "2027-06-14",
+              "end": "2027-07-28"
+            }
+          ],
+          "breaks": [
+            {
+              "name": "Autumn half term",
+              "kind": "half_term",
+              "start": "2026-10-26",
+              "end": "2026-10-30"
+            },
+            {
+              "name": "Spring half term",
+              "kind": "half_term",
+              "start": "2027-02-15",
+              "end": "2027-02-19"
+            },
+            {
+              "name": "Primary half term holiday",
+              "kind": "half_term",
+              "start": "2027-05-31",
+              "end": "2027-06-11"
+            }
+          ]
+        }
+      },
+      "source": {
+        "url": "https://www.stockport.gov.uk/school-term-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "b03634a2a13360f84e4564c6c2b596bf43518acac91bdeefabb8693df8787816"
+      },
+      "notes": "PHASE SPLIT: primary and secondary schools have different summer half terms and term ends. The base calendar is the secondary one; the 'primary' phase holds the primary dates (half term Monday 31 May to Friday 11 June 2027, term ends Wednesday 28 July 2027). The source does not state either phase's return date after the summer half term; Summer 2 starts the Monday after each half term. Term dates may differ for voluntary aided, trust and academy schools. Source lists terms and half terms only; Christmas, Easter and summer breaks are the gaps between terms. Only one official source."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "base_phase": "secondary",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Secondary half term holiday",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "phases": {
+        "primary": {
+          "terms": [
+            {
+              "name": "Autumn 1",
+              "start": "2027-09-01",
+              "end": "2027-10-22"
+            },
+            {
+              "name": "Autumn 2",
+              "start": "2027-11-01",
+              "end": "2027-12-17"
+            },
+            {
+              "name": "Spring 1",
+              "start": "2028-01-04",
+              "end": "2028-02-11"
+            },
+            {
+              "name": "Spring 2",
+              "start": "2028-02-21",
+              "end": "2028-03-31"
+            },
+            {
+              "name": "Summer 1",
+              "start": "2028-04-18",
+              "end": "2028-05-26"
+            },
+            {
+              "name": "Summer 2",
+              "start": "2028-06-12",
+              "end": "2028-07-28"
+            }
+          ],
+          "breaks": [
+            {
+              "name": "Autumn half term",
+              "kind": "half_term",
+              "start": "2027-10-25",
+              "end": "2027-10-29"
+            },
+            {
+              "name": "Spring half term",
+              "kind": "half_term",
+              "start": "2028-02-14",
+              "end": "2028-02-18"
+            },
+            {
+              "name": "Primary half term holiday",
+              "kind": "half_term",
+              "start": "2028-05-29",
+              "end": "2028-06-09"
+            }
+          ]
+        }
+      },
+      "source": {
+        "url": "https://www.stockport.gov.uk/school-term-dates/2027-to-2028-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "6809cda85bd744f15eebf841cc124ff34d1d60d5821a6ccbf4fc2ef0608fe049"
+      },
+      "notes": "PHASE SPLIT: primary and secondary schools have different summer half terms and term ends. The base calendar is the secondary one; the 'primary' phase holds the primary dates (half term Monday 29 May to Friday 9 June 2028, term ends Friday 28 July 2028). The source does not state either phase's return date after the summer half term; Summer 2 starts the Monday after each half term. Term dates may differ for voluntary aided, trust and academy schools. Source lists terms and half terms only; Christmas, Easter and summer breaks are the gaps between terms. Only one official source."
+    }
+  ]
+}

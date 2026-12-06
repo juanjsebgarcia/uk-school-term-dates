@@ -1,0 +1,318 @@
+{
+  "authority": "SCOTLAND_ORKNEY_ISLANDS",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The October holidays include in-service days 26-27 Oct 2026 and the February closure includes the in-service day on 16 Feb 2027. In-service day 17 Aug 2026 falls before term. Term 3 runs to Good Friday, 26 Mar 2027: schools are open despite the bank holiday (recorded in open_days). The 31 May 2027 in-service day is also the Spring bank holiday; May Day 3 May 2027 (schools closed) is a bank holiday. The PDF calendar matches the page; the summer holiday (5 Jul - 13 Aug 2027) is shown only on the 2027-2030 grid.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-18",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-28",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-05",
+          "end": "2027-02-10"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-17",
+          "end": "2027-03-26"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-12",
+          "end": "2027-07-02"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holidays",
+          "start": "2026-10-12",
+          "end": "2026-10-27",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Schools closed",
+          "start": "2027-02-11",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holidays",
+          "start": "2027-03-29",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.orkney.gov.uk/schools-and-learning/schools/about-our-schools",
+        "retrieved": "2026-12-05",
+        "sha256": "2ff0e6baadb729835e92999fe62bb36e247224a1689ab97b22da67f38c9e72fb"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read from the council's colour-coded 2027-2030 calendar grid (yellow school holidays, blue in-service days); the grid gives no term or holiday names, so terms are numbered and holidays named descriptively. In-service days 16-17 Aug 2027, 25 Oct 2027 and 10 Feb 2028 fall between pupil terms. 1 May 2028 (school holiday) is the May Day bank holiday.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-18",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-26",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-06",
+          "end": "2028-02-09"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-15",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holidays",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2027-12-22",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "February holiday",
+          "start": "2028-02-11",
+          "end": "2028-02-14",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holidays",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holidays",
+          "start": "2028-07-03",
+          "end": "2028-08-11",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2028-05-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.orkney.gov.uk/uploads/documents/Schools-and-learning/Attachments/Schools-Calendar-2027-2030.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "5d19aefb84a8e9426cef66d76e9f8d97b9c3fc76827499ba39507d941590cddc"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Read from the council's colour-coded 2027-2030 calendar grid (yellow school holidays, blue in-service days); the grid gives no term or holiday names, so terms are numbered and holidays named descriptively. In-service days 14-15 Aug 2028, 23 Oct 2028 and 8 Feb 2029 fall between pupil terms. 7 May 2029 (school holiday) is the May Day bank holiday.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2028-08-16",
+          "end": "2028-10-06"
+        },
+        {
+          "name": "Term 2",
+          "start": "2028-10-24",
+          "end": "2028-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2029-01-08",
+          "end": "2029-02-07"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2029-02-14",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Term 4",
+          "start": "2029-04-16",
+          "end": "2029-07-03"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holidays",
+          "start": "2028-10-09",
+          "end": "2028-10-20",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2028-12-22",
+          "end": "2029-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "February holiday",
+          "start": "2029-02-09",
+          "end": "2029-02-13",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holidays",
+          "start": "2029-03-30",
+          "end": "2029-04-13",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holidays",
+          "start": "2029-07-04",
+          "end": "2029-08-10",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2029-05-07",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2029-05-08",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.orkney.gov.uk/uploads/documents/Schools-and-learning/Attachments/Schools-Calendar-2027-2030.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "5d19aefb84a8e9426cef66d76e9f8d97b9c3fc76827499ba39507d941590cddc"
+      }
+    },
+    {
+      "academic_year": "2029-30",
+      "status": "confirmed",
+      "notes": "Read from the council's colour-coded 2027-2030 calendar grid (yellow school holidays, blue in-service days); the grid gives no term or holiday names, so terms are numbered and holidays named descriptively. In-service days 13-14 Aug 2029, 22 Oct 2029 and 7 Feb 2030 fall between pupil terms. 6 May 2030 (school holiday) is the May Day bank holiday.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2029-08-15",
+          "end": "2029-10-05"
+        },
+        {
+          "name": "Term 2",
+          "start": "2029-10-23",
+          "end": "2029-12-21"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2030-01-07",
+          "end": "2030-02-06"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2030-02-12",
+          "end": "2030-04-05"
+        },
+        {
+          "name": "Term 4",
+          "start": "2030-04-23",
+          "end": "2030-06-28"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holidays",
+          "start": "2029-10-08",
+          "end": "2029-10-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2029-12-24",
+          "end": "2030-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February holiday",
+          "start": "2030-02-08",
+          "end": "2030-02-11",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring holidays",
+          "start": "2030-04-08",
+          "end": "2030-04-22",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holidays",
+          "start": "2030-07-01",
+          "end": "2030-08-09",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2030-05-07",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.orkney.gov.uk/uploads/documents/Schools-and-learning/Attachments/Schools-Calendar-2027-2030.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "5d19aefb84a8e9426cef66d76e9f8d97b9c3fc76827499ba39507d941590cddc"
+      }
+    }
+  ]
+}

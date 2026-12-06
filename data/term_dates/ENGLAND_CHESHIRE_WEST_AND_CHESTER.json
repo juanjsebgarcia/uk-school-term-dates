@@ -1,0 +1,257 @@
+{
+  "authority": "ENGLAND_CHESHIRE_WEST_AND_CHESTER",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas Holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Spring Break",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "7c3e25f3f4f495bf049c3fb68c817d381584b8a816f0345c36ba313d6da3d0b5"
+      },
+      "notes": "Set for community and voluntary controlled schools, community special and maintained nursery schools; recommended to others. Governing bodies set five INSET days. Only one official source (no PDF found)."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas Holidays",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring Break",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer Holidays",
+          "kind": "summer",
+          "start": "2028-07-24",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "7c3e25f3f4f495bf049c3fb68c817d381584b8a816f0345c36ba313d6da3d0b5"
+      },
+      "notes": "Set for community and voluntary controlled schools, community special and maintained nursery schools; recommended to others. Governing bodies set five INSET days. Only one official source (no PDF found)."
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-04",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-11-06",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-08",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-26",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-24"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2028-10-30",
+          "end": "2028-11-03"
+        },
+        {
+          "name": "Christmas Holiday",
+          "kind": "christmas",
+          "start": "2028-12-25",
+          "end": "2029-01-05"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2029-02-19",
+          "end": "2029-02-23"
+        },
+        {
+          "name": "Spring Break",
+          "kind": "easter",
+          "start": "2029-03-30",
+          "end": "2029-04-13"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        },
+        {
+          "name": "Summer holidays",
+          "kind": "summer",
+          "start": "2029-07-25",
+          "end": "2029-08-31"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2029-07-23",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2029-07-24",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.cheshirewestandchester.gov.uk/residents/education-and-learning/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "7c3e25f3f4f495bf049c3fb68c817d381584b8a816f0345c36ba313d6da3d0b5"
+      },
+      "notes": "Set for community and voluntary controlled schools, community special and maintained nursery schools; recommended to others. Governing bodies set five INSET days. Only one official source (no PDF found). The page fixes Monday 23 and Tuesday 24 July 2029 as INSET days (listed as closures), so pupils' last day is Friday 20 July 2029; the term is kept to the published end, Tuesday 24 July."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "authority": "ENGLAND_SUNDERLAND",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Taken from Sunderland's one-page 'TERM DATES 2026/2027' calendar PDF (the register's article URL redirects to it; fetched in a browser, the site blocks automated fetches). The calendar shades term days and holidays without naming the breaks, so holiday names are ours; every term's published day count (39, 35, 30, 24, 34, 33; 195 in total) matches the weekdays in the blocks used here less bank holidays. The 195 days include five staff/in-service days chosen by schools (pupils attend 190), so term blocks may include INSET days. Two label typos in the PDF do not affect dates: the December column is headed 'DECEMBER 2027' (its grid is December 2026) and the spring term total is labelled 'Autumn Term: 54 Days'. Summer holiday end is from 'Schools will re-open on Monday 6th September 2027'.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-09-03"
+        }
+      ],
+      "source": {
+        "url": "https://www.sunderland.gov.uk/media/35209/School-holiday-and-term-dates-2026-2027/pdf/2026-27SchoolTermDates.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "5239f4c860dbabcb8c2635cc9204788b4f8ac59e83bc182a3c9e6e2df25da114"
+      }
+    }
+  ]
+}

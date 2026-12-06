@@ -1,0 +1,191 @@
+{
+  "authority": "ENGLAND_HAMMERSMITH_AND_FULHAM",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Council calls these guide dates only. The page gives only the start day of the Christmas, Easter and summer breaks, so only half terms are listed.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.lbhf.gov.uk/children-and-young-people/schools-and-colleges/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "ef5200e341a2ae7623d4ee4dd3b533ebcdce4bcc22e6acefc28fb356a864eff8"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Council calls these guide dates only. The page gives only the start day of the Christmas, Easter and summer breaks, so only half terms are listed. Summer half term published as Tuesday 30 May to Friday 2 June 2028 (Monday 29 May is the spring bank holiday).",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-30",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.lbhf.gov.uk/children-and-young-people/schools-and-colleges/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "ef5200e341a2ae7623d4ee4dd3b533ebcdce4bcc22e6acefc28fb356a864eff8"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Council calls these guide dates only. The page gives only the start day of the Christmas, Easter and summer breaks, so only half terms are listed.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-01",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-15"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-02",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-24"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://www.lbhf.gov.uk/children-and-young-people/schools-and-colleges/school-term-and-holiday-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "ef5200e341a2ae7623d4ee4dd3b533ebcdce4bcc22e6acefc28fb356a864eff8"
+      }
+    }
+  ]
+}

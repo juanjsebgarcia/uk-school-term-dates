@@ -1,0 +1,177 @@
+{
+  "authority": "ENGLAND_WARWICKSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Term starts as published; the council sets two of the five teacher training days for all its community and voluntary controlled schools (1 September 2026 and 4 January 2027), recorded as closures. Page and calendar PDF agree. Summer holiday not published as a range.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-29",
+          "end": "2027-04-09"
+        }
+      ],
+      "source": {
+        "url": "https://www.warwickshire.gov.uk/schoolholidaydates",
+        "retrieved": "2026-12-05",
+        "sha256": "be9ba9b2bded0309543136281f30bb0c180da80df3bf5bb10d75f8263f563381"
+      },
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ]
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Term starts as published; the council sets two of the five teacher training days for all its community and voluntary controlled schools (1 September 2027 and 5 January 2028), recorded as closures. Page and calendar PDF agree. Summer holiday not published as a range.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-04"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        }
+      ],
+      "source": {
+        "url": "https://www.warwickshire.gov.uk/schoolholidaydates",
+        "retrieved": "2026-12-05",
+        "sha256": "be9ba9b2bded0309543136281f30bb0c180da80df3bf5bb10d75f8263f563381"
+      },
+      "closures": [
+        {
+          "date": "2027-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-01-05",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ]
+    }
+  ]
+}

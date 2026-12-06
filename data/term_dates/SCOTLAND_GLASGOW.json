@@ -1,0 +1,203 @@
+{
+  "authority": "SCOTLAND_GLASGOW",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. In-service days 10-11 Aug 2026, Fri 9 Oct 2026 and Wed 17 Feb 2027 fall between pupil terms. The 6 May 2027 in-service day is published 'to coincide with elections, but may be subject to change'. May Holiday Mon 3 May 2027 (bank holiday) is also a closure. Schools close at 2.30 pm on 18 Dec 2026 and 2 Apr 2027 and at 1.00 pm on 25 Jun 2027. Re-opening after the October week and the February break is not stated; terms resume on the next weekday after the listed closures. No summer holiday end is published. Page last modified 6 Aug 2026.",
+      "terms": [
+        {
+          "name": "Term 1 (part 1)",
+          "start": "2026-08-12",
+          "end": "2026-10-08"
+        },
+        {
+          "name": "Term 1 (part 2)",
+          "start": "2026-10-19",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 2 (part 1)",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 2 (part 2)",
+          "start": "2027-02-18",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-04-19",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Week",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February mid term break",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring Break",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-25",
+          "name": "September weekend holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-28",
+          "name": "September weekend holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-06",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "May Weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "May Weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.glasgow.gov.uk/article/4276/School-Term-Dates",
+        "retrieved": "2026-12-05"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Read in a browser; the site blocks automated fetches. In-service days 16-17 Aug 2027, Fri 8 Oct 2027 and Wed 16 Feb 2028 fall between pupil terms. May Holiday Mon 1 May 2028 (bank holiday) is also a closure. Schools close at 2.30 pm on 21 Dec 2027 and 31 Mar 2028 and at 1.00 pm on 28 Jun 2028. Teachers' proposed return for 2028-29 is Mon 14 Aug 2028. Re-opening after the October week and the February break is not stated; terms resume on the next weekday after the listed closures. No summer holiday end is published. Page last modified 6 Aug 2026.",
+      "terms": [
+        {
+          "name": "Term 1 (part 1)",
+          "start": "2027-08-18",
+          "end": "2027-10-07"
+        },
+        {
+          "name": "Term 1 (part 2)",
+          "start": "2027-10-18",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Term 2 (part 1)",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 2 (part 2)",
+          "start": "2028-02-17",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-04-18",
+          "end": "2028-06-28"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October Week",
+          "start": "2027-10-11",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holidays",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February mid term break",
+          "start": "2028-02-14",
+          "end": "2028-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Spring Break",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-24",
+          "name": "September weekend holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-27",
+          "name": "September weekend holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-25",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-26",
+          "name": "May Weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "May Weekend",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://www.glasgow.gov.uk/article/4276/School-Term-Dates",
+        "retrieved": "2026-12-05"
+      }
+    }
+  ]
+}

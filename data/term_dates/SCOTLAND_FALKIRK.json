@@ -1,0 +1,325 @@
+{
+  "authority": "SCOTLAND_FALKIRK",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "corroborated",
+      "notes": "Council page no longer shows this year; dates agreed by 3 council schools (listed in corroboration). Read in a browser on 2026-12-06: each school's 2026-27 PDF was opened in Chrome and its text extracted in the page; each sha256 is of the PDF bytes as fetched there. Ladeside's PDF is a print of the council's own term-dates page. The council's.ics feed (events.falkirk.gov.uk/ics/schools, read 2026-12-06) still lists every other 2026-27 item and agrees with the schools on all of them; only the autumn term (12 Aug - 9 Oct 2026) has dropped out of it. The spring term (5 Jan - 2 Apr 2027) is split here at the February local holiday (staff development day 11 Feb, local holiday 12-15 Feb). Staff development days 10-11 Aug 2026 fall before term. Local holiday 3 May 2027 is the May Day bank holiday. Good Friday 26 Mar and Monday 29 Mar 2027 are local holidays inside the spring term.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2026-08-12",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Winter term",
+          "start": "2026-10-26",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Spring term 1",
+          "start": "2027-01-05",
+          "end": "2027-02-10"
+        },
+        {
+          "name": "Spring term 2",
+          "start": "2027-02-16",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer term",
+          "start": "2027-04-19",
+          "end": "2027-06-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-23",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and new year",
+          "start": "2026-12-23",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Local holiday",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-04-05",
+          "end": "2027-04-16",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holiday",
+          "start": "2027-06-28",
+          "end": "2027-08-06",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-11-30",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-02-11",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-04-30",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "May Day local holiday",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://events.falkirk.gov.uk/schools",
+        "retrieved": "2026-12-06"
+      },
+      "corroboration": {
+        "basis": "Falkirk's events page and.ics feed no longer list the autumn 2026 term; three council schools publish the full 2026-27 calendar.",
+        "agreed": "all holidays, term dates and closures (Ladeside's copy omits the August 2026 staff development days, which Grange and Wallacestone both give)",
+        "schools": [
+          {
+            "name": "Grange Primary School",
+            "type": "Local authority school",
+            "url": "https://www.grange.falkirk.sch.uk/_documents/%5B1175916%5Dannualcalendar_overview_26-27_parent-carer_copy.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "b30a9f0d2fb6829bceaae5ad19680eaadaffd085baf6d2f0492dbbd6264d7ecc",
+            "seed_code": null,
+            "urn": null
+          },
+          {
+            "name": "Wallacestone Primary School",
+            "type": "Local authority school",
+            "url": "https://www.wallacestone.falkirk.sch.uk/_documents/%5B1169551%5DWallacestone_Primary_School_Year_Calendar_26_27_-_Parents.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "12fe414d332a8f635649396faf6d5679079637d45f966baeebce4880443ea45b",
+            "seed_code": null,
+            "urn": null
+          },
+          {
+            "name": "Ladeside Primary School",
+            "type": "Local authority school",
+            "url": "https://www.ladeside.falkirk.sch.uk/_documents/%5B1157205%5DFALKIRK_COUNCIL_SCHOOL_HOLIDAY_DATES.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "dae26d7ae2a4986190945f62c33cfe4b17bc05bb6370669045a795fd78ab8ee5",
+            "seed_code": null,
+            "urn": null
+          }
+        ]
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The council's term blocks run Spring term 5 Jan - 31 Mar 2028; it is split here at the February local holiday (staff development day 10 Feb, local holiday 11-14 Feb). Staff development days 9-10 Aug 2027 fall before term. Local holiday 1 May 2028 is the May Day bank holiday. The events page (events.falkirk.gov.uk/schools) shows the same dates.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2027-08-11",
+          "end": "2027-10-08"
+        },
+        {
+          "name": "Winter term",
+          "start": "2027-10-25",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Spring term 1",
+          "start": "2028-01-05",
+          "end": "2028-02-09"
+        },
+        {
+          "name": "Spring term 2",
+          "start": "2028-02-15",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer term",
+          "start": "2028-04-18",
+          "end": "2028-06-23"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-11",
+          "end": "2027-10-22",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and new year",
+          "start": "2027-12-22",
+          "end": "2028-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "Local holiday",
+          "start": "2028-02-11",
+          "end": "2028-02-14",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holiday",
+          "start": "2028-06-26",
+          "end": "2028-08-11",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-13",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-11-29",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-04-28",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "May Day local holiday",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://events.falkirk.gov.uk/ics/schools",
+        "retrieved": "2026-12-05",
+        "sha256": "bd6cd4a1abe4242c9d6632784e4cb08c11ab9be5e4b8a89b7f7747b91e270bd7"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "notes": "Spring term (8 Jan - 29 Mar 2029) is split here at the February local holiday (staff development day 8 Feb, local holiday 9-12 Feb). Staff development days 14-15 Aug 2028 fall before term. The Easter holiday is published as ending Thu 12 Apr 2029 and the summer term as starting Mon 16 Apr 2029; Fri 13 Apr 2029 is not accounted for. Local holiday 7 May 2029 is the May Day bank holiday. The events page shows the same dates.",
+      "terms": [
+        {
+          "name": "Autumn term",
+          "start": "2028-08-16",
+          "end": "2028-10-06"
+        },
+        {
+          "name": "Winter term",
+          "start": "2028-10-23",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring term 1",
+          "start": "2029-01-08",
+          "end": "2029-02-07"
+        },
+        {
+          "name": "Spring term 2",
+          "start": "2029-02-13",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer term",
+          "start": "2029-04-16",
+          "end": "2029-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2028-10-09",
+          "end": "2028-10-20",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas and new year",
+          "start": "2028-12-25",
+          "end": "2029-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "Local holiday",
+          "start": "2029-02-09",
+          "end": "2029-02-12",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2029-03-30",
+          "end": "2029-04-12",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer holiday",
+          "start": "2029-07-02",
+          "end": "2029-08-10",
+          "kind": "summer"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2028-09-11",
+          "name": "Local holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-11-27",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2029-05-04",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2029-05-07",
+          "name": "May Day local holiday",
+          "kind": "local_holiday"
+        }
+      ],
+      "source": {
+        "url": "https://events.falkirk.gov.uk/ics/schools",
+        "retrieved": "2026-12-05",
+        "sha256": "bd6cd4a1abe4242c9d6632784e4cb08c11ab9be5e4b8a89b7f7747b91e270bd7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "authority": "ENGLAND_LEWISHAM",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "For 2026-27 the page gives half terms only; Christmas and Easter breaks are not dated.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://lewisham.gov.uk/myservices/education/schools/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "ee03a9d834986523a604a6efe3a4859eecbd647015655fd1e0e4fbe9ffc77340"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Christmas and new year holiday published as Monday 20 December to 31 December 2027; 3 January 2028 is the New Year bank holiday.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas and new year holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2027-12-31"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://lewisham.gov.uk/myservices/education/schools/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "ee03a9d834986523a604a6efe3a4859eecbd647015655fd1e0e4fbe9ffc77340"
+      }
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2028-09-01",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Term 2",
+          "start": "2028-10-30",
+          "end": "2028-12-15"
+        },
+        {
+          "name": "Term 3",
+          "start": "2029-01-02",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Term 4",
+          "start": "2029-02-19",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Term 5",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Term 6",
+          "start": "2029-06-04",
+          "end": "2029-07-24"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-10-27"
+        },
+        {
+          "name": "Christmas and new year holiday",
+          "kind": "christmas",
+          "start": "2028-12-18",
+          "end": "2029-01-01"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2029-03-30",
+          "end": "2029-04-13"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://lewisham.gov.uk/myservices/education/schools/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "ee03a9d834986523a604a6efe3a4859eecbd647015655fd1e0e4fbe9ffc77340"
+      }
+    },
+    {
+      "academic_year": "2029-30",
+      "status": "confirmed",
+      "notes": "Term 2 runs to Thursday 20 December 2029, later than the 14 December published by several other London boroughs for 2029-30.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2029-09-03",
+          "end": "2029-10-19"
+        },
+        {
+          "name": "Term 2",
+          "start": "2029-10-29",
+          "end": "2029-12-20"
+        },
+        {
+          "name": "Term 3",
+          "start": "2030-01-02",
+          "end": "2030-02-15"
+        },
+        {
+          "name": "Term 4",
+          "start": "2030-02-25",
+          "end": "2030-04-05"
+        },
+        {
+          "name": "Term 5",
+          "start": "2030-04-23",
+          "end": "2030-05-24"
+        },
+        {
+          "name": "Term 6",
+          "start": "2030-06-03",
+          "end": "2030-07-25"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2029-10-22",
+          "end": "2029-10-26"
+        },
+        {
+          "name": "Christmas and new year holiday",
+          "kind": "christmas",
+          "start": "2029-12-21",
+          "end": "2030-01-01"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2030-02-18",
+          "end": "2030-02-22"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2030-04-08",
+          "end": "2030-04-22"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2030-05-27",
+          "end": "2030-05-31"
+        }
+      ],
+      "source": {
+        "url": "https://lewisham.gov.uk/myservices/education/schools/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "ee03a9d834986523a604a6efe3a4859eecbd647015655fd1e0e4fbe9ffc77340"
+      }
+    }
+  ]
+}

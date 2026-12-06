@@ -1,0 +1,79 @@
+{
+  "authority": "ENGLAND_WOKINGHAM",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Terms and holidays from the council page; they agree with the 2026-27 calendar PDF. The page says INSET days are set by each school, but the PDF marks Tuesday 1 September 2026 as an INSET day; no closure recorded. 2027-28 is left out (see run report): its PDF contradicts itself on the Term 1 start and gives an Easter holiday ending 'Monday 3rd May 2028' (a Wednesday).",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "February holiday",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Spring holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "May holiday",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.wokingham.gov.uk/schools-and-education/school-information-and-services/school-term-dates-and-school-holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "cd790706afc55df7955de5ac9b438a2c90f926ae5fc1748c885be9b0648c5e90"
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "authority": "SCOTLAND_NORTH_AYRSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-08-20",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-10-19",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2027-01-05",
+          "end": "2027-02-11"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2027-02-17",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-04-13",
+          "end": "2027-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-04",
+          "kind": "christmas"
+        },
+        {
+          "name": "February holiday",
+          "start": "2027-02-15",
+          "end": "2027-02-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-21",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-11-20",
+          "name": "November holiday weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-11-23",
+          "name": "November holiday weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-11-24",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.north-ayrshire.gov.uk/Document-library/print-school-holidays-26-27-all-except-arran.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "65942251e2c595ecb287a3576a4916e27d62fa9f0ad98cc26f4b0efb6bb117ad"
+      },
+      "notes": "Schools outside the council's listed areas (mainland and Cumbrae); Arran: see SCOTLAND_NORTH_AYRSHIRE_ARRAN. Mainland: the council publishes closure, in-service and return dates only; holidays are named descriptively and terms end on the last school day before each closure. Taken from the print calendar dated 4 Dec 2026, because the web page now lists only dates from Dec 2026 onward; the page agrees with it from December. The older.ics (June 2025) lacks the in-service days on 12 Feb and 12 Apr 2027 and has schools open on 12 Feb; the page and the Dec 2026 calendar are used. 12 Feb 2027 is a staff-only in-service day on the page but 'pupils on holiday' in the print calendar; it falls between pupil terms either way. Other in-service days between pupil terms: 19 Aug 2026, 16 Feb and 12 Apr 2027. 31 May 2027 is also the Spring bank holiday; 3 May 2027 (schools closed) is the May Day bank holiday. Summer holiday starts Thu 1 Jul 2027; its end is not stated consistently (print calendar shows July only;.ics to 10 Aug), so it is left out."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-08-16",
+          "end": "2027-10-01"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-10-18",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Term 3a",
+          "start": "2028-01-06",
+          "end": "2028-02-16"
+        },
+        {
+          "name": "Term 3b",
+          "start": "2028-02-22",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October holiday",
+          "start": "2027-10-04",
+          "end": "2027-10-15",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-23",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "February holiday",
+          "start": "2028-02-18",
+          "end": "2028-02-21",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2028-04-03",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-11-19",
+          "name": "November holiday weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-11-22",
+          "name": "November holiday weekend",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-11-23",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "Spring bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-30",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.north-ayrshire.gov.uk/education-and-learning/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "0bfcfa6a31844242595bcf5e9b71ae2d24490fae548f723c049309ace668d3bf"
+      },
+      "notes": "One calendar for all schools including Arran from 2027-28. The council publishes closure, in-service and return dates only; holidays are named descriptively and terms end on the last school day before each closure. In-service days 12-13 Aug 2027 and 17 Feb 2028 (before the February closure) fall between pupil terms. Schools are also closed on 1 May and 29 May 2028 (bank holidays). Schools close for summer from Mon 3 Jul 2028 'until August 2028' (no end date). The.ics for 2027-28 agrees."
+    }
+  ]
+}

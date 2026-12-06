@@ -1,0 +1,177 @@
+{
+  "authority": "ENGLAND_DERBYSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-04",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-26"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://derbyshire.gov.uk/education/schools/term_dates_school_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "61c9c79cae7898edc681f4387b2a405ae03e4d39c84f6bdac18bd42997327ca3"
+      },
+      "notes": "Only teaching blocks are published; holidays are the gaps between them. The page gives no day names. Agrees with the 2026-27 PDF calendar."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-06",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-24"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://derbyshire.gov.uk/education/schools/term_dates_school_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "61c9c79cae7898edc681f4387b2a405ae03e4d39c84f6bdac18bd42997327ca3"
+      },
+      "notes": "Only teaching blocks are published; holidays are the gaps between them. The page gives no day names. Agrees with the 2027-28 PDF calendar."
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-05",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-10-30",
+          "end": "2028-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-08",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-26",
+          "end": "2029-03-29"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-16",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-25"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://derbyshire.gov.uk/education/schools/term_dates_school_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "61c9c79cae7898edc681f4387b2a405ae03e4d39c84f6bdac18bd42997327ca3"
+      },
+      "notes": "Only teaching blocks are published; holidays are the gaps between them. The page gives no day names."
+    },
+    {
+      "academic_year": "2029-30",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2029-09-06",
+          "end": "2029-10-26"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2029-11-05",
+          "end": "2029-12-21"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2030-01-07",
+          "end": "2030-02-15"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2030-02-25",
+          "end": "2030-04-05"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2030-04-23",
+          "end": "2030-05-24"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2030-06-03",
+          "end": "2030-07-26"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://derbyshire.gov.uk/education/schools/term_dates_school_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "61c9c79cae7898edc681f4387b2a405ae03e4d39c84f6bdac18bd42997327ca3"
+      },
+      "notes": "Only teaching blocks are published; holidays are the gaps between them. The page gives no day names."
+    }
+  ]
+}

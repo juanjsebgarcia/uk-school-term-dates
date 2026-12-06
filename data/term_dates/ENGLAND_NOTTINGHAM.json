@@ -1,0 +1,191 @@
+{
+  "authority": "ENGLAND_NOTTINGHAM",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-02",
+          "end": "2026-10-16"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-28"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2026-10-19",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://nottinghamcity.gov.uk/terms",
+        "retrieved": "2026-12-05",
+        "sha256": "d43621a9ee2c58cd2646aa19900e8186a25427a2587349742464d1acd24d79fb"
+      },
+      "notes": "Autumn 1, Spring 1 and Summer 1 end on the Friday before the published half term. Christmas and Easter breaks are not published as ranges. Tuesday 1 September 2026 is an INSET day set by the council (before pupils start)."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-02",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-26"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-18",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://nottinghamcity.gov.uk/terms",
+        "retrieved": "2026-12-05",
+        "sha256": "d43621a9ee2c58cd2646aa19900e8186a25427a2587349742464d1acd24d79fb"
+      },
+      "notes": "Autumn 1, Spring 1 and Summer 1 end on the Friday before the published half term. Christmas and Easter breaks are not published as ranges. Wednesday 1 September 2027 is an INSET day set by the council (before pupils start). Agrees with the 2027-28 PDF calendar."
+    },
+    {
+      "academic_year": "2028-29",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2028-09-04",
+          "end": "2028-10-20"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2028-11-06",
+          "end": "2028-12-20"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2029-01-04",
+          "end": "2029-02-09"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2029-02-19",
+          "end": "2029-03-23"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2029-04-09",
+          "end": "2029-05-25"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2029-06-04",
+          "end": "2029-07-27"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-10-23",
+          "end": "2028-11-03"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-02-12",
+          "end": "2029-02-16"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2029-05-28",
+          "end": "2029-06-01"
+        }
+      ],
+      "source": {
+        "url": "https://nottinghamcity.gov.uk/terms",
+        "retrieved": "2026-12-05",
+        "sha256": "d43621a9ee2c58cd2646aa19900e8186a25427a2587349742464d1acd24d79fb"
+      },
+      "notes": "Autumn 1, Spring 1 and Summer 1 end on the Friday before the published half term. Christmas and Easter breaks are not published as ranges. Friday 1 September 2028 is an INSET day set by the council (before pupils start). No second source was cached for this year."
+    }
+  ]
+}

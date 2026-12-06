@@ -1,0 +1,129 @@
+{
+  "authority": "ENGLAND_ROTHERHAM",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-06-01",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.rotherham.gov.uk/schools-schooling/school-term-dates/2",
+        "retrieved": "2026-12-05",
+        "sha256": "c47a9dbbabb047147e687f61be1f500a07df53c9f06604e63817b58e8a65bfdd"
+      },
+      "notes": "Term dates set by the council; some schools and academies may differ. Source lists terms and half terms only; Christmas, Easter and summer breaks are the gaps between terms. Summer half term is published as Tuesday to Friday (the Monday is the spring bank holiday). No INSET guidance on the page; only one official source."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-30",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.rotherham.gov.uk/schools-schooling/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "2e9466174e0536f4b1a30fec4e115bf211ed6d490a42dba13f35df48b3df1980"
+      },
+      "notes": "Term dates set by the council; some schools and academies may differ. Source lists terms and half terms only; Christmas, Easter and summer breaks are the gaps between terms. Summer half term is published as Tuesday to Friday (the Monday is the spring bank holiday). No INSET guidance on the page; only one official source."
+    }
+  ]
+}

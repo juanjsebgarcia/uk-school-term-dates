@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_RICHMOND_UPON_THAMES",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Achieving for Children calendar shared by Kingston upon Thames and Richmond upon Thames. The page gives teaching blocks only; holidays are not named.",
+      "terms": [
+        {
+          "name": "Autumn term 2026 (first half)",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn term 2026 (second half)",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring term 2027 (first half)",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring term 2027 (second half)",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer term 2027 (first half)",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer term 2027 (second half)",
+          "start": "2027-06-07",
+          "end": "2027-07-23"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://kr.afcinfo.org.uk/pages/community-information/information-and-advice/school-admissions/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "c56d45182eb4d85894f1c08f063da0fc0048a7167831fe94f66b49dba3249977"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Achieving for Children calendar shared by Kingston upon Thames and Richmond upon Thames. The page gives teaching blocks only; holidays are not named.",
+      "terms": [
+        {
+          "name": "Autumn term 2027 (first half)",
+          "start": "2027-09-02",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn term 2027 (second half)",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring term 2028 (first half)",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring term 2028 (second half)",
+          "start": "2028-02-21",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer term 2028 (first half)",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer term 2028 (second half)",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://kr.afcinfo.org.uk/pages/community-information/information-and-advice/school-admissions/school-term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "c56d45182eb4d85894f1c08f063da0fc0048a7167831fe94f66b49dba3249977"
+      }
+    }
+  ]
+}

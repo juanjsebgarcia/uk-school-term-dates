@@ -1,0 +1,106 @@
+{
+  "authority": "ENGLAND_CITY_OF_LONDON",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "start": "2026-10-26",
+          "end": "2026-10-30",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-01",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half term",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-29",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer half term",
+          "start": "2027-05-31",
+          "end": "2027-06-04",
+          "kind": "half_term"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-09-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-11-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "In-service day",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-04-12",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.thealdgateschool.org/_resources/7cfd8947-b5e0-4c1a-bd51-e663d385ca6f",
+        "retrieved": "2026-12-06",
+        "sha256": "07597e2eac03662a24f86800589c95769b6a13b08eeb950287ca2290ccc5b4c4"
+      },
+      "notes": "The area's only state school; its calendar is the area's calendar. Its INSET days are therefore closures for every state pupil in the City. The school's letter dates the Christmas break 'Monday 21st December 2025'; Monday 21 December falls in 2026, which is used."
+    }
+  ]
+}

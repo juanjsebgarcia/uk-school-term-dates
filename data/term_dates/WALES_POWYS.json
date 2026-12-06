@@ -1,0 +1,170 @@
+{
+  "authority": "WALES_POWYS",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Agrees with gov.wales (Powys differs from the rest of Wales: autumn ends Tuesday 22 December 2026, summer ends Friday 16 July 2027). Closures are the council's non-pupil days marked \"All schools\"; the council says schools may vary non-pupil days on a catchment basis, and lists many further cluster-specific non-pupil days, which are not included.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-15",
+          "end": "2027-03-19"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-05",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-16"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-08",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "Non-pupil day (all schools)",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "Non-pupil day (all schools)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://en.powys.gov.uk/article/1166/School-Term-Dates",
+        "retrieved": "2026-12-05",
+        "sha256": "0cf9b4b83f0ca7878eea83b2d05df9c88920e0deaf6d5e25a2f8477fb34e163c"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Agrees with gov.wales; Christmas and Easter holidays as named there. Closures are the council's non-pupil days marked \"All schools\"; the council says schools may vary these on a catchment basis.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-20"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-06",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-21",
+          "end": "2028-01-05"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-01",
+          "name": "Non-pupil day (all schools)",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-12-20",
+          "name": "Non-pupil day (all schools)",
+          "kind": "in_service"
+        },
+        {
+          "date": "2028-01-06",
+          "name": "Non-pupil day (all schools)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://en.powys.gov.uk/article/1166/School-Term-Dates",
+        "retrieved": "2026-12-05",
+        "sha256": "0cf9b4b83f0ca7878eea83b2d05df9c88920e0deaf6d5e25a2f8477fb34e163c"
+      }
+    }
+  ]
+}

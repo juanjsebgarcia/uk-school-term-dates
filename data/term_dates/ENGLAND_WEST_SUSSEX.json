@@ -1,0 +1,110 @@
+{
+  "authority": "ENGLAND_WEST_SUSSEX",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The page is organised by calendar year (autumn 2026, then spring and summer 2027) and lists terms and half terms only; Christmas, Easter and summer holidays are the gaps between terms. Agrees with the council's 2026-27 'recommended' calendar PDF.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.westsussex.gov.uk/education-children-and-families/schools-and-colleges/school-term-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "ccffbc2c3e58914eb1ada97fc3c5da0f2e0ffc083823fd1225893b135e2d2ca7"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Taken from the council's 2027-28 'recommended' calendar PDF (start and end boxes, day counts 38/35/29/30/28/35 = 195), as the page lists only autumn 2027; the page's autumn 2027 dates agree. Holiday periods are read from the calendar colouring.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.westsussex.gov.uk/media/rm3nwxts/school_term_calendar_2027_28_res.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "9d6d5d4cc9574db207432f45ba877745224674238ed5633cabf720f64424c9f1"
+      }
+    }
+  ]
+}

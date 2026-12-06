@@ -1,0 +1,153 @@
+{
+  "authority": "ENGLAND_BARKING_AND_DAGENHAM",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Taken from the council's 2026-27 calendar PDF. The council's web page gives the autumn term as ending 19 December 2026, which is a Saturday; the PDF's 'Friday 18 December 2026' is used. Christmas break dates read from the PDF's calendar shading. Schools choose 5 non-contact days and 1 extra holiday day.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter Break",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Half Term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.lbbd.gov.uk/sites/default/files/2025-07/LBBD%202026%20-%202027%20-%20LBBD%20term%20dates%20calendar%20-%20Final%2014%20July%202025.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "39e4f37005e213867357fd2fc0ce9c11eb528b6e9235f1b7acafacc413d00372"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Half term published as Tuesday 30 May - Friday 2 June 2028; Monday 29 May 2028 is the bank holiday.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-04-03"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas Break",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter Break",
+          "kind": "easter",
+          "start": "2028-04-04",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Half term",
+          "kind": "half_term",
+          "start": "2028-05-30",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.lbbd.gov.uk/sites/default/files/2026-07/LBBD%20Schools%20Term%20Dates%20Calendar%202027-28%20FINAL.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "acf63edfc5948a942685636c9386640d85b77ff1bf2b3553bf8b03ddf88e83bb"
+      }
+    }
+  ]
+}

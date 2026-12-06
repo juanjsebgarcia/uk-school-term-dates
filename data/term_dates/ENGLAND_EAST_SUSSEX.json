@@ -1,0 +1,179 @@
+{
+  "authority": "ENGLAND_EAST_SUSSEX",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Taken from the council's official iCalendar feed, because the term-dates page no longer lists Term 1 and the autumn holiday (already past); Term 2 onwards agree with the page. The feed lists an INSET day on Wednesday 2 September 2026, the first day of Term 1, although the page says schools set their own INSET days. It also lists a primary-to-secondary transition week (28 June to 2 July 2027), not a closure.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-02",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-22"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn school holiday",
+          "kind": "half_term",
+          "start": "2026-10-24",
+          "end": "2026-11-01"
+        },
+        {
+          "name": "Christmas school holiday",
+          "kind": "christmas",
+          "start": "2026-12-19",
+          "end": "2027-01-03"
+        },
+        {
+          "name": "February school holiday",
+          "kind": "half_term",
+          "start": "2027-02-13",
+          "end": "2027-02-21"
+        },
+        {
+          "name": "Spring school holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-11"
+        },
+        {
+          "name": "May school holiday",
+          "kind": "half_term",
+          "start": "2027-05-29",
+          "end": "2027-06-06"
+        },
+        {
+          "name": "Summer school holiday",
+          "kind": "summer",
+          "start": "2027-07-23",
+          "end": "2027-08-31"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-02",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.eastsussex.gov.uk/api/schools/GetTermsCalendar",
+        "retrieved": "2026-12-05",
+        "sha256": "399ad707296319139dee483bb94818d293b6c33f120bac791105df22bfa78af2"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The page lists an INSET day on Wednesday 1 September 2027, the first day of Term 1, although it also says schools set their own INSET days. Agrees with the council's iCalendar feed.",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn school holiday",
+          "kind": "half_term",
+          "start": "2027-10-23",
+          "end": "2027-10-31"
+        },
+        {
+          "name": "Christmas school holiday",
+          "kind": "christmas",
+          "start": "2027-12-18",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "February school holiday",
+          "kind": "half_term",
+          "start": "2028-02-12",
+          "end": "2028-02-20"
+        },
+        {
+          "name": "Spring school holiday",
+          "kind": "easter",
+          "start": "2028-04-01",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "May school holiday",
+          "kind": "half_term",
+          "start": "2028-05-27",
+          "end": "2028-06-04"
+        },
+        {
+          "name": "Summer school holiday",
+          "kind": "summer",
+          "start": "2028-07-22",
+          "end": "2028-08-31"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-01",
+          "name": "In-service day",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.eastsussex.gov.uk/education-learning/term-dates",
+        "retrieved": "2026-12-05",
+        "sha256": "d557c8f314231477090ec241829b292e8d9d70958676af6f718b1f009b5740c8"
+      }
+    }
+  ]
+}

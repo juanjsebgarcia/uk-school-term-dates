@@ -1,0 +1,165 @@
+{
+  "authority": "ENGLAND_HALTON",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2027-07-22",
+          "end": "2027-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.halton.gov.uk/sites/default/files/2026-07/Halton%20LA%202026-27%20Term%20Dates.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "486d85cd0ceaceb16a1f5ba9048765c0fad5dc2c25a06fe937fb8da4d4c57bc3"
+      },
+      "notes": "Read from the colour-coded calendar PDF (holidays by shading; per-term day totals (74/54/67) match the shading). Holiday names are ours. The PDF is headed \"Proposed term dates\" but the council page says the LA has \"agreed and determined\" the dates for 2025-26 to 2027-28, so published. Community and voluntary controlled schools; INSET days set by schools (not listed)."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        },
+        {
+          "name": "Summer holiday",
+          "kind": "summer",
+          "start": "2028-07-21",
+          "end": "2028-08-31"
+        }
+      ],
+      "source": {
+        "url": "https://www.halton.gov.uk/sites/default/files/2026-07/Halton%20LA%202027-28%20Term%20Dates.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "59d2ad8823e3d6f132719994bd4dda2731db020820505c8d4e2acd9bb62c5cae"
+      },
+      "notes": "Read from the colour-coded calendar PDF (holidays by shading; per-term day totals (73/64/58) match the shading). Holiday names are ours. The PDF is headed \"Proposed term dates\" but the council page says the LA has \"agreed and determined\" the dates for 2025-26 to 2027-28, so published. Community and voluntary controlled schools; INSET days set by schools (not listed). Summer term ends Thursday 20 July 2028 (Friday 21 July shaded as holiday)."
+    }
+  ]
+}

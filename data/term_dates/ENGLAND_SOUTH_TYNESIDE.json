@@ -1,0 +1,127 @@
+{
+  "authority": "ENGLAND_SOUTH_TYNESIDE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "corroborated",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-16"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "start": "2026-10-26",
+          "end": "2026-10-30",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-21",
+          "end": "2027-01-01",
+          "kind": "christmas"
+        },
+        {
+          "name": "Spring half term",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-03-26",
+          "end": "2027-04-09",
+          "kind": "easter"
+        },
+        {
+          "name": "Summer half term",
+          "start": "2027-05-31",
+          "end": "2027-06-04",
+          "kind": "half_term"
+        },
+        {
+          "name": "Summer holiday",
+          "start": "2027-07-19",
+          "end": "2027-08-31",
+          "kind": "summer"
+        }
+      ],
+      "closures": [],
+      "source": {
+        "url": "https://www.southtyneside.gov.uk/article/19770/School-holiday-dates",
+        "retrieved": "2026-12-06"
+      },
+      "notes": "The council publishes no dates; dates agreed by 4 community schools (listed in corroboration), which follow the council's dates. Each school chooses its own INSET days within the terms.",
+      "corroboration": {
+        "basis": "South Tyneside Council sets dates for its community schools but does not publish them; four community schools publish identical 2026-27 dates.",
+        "agreed": "all holidays and term dates (each school's INSET days excluded)",
+        "schools": [
+          {
+            "name": "Bede Burn Primary School",
+            "type": "Community school",
+            "url": "https://drive.google.com/file/d/1AY3mTcicVjv93alHuVOUHkNP0vBzzh0x/view",
+            "retrieved": "2026-12-06",
+            "sha256": "3caf3db44948325e1c4be8c39e5cba0cdeb1a425b77b86e8e9397cdb6faa132b",
+            "urn": "108693",
+            "seed_code": null
+          },
+          {
+            "name": "Laygate Community School",
+            "type": "Community school",
+            "url": "https://cdn.realsmart.co.uk/laygate/wp-content/uploads/2024/02/school-calendar-2026-2027_page-0001.jpg",
+            "retrieved": "2026-12-06",
+            "sha256": "986513fa44f6c548277d9f6d250b8499ea506bd03dfee83f43dbd84cfdd02b9f",
+            "urn": "108672",
+            "seed_code": null
+          },
+          {
+            "name": "Lord Blyton Primary School",
+            "type": "Community school",
+            "url": "https://www.lordblytonprimaryschool.co.uk/term-dates-2026-27/",
+            "retrieved": "2026-12-06",
+            "sha256": "0296539c8da808b26c602482f4deb53d10136dbb344342f1dde71ebe11b87132",
+            "urn": "108700",
+            "seed_code": null
+          },
+          {
+            "name": "Forest View Primary",
+            "type": "Community school",
+            "url": "https://cdn.realsmart.co.uk/forestview/wp-content/uploads/2026/09/26-27-for-parents.pdf",
+            "retrieved": "2026-12-06",
+            "sha256": "0f4c90655820df4ff6d4a80674133bb8634c6fcc882bd7502fadd6ba2651759e",
+            "urn": "135842",
+            "seed_code": null
+          }
+        ]
+      }
+    }
+  ]
+}

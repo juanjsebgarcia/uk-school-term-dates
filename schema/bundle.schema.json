@@ -1,0 +1,573 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/juanjsebgarcia/uk-school-term-dates/schema/bundle.schema.json",
+  "title": "uk-school-term-dates bundle (resolved)",
+  "description": "Every authority's resolved school calendars and the bank-holiday reference table. A day D is a school day for a calendar exactly when D falls inside one of its terms, is Monday to Friday, and is not one of its closures; inside a break it is not; outside every term and break the data does not say.",
+  "type": "object",
+  "required": [
+    "version",
+    "schema_version",
+    "last_academic_year",
+    "licence",
+    "attribution",
+    "authorities",
+    "bank_holidays"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^20\\d{2}\\.\\d{1,2}\\.\\d+$",
+      "description": "Data release, CalVer YYYY.M.PATCH."
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "last_academic_year": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}$",
+      "description": "The last academic year published for any authority."
+    },
+    "licence": {
+      "const": "CC-BY-4.0"
+    },
+    "attribution": {
+      "type": "string",
+      "description": "The credit CC BY 4.0 requires wherever the data is used."
+    },
+    "authorities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/authority"
+      }
+    },
+    "bank_holidays": {
+      "$ref": "#/$defs/bank_holidays"
+    }
+  },
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "authority_id": {
+      "type": "string",
+      "pattern": "^(ENGLAND|SCOTLAND|WALES|NORTHERN_IRELAND)(_[A-Z0-9]+)+$"
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "place_name",
+        "country",
+        "region",
+        "gss_code",
+        "authority_type",
+        "parent",
+        "calendar_areas",
+        "dates_set_by",
+        "sole_school",
+        "abolished_on",
+        "successors",
+        "planned_successors",
+        "school_discretion_days",
+        "scope",
+        "calendars"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/authority_id"
+        },
+        "name": {
+          "type": "string",
+          "description": "The authority's own name."
+        },
+        "place_name": {
+          "type": "string"
+        },
+        "country": {
+          "enum": [
+            "england",
+            "scotland",
+            "wales",
+            "northern_ireland"
+          ]
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "gss_code": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "authority_type": {
+          "type": "string"
+        },
+        "parent": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/authority_id"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "For a calendar area, the authority it belongs to."
+        },
+        "calendar_areas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/authority_id"
+          }
+        },
+        "dates_set_by": {
+          "enum": [
+            "authority",
+            "authority_recommended",
+            "sole_school",
+            "nobody"
+          ]
+        },
+        "sole_school": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "required": [
+                "name",
+                "urn",
+                "url"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "urn": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "url": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+        "abolished_on": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "successors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/authority_id"
+          }
+        },
+        "planned_successors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "school_discretion_days": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "calendars": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/calendar"
+          },
+          "description": "Empty when no term dates are held. One calendar with phase null; where primary and secondary differ, also one per phase, and the null one is their combination."
+        }
+      }
+    },
+    "calendar": {
+      "type": "object",
+      "required": [
+        "phase",
+        "years"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "phase": {
+          "enum": [
+            null,
+            "primary",
+            "secondary"
+          ]
+        },
+        "years": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/year"
+          }
+        }
+      }
+    },
+    "year": {
+      "type": "object",
+      "required": [
+        "label",
+        "status",
+        "evidence",
+        "source",
+        "corroboration",
+        "inherited_from",
+        "notes",
+        "terms",
+        "breaks",
+        "closures"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}$"
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "provisional"
+          ]
+        },
+        "evidence": {
+          "enum": [
+            "authority",
+            "schools",
+            "sole_school"
+          ]
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "url",
+            "retrieved",
+            "sha256",
+            "checked_by_hand"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "url": {
+              "type": "string"
+            },
+            "retrieved": {
+              "$ref": "#/$defs/date"
+            },
+            "sha256": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "checked_by_hand": {
+              "type": "boolean"
+            }
+          }
+        },
+        "corroboration": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "required": [
+                "basis",
+                "agreed",
+                "schools"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "basis": {
+                  "type": "string"
+                },
+                "agreed": {
+                  "type": "string"
+                },
+                "schools": {
+                  "type": "array",
+                  "minItems": 3,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "name",
+                      "type",
+                      "url",
+                      "retrieved",
+                      "urn",
+                      "seed_code"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "name": {
+                        "type": "string"
+                      },
+                      "type": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "retrieved": {
+                        "$ref": "#/$defs/date"
+                      },
+                      "urn": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "seed_code": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "inherited_from": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/authority_id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "terms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "start",
+              "end"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "start": {
+                "$ref": "#/$defs/date"
+              },
+              "end": {
+                "$ref": "#/$defs/date"
+              }
+            }
+          }
+        },
+        "breaks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "kind",
+              "start",
+              "end",
+              "published_start",
+              "published_end",
+              "inferred"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "half_term",
+                  "christmas",
+                  "easter",
+                  "summer",
+                  "other"
+                ]
+              },
+              "start": {
+                "$ref": "#/$defs/date"
+              },
+              "end": {
+                "$ref": "#/$defs/date"
+              },
+              "published_start": {
+                "oneOf": [
+                  {
+                    "$ref": "#/$defs/date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "published_end": {
+                "oneOf": [
+                  {
+                    "$ref": "#/$defs/date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "inferred": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "closures": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "date",
+              "kind",
+              "name"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "$ref": "#/$defs/date"
+              },
+              "kind": {
+                "enum": [
+                  "bank_holiday",
+                  "in_service",
+                  "local_holiday",
+                  "other"
+                ]
+              },
+              "name": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "bank_holidays": {
+      "description": "GOV.UK's bank holidays for whole calendar years first_year..last_year. Reference only: closures already include every bank holiday schools close for.",
+      "type": "object",
+      "required": [
+        "first_year",
+        "last_year",
+        "divisions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "first_year": {
+          "type": "integer"
+        },
+        "last_year": {
+          "type": "integer"
+        },
+        "divisions": {
+          "type": "object",
+          "required": [
+            "england-and-wales",
+            "northern-ireland",
+            "scotland"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "england-and-wales": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "date",
+                  "name"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "date": {
+                    "$ref": "#/$defs/date"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "northern-ireland": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "date",
+                  "name"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "date": {
+                    "$ref": "#/$defs/date"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "scotland": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "date",
+                  "name"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "date": {
+                    "$ref": "#/$defs/date"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

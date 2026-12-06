@@ -1,0 +1,185 @@
+{
+  "authority": "SCOTLAND_MIDLOTHIAN",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "The page gives 'all break' (last day) and resume dates; holidays without a published range are named descriptively and span the weekdays between them. Staff development days 11-12 Aug 2026, 19 Oct 2026 and 6 Jan 2027 fall between pupil terms (included in the October and Christmas holiday spans here); 24 May 2027 is both Victoria Day and a staff development day. Good Friday (26 Mar) and May Day (3 May 2027) are bank holidays. The.ics agrees.",
+      "terms": [
+        {
+          "name": "Autumn Term 1",
+          "start": "2026-08-13",
+          "end": "2026-10-09"
+        },
+        {
+          "name": "Autumn Term 2",
+          "start": "2026-10-20",
+          "end": "2026-12-22"
+        },
+        {
+          "name": "Spring Term 1",
+          "start": "2027-01-07",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring Term 2",
+          "start": "2027-02-22",
+          "end": "2027-04-02"
+        },
+        {
+          "name": "Summer Term",
+          "start": "2027-04-20",
+          "end": "2027-06-29"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October midterm",
+          "start": "2026-10-12",
+          "end": "2026-10-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2026-12-23",
+          "end": "2027-01-06",
+          "kind": "christmas"
+        },
+        {
+          "name": "February midterm",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2027-04-05",
+          "end": "2027-04-19",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-11",
+          "name": "Autumn holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2026-09-14",
+          "name": "Autumn holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2027-05-24",
+          "name": "Victoria Day (staff development day)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.midlothian.gov.uk/info/878/schools/2/school_term_dates_and_holidays",
+        "retrieved": "2026-12-05",
+        "sha256": "688f2615bfcdd76a439eece2dc98b552bef3fb9ebba82ceefbced993b6062e0c"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "The page gives 'all break' (last day) and resume dates; holidays without a published range are named descriptively and span the weekdays between them. Staff development days 16-17 Aug 2027, 25 Oct 2027 and 5 Jan 2028 fall between pupil terms (included in the October and Christmas holiday spans here); 22 May 2028 is both Victoria Day and a staff development day. May Day (1 May 2028) is a bank holiday.",
+      "terms": [
+        {
+          "name": "Autumn Term 1",
+          "start": "2027-08-18",
+          "end": "2027-10-15"
+        },
+        {
+          "name": "Autumn Term 2",
+          "start": "2027-10-26",
+          "end": "2027-12-21"
+        },
+        {
+          "name": "Spring Term 1",
+          "start": "2028-01-06",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring Term 2",
+          "start": "2028-02-21",
+          "end": "2028-03-30"
+        },
+        {
+          "name": "Summer Term",
+          "start": "2028-04-18",
+          "end": "2028-06-30"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "October midterm",
+          "start": "2027-10-18",
+          "end": "2027-10-25",
+          "kind": "half_term"
+        },
+        {
+          "name": "Christmas holiday",
+          "start": "2027-12-22",
+          "end": "2028-01-05",
+          "kind": "christmas"
+        },
+        {
+          "name": "February midterm",
+          "start": "2028-02-14",
+          "end": "2028-02-18",
+          "kind": "half_term"
+        },
+        {
+          "name": "Easter holiday",
+          "start": "2028-03-31",
+          "end": "2028-04-17",
+          "kind": "easter"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-17",
+          "name": "Autumn holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2027-09-20",
+          "name": "Autumn holiday",
+          "kind": "local_holiday"
+        },
+        {
+          "date": "2028-05-01",
+          "name": "Early May bank holiday",
+          "kind": "bank_holiday"
+        },
+        {
+          "date": "2028-05-22",
+          "name": "Victoria Day (staff development day)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.midlothian.gov.uk/info/878/schools/2/school_term_dates_and_holidays/2",
+        "retrieved": "2026-12-05",
+        "sha256": "a37cadcc27e6bfb64656e1a8497357bc36f883e31e8741bf84aae036a5ab43ce"
+      }
+    }
+  ]
+}

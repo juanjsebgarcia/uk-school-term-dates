@@ -1,0 +1,147 @@
+{
+  "authority": "ENGLAND_THURROCK",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-12",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Christmas (published as \"half-term holiday\")",
+          "kind": "christmas",
+          "start": "2026-12-21",
+          "end": "2027-01-01"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        },
+        {
+          "name": "Easter (published as \"half-term holiday\")",
+          "kind": "easter",
+          "start": "2027-03-26",
+          "end": "2027-04-09"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "source": {
+        "url": "https://www.thurrock.gov.uk/school-calendars/school-calendar-202627",
+        "retrieved": "2026-12-05",
+        "sha256": "7f45cf699507d6492a393a21aeda04e6dda099f19fa9e58146ebeb81ec2cc88d"
+      },
+      "notes": "The page's table gives no years and labels every break \"half-term holiday\"; years follow from the day names and the PDF calendar, which agrees. The page splits the summer term around the 3 May bank holiday; that is merged into Summer 1 here. Summer holiday is published only as \"Thursday 22 July - next school year\"."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-18",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2028-02-14",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-03",
+          "end": "2028-04-17"
+        },
+        {
+          "name": "Half-term holiday",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "source": {
+        "url": "https://www.thurrock.gov.uk/school-calendars",
+        "retrieved": "2026-12-05",
+        "sha256": "1cc18ecfe13e477b8812982e90415cb0f0ef25b0dc35148eaa3d9ebe8dcb52a7"
+      },
+      "notes": "The page gives the Christmas holiday as \"Monday 20 December 2027 - Tuesday 4 January 2027 (Monday 3 January is a Bank Holiday)\"; 4 January 2027 is a Monday and Tuesday 4 January 2028 is the first day of Spring 1, so the Christmas holiday is left out (the gap between terms is holiday either way). Terms agree with the 2027-28 PDF. The summer term is split around the 1 May bank holiday on the page; merged into Summer 1 here."
+    }
+  ]
+}

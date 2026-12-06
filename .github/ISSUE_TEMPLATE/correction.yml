@@ -1,0 +1,50 @@
+name: Report a correction
+description: A term date, holiday or closure is wrong or missing for an authority.
+title: "Correction: <authority> <academic year>"
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Corrections need an **official source**: the council's own page or
+        document, a government page, or (if the council publishes nothing) your school's
+        own calendar. Please don't link aggregator or forum sites.
+  - type: input
+    id: authority
+    attributes:
+      label: Authority (council or area)
+      placeholder: e.g. Surrey, or ENGLAND_SURREY
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Academic year
+      placeholder: e.g. 2026-27
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it be?
+      placeholder: e.g. The autumn half term is shown as 26-30 October; the council's page says 19-30 October.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source (link)
+      placeholder: https://www.example.gov.uk/term-dates
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Where does this source come from?
+      options:
+        - The council (or Northern Ireland's Education Authority / Department of Education)
+        - A government department (e.g. Welsh Government)
+        - A school's own calendar
+        - Other (please explain above)
+    validations:
+      required: true

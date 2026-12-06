@@ -1,0 +1,170 @@
+{
+  "authority": "WALES_CEREDIGION",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "notes": "Taken from the council's 2026/27 PDF, which agrees with gov.wales (term Tuesday 1 September 2026 to Tuesday 20 July 2027) and marks 1-2 September 2026 and 19-20 July 2027 as non-pupil days for all schools (\"may be arranged as twilight sessions\"); schools set 2 further non-pupil days themselves. The council's web page instead gives Autumn beginning Thursday 3 September 2026 and Summer ending Friday 16 July 2027, i.e. the pupil days net of those four non-pupil days; the two readings are consistent once the non-pupil days are listed as closures.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2026-09-01",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2027-01-04",
+          "end": "2027-02-05"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2027-02-15",
+          "end": "2027-03-19"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2027-04-05",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2027-06-07",
+          "end": "2027-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2026-10-26",
+          "end": "2026-10-30"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2027-02-08",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2027-05-31",
+          "end": "2027-06-04"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2026-09-01",
+          "name": "In-service day (non-pupil day)",
+          "kind": "in_service"
+        },
+        {
+          "date": "2026-09-02",
+          "name": "In-service day (non-pupil day)",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-07-19",
+          "name": "In-service day (non-pupil day)",
+          "kind": "in_service"
+        },
+        {
+          "date": "2027-07-20",
+          "name": "In-service day (non-pupil day)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.ceredigion.gov.uk/media/syin0xb1/school-terms-and-holidays-2026-27.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "d98d053746be43f71a8a28bb7015a84962b8afc3d3de6492d59fab86a0007d3e"
+      }
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "notes": "Taken from the council's 2027/28 PDF (the web page shows 2026/27 only); agrees with gov.wales. The PDF marks 1 September 2027 as a non-pupil day for all schools; schools set 5 further non-pupil days themselves. The PDF misspells the summer end day as \"Thurday\". Christmas (20 December 2027 to 3 January 2028) and Easter holidays as named on gov.wales; the PDF calendar shades the same days.",
+      "terms": [
+        {
+          "name": "Autumn 1",
+          "start": "2027-09-01",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Autumn 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Spring 1",
+          "start": "2028-01-04",
+          "end": "2028-02-18"
+        },
+        {
+          "name": "Spring 2",
+          "start": "2028-02-28",
+          "end": "2028-04-07"
+        },
+        {
+          "name": "Summer 1",
+          "start": "2028-04-24",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Summer 2",
+          "start": "2028-06-05",
+          "end": "2028-07-20"
+        }
+      ],
+      "breaks": [
+        {
+          "name": "Autumn half term",
+          "kind": "half_term",
+          "start": "2027-10-25",
+          "end": "2027-10-29"
+        },
+        {
+          "name": "Christmas holiday",
+          "kind": "christmas",
+          "start": "2027-12-20",
+          "end": "2028-01-03"
+        },
+        {
+          "name": "Spring half term",
+          "kind": "half_term",
+          "start": "2028-02-21",
+          "end": "2028-02-25"
+        },
+        {
+          "name": "Easter holiday",
+          "kind": "easter",
+          "start": "2028-04-10",
+          "end": "2028-04-21"
+        },
+        {
+          "name": "Summer half term",
+          "kind": "half_term",
+          "start": "2028-05-29",
+          "end": "2028-06-02"
+        }
+      ],
+      "closures": [
+        {
+          "date": "2027-09-01",
+          "name": "In-service day (non-pupil day)",
+          "kind": "in_service"
+        }
+      ],
+      "source": {
+        "url": "https://www.ceredigion.gov.uk/media/wfdkmf2u/school-terms-and-holidays-2027-28.pdf",
+        "retrieved": "2026-12-05",
+        "sha256": "0ccd72e5e04e1278bbc2c2af5402322fd05cb38553651a637b2d09a04f8af445"
+      }
+    }
+  ]
+}

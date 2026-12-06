@@ -1,0 +1,91 @@
+{
+  "authority": "ENGLAND_NORTH_EAST_LINCOLNSHIRE",
+  "years": [
+    {
+      "academic_year": "2026-27",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2026-09-03",
+          "end": "2026-10-23"
+        },
+        {
+          "name": "Term 2",
+          "start": "2026-11-02",
+          "end": "2026-12-18"
+        },
+        {
+          "name": "Term 3",
+          "start": "2027-01-05",
+          "end": "2027-02-12"
+        },
+        {
+          "name": "Term 4",
+          "start": "2027-02-22",
+          "end": "2027-03-25"
+        },
+        {
+          "name": "Term 5",
+          "start": "2027-04-14",
+          "end": "2027-05-28"
+        },
+        {
+          "name": "Term 6",
+          "start": "2027-06-07",
+          "end": "2027-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.nelincs.gov.uk/children-families-and-schools/school-term-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "7e763ab4666874c99777266d58b6fc1fc4d95682835a7ed2bb232ebe9d422ac4"
+      },
+      "notes": "These are the Local Authority's dates; the page says most North East Lincolnshire schools (largely academies) follow a different pattern. Source gives open/close dates per half-term without weekday names and no holiday ranges, so holidays are not listed (they are the gaps between terms). Schools identify a further 5 training days outside these dates. Only one official source."
+    },
+    {
+      "academic_year": "2027-28",
+      "status": "confirmed",
+      "terms": [
+        {
+          "name": "Term 1",
+          "start": "2027-09-06",
+          "end": "2027-10-22"
+        },
+        {
+          "name": "Term 2",
+          "start": "2027-11-01",
+          "end": "2027-12-17"
+        },
+        {
+          "name": "Term 3",
+          "start": "2028-01-05",
+          "end": "2028-02-11"
+        },
+        {
+          "name": "Term 4",
+          "start": "2028-02-21",
+          "end": "2028-03-31"
+        },
+        {
+          "name": "Term 5",
+          "start": "2028-04-19",
+          "end": "2028-05-26"
+        },
+        {
+          "name": "Term 6",
+          "start": "2028-06-05",
+          "end": "2028-07-21"
+        }
+      ],
+      "breaks": [],
+      "source": {
+        "url": "https://www.nelincs.gov.uk/children-families-and-schools/school-term-dates/",
+        "retrieved": "2026-12-05",
+        "sha256": "7e763ab4666874c99777266d58b6fc1fc4d95682835a7ed2bb232ebe9d422ac4"
+      },
+      "notes": "These are the Local Authority's dates; the page says most North East Lincolnshire schools (largely academies) follow a different pattern. Source gives open/close dates per half-term without weekday names and no holiday ranges, so holidays are not listed (they are the gaps between terms). Schools identify a further 5 training days outside these dates. Only one official source. The page's bank-holiday list gives Easter Monday as \"Monday 17 March 2028\" (17 April 2028 is Easter Monday); this does not affect the term dates."
+    }
+  ]
+}
