@@ -48,7 +48,7 @@ def test_break():
         not d.open
         and d.reason is Reason.TERM_BREAK
         and d.term is None
-        and d.break_.name == "Autumn half term"
+        and d.school_break.name == "Autumn half term"
     )
     assert d.description == "Autumn half term"
 

@@ -6,6 +6,15 @@ All notable changes to this project are recorded here. The format follows
 is. A breaking change to the JSON's shape is also signalled by `schema_version` in
 `public/uk-school-term-dates.json`.
 
+## [Unreleased]
+
+### Changed
+
+- `Day.break_` is now `Day.school_break` (`day.school_break.name`, `.kind`). The trailing
+  underscore only dodged Python's `break` keyword; the new name reads naturally and
+  matches `Break`, `break_on()` and `next_break`. A clean rename with no alias, as the
+  first release was only a day old.
+
 ## [2026.12.0] - 2026-12-06
 
 First release. Data as of 6 December 2026.

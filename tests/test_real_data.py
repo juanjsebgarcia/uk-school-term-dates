@@ -107,7 +107,7 @@ def test_summer_after_the_last_held_year_answers_to_31_july():
         july = date(int(last.label[:4]) + 1, 7, 31)
         if max(t.end for t in last.terms).month in (6, 7):
             d = cal.day(july)
-            assert d.reason is Reason.TERM_BREAK and d.break_.kind.value == "summer", a
+            assert d.reason is Reason.TERM_BREAK and d.school_break.kind.value == "summer", a
 
 
 @pytest.mark.parametrize("authority", HELD[::7])

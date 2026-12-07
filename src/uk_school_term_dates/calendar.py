@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from bisect import bisect_right
 from collections.abc import Iterator
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date, timedelta
 from enum import StrEnum
 
@@ -210,14 +210,14 @@ class Day:
 
     `open` is True on a weekday in term that is not a closure; otherwise `reason`
     says why (a break wins over a closure, which wins over the weekend). `term`,
-    `break_` and `closure` are what the day falls in. `phase` is set only on a
+    `school_break` and `closure` are what the day falls in. `phase` is set only on a
     combined calendar whose phases differ that day: the phase that is shut."""
 
     date: date
     open: bool
     reason: Reason | None
     term: Term | None
-    break_: Break | None
+    school_break: Break | None
     closure: Closure | None
     year: Year = field(repr=False)
     phase: Phase | None = None
@@ -227,7 +227,7 @@ class Day:
         if self.open:
             return "School day"
         if self.reason is Reason.TERM_BREAK:
-            return self.break_.name
+            return self.school_break.name
         if self.reason is Reason.CLOSURE:
             return self.closure.name or self.closure.kind.value.replace("_", " ").capitalize()
         return "Weekend"
@@ -473,7 +473,7 @@ class Calendar:
             per = [(c.phase, c.day(d)) for c in self._phase_calendars]
             if len({(p.open, p.reason) for _, p in per}) > 1:
                 shut = next((ph for ph, p in per if not p.open), None)
-                out = Day(out.date, out.open, out.reason, out.term, out.break_, out.closure, out.year, shut)
+                out = replace(out, phase=shut)
         return out
 
     def get(self, day: DayLike = None) -> Day | None:

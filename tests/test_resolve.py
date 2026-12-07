@@ -173,7 +173,7 @@ def test_combined_lookups_agree_with_each_other():
     c = dataset({ENGLISH.value: [with_primary_phase()]}).calendar(ENGLISH)
     for d in c.days(c.coverage[0][0], c.coverage[-1][1]):
         assert (d.term is None) == (c.break_on(d.date) is not None)
-        assert d.break_ == c.break_on(d.date) and d.term == c.term_on(d.date)
+        assert d.school_break == c.break_on(d.date) and d.term == c.term_on(d.date)
 
 
 def test_asking_a_single_calendar_authority_for_a_phase_gives_its_calendar():

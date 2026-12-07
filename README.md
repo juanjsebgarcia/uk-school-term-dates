@@ -122,7 +122,7 @@ d.open, d.reason                  # (False, Reason.CLOSURE)
 d.closure.kind, d.closure.name    # (ClosureKind.BANK_HOLIDAY, 'Early May bank holiday')
 
 d = surrey.day("2026-12-25")
-d.reason, d.break_.kind           # (Reason.TERM_BREAK, BreakKind.CHRISTMAS)
+d.reason, d.school_break.kind     # (Reason.TERM_BREAK, BreakKind.CHRISTMAS)
 
 d = utd.calendar("SCOTLAND_GLASGOW").day("2026-09-28")
 d.reason, d.closure.kind, d.description
@@ -132,12 +132,12 @@ d.reason, d.closure.kind, d.description
 | `reason` (`Reason`) | When | Details |
 | --- | --- | --- |
 | `None` | open | `d.term` |
-| `TERM_BREAK` | between terms | `d.break_`: `kind` is a `BreakKind`: `HALF_TERM`, `CHRISTMAS`, `EASTER`, `SUMMER`, `OTHER` |
+| `TERM_BREAK` | between terms | `d.school_break`: `kind` is a `BreakKind`: `HALF_TERM`, `CHRISTMAS`, `EASTER`, `SUMMER`, `OTHER` |
 | `CLOSURE` | a day the council shuts all its schools in term | `d.closure`: `kind` is a `ClosureKind`: `BANK_HOLIDAY`, `IN_SERVICE`, `LOCAL_HOLIDAY`, `OTHER` |
 | `WEEKEND` | Saturday or Sunday in term | `d.term` |
 
 Scotland's October week and February break, and Northern Ireland's Halloween and
-mid-term breaks, are `HALF_TERM`; the local wording is in `break_.name`. Compare
+mid-term breaks, are `HALF_TERM`; the local wording is in `school_break.name`. Compare
 enums, never `description`. `cal.get(d)` is `day(d)`, but returns None instead of
 raising where the data does not reach (handy in bulk).
 
