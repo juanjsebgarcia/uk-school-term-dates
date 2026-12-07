@@ -6,7 +6,7 @@ All notable changes to this project are recorded here. The format follows
 is. A breaking change to the JSON's shape is also signalled by `schema_version` in
 `public/uk-school-term-dates.json`.
 
-## [Unreleased]
+## [2026.12.1] - 2026-12-07
 
 ### Changed
 
@@ -84,4 +84,5 @@ First release. Data as of 6 December 2026.
   weekday, not a closure); JSON Schema `schema/bundle.schema.json`. Source files:
   `schema/term-dates.schema.json`.
 
+[2026.12.1]: https://github.com/juanjsebgarcia/uk-school-term-dates/releases/tag/v2026.12.1
 [2026.12.0]: https://github.com/juanjsebgarcia/uk-school-term-dates/releases/tag/v2026.12.0

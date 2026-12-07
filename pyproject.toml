@@ -1,6 +1,6 @@
 [project]
 name = "uk-school-term-dates"
-version = "2026.12.0"  # CalVer YYYY.M.PATCH: see README "Versioning"
+version = "2026.12.1"  # CalVer YYYY.M.PATCH: see README "Versioning"
 description = "State-school term dates for every UK education authority, plus UK bank holidays, from official sources."
 readme = "README.md"
 license = "Apache-2.0 AND CC-BY-4.0"
