@@ -9,7 +9,8 @@ changes do not count), and marks the authority `due` when any of these is true:
     usually published in spring, so this catches them as soon as they appear);
   - the hash of any source differs from the one recorded at the last extraction.
 
-Writes .cache/manifest.json for the extraction agent. With --force every authority is
+Writes .cache/manifest.json for the extraction agent (UKSTD_CACHE moves the whole cache
+folder elsewhere, e.g. to keep downloaded pages in a separate archive). With --force every authority is
 due. --group limits the run to one register file (england_north); --only further limits
 it to the register files or ids named.
 
@@ -22,6 +23,7 @@ import argparse
 import hashlib
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -33,7 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _http import UA, _get, _gunzip, _is_challenge, download  # noqa: E402, F401
 
 ROOT = Path(__file__).resolve().parent.parent
-CACHE = ROOT / ".cache"
+CACHE = Path(os.environ.get("UKSTD_CACHE") or ROOT / ".cache")
 
 
 def academic_year(day: date) -> str:
@@ -100,7 +102,7 @@ def fetch(aid: str, i: int, source: dict) -> dict:
         digest = legacy = hashlib.sha256(raw.decode("latin-1").encode()).hexdigest()
     return result | {
         "status": "ok",
-        "path": str(path.relative_to(ROOT)),
+        "path": str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path),
         "sha256": digest,
         # Accepted as "unchanged" too, so data written before fingerprints still matches.
         "sha256_legacy": legacy,
